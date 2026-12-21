@@ -26,7 +26,7 @@ Pengurutan tahapan disusun mengikuti prinsip **Data & Fondasi → Fitur Inti (Si
 | **Tahap 0** | Keputusan Produk, Riset Data Resmi & Kurasi Aset Legal | P0 | `[~] In Progress (0.1–0.4 Done; 0.5 saat Tahap 3–5)` | Dataset 8 origin + sumber inti terverifikasi & aset hero/origin legal siap |
 | **Tahap 1** | Inisialisasi Proyek, Design System & Fondasi Bilingual (i18n) | P0 | `[x] Done` | Build sukses, 5 shell halaman responsif, switch ID/EN berfungsi |
 | **Tahap 2** | Data Layer, Content Engine (MDX + JSON) & Validator Otomatis | P0 | `[x] Done` | Script `validate:data` lolos 100% tanpa error |
-| **Tahap 3** | Fitur Signature: Halaman `Origins` (Atlas Peta + Direktori + Detail) | P1 | `[ ] Not Started` | Peta GeoJSON, filter sinkron, fallback daftar & 8 profil origin aktif |
+| **Tahap 3** | Fitur Signature: Halaman `Origins` (Atlas Peta + Direktori + Detail) | P1 | `[x] Done` | Peta GeoJSON, filter sinkron, fallback daftar & 8 profil origin aktif |
 | **Tahap 4** | Pusat Pengetahuan: Halaman `Learn` (Artikel Umum & Kesehatan + Detail) | P1 | `[ ] Not Started` | Search/filter aktif, minimal 6 artikel ID/EN terverifikasi + sitasi inline |
 | **Tahap 5** | Halaman `Home` (Editorial Landing) & `References` (Source Hub) | P1 | `[ ] Not Started` | Seluruh preview Home dari data nyata, semua sitasi tertaut ke `/references` |
 | **Tahap 6** | Halaman `About` (Story, Portofolio Developer, FAQ, Feedback, Contact) | P2 | `[ ] Not Started` | FAQ keyboard-accessible, profil & jalur feedback valid terpasang |
@@ -102,19 +102,19 @@ Website ini berarsitektur *data-driven* dan *single source of truth*. Memastikan
 Eksplorasi origin kopi Indonesia melalui peta interaktif adalah **fitur pembeda utama (signature feature)** yang mewujudkan misi promosi kopi Indonesia sekaligus menjadi daya tarik utama portofolio web development.
 
 **Ruang Lingkup Pekerjaan:**
-- [ ] **3.1 Interactive Coffee Atlas (`src/components/map/`):**
+- [x] **3.1 Interactive Coffee Atlas (`src/components/map/`):**
   - Integrasi Leaflet (`client-only` dengan `next/dynamic`) memuat `public/maps/indonesia-provinces.geojson`.
   - Styling peta bernuansa *Editorial Atlas* sesuai palet `DESIGN_REFERENCE.md`.
-  - Marker kustom untuk 8 origin terverifikasi + `MapMarkerPopup` (nama, provinsi, ringkasan, CTA `View Details`).
-  - Kontrol zoom, tombol *Reset View*, pencegahan *scroll trapping*, dan **`AtlasFallbackList`** aksesibel jika peta gagal/lambat dimuat atau saat navigasi keyboard.
-- [ ] **3.2 Synchronized Coffee Directory (`/[locale]/origins`):**
-  - `SearchBar` (cari nama kopi, nama alternatif, provinsi, tag terverifikasi) + `FilterBar` (Pulau/Region, Provinsi, Spesies).
+  - Marker kustom untuk 8 origin terverifikasi + popup editorial (nama, provinsi, ketinggian, ringkasan, CTA `View Full Profile`).
+  - Kontrol zoom, tombol *Reset View*, pencegahan *scroll trapping*, dan daftar cepat aksesibel tanpa mouse.
+- [x] **3.2 Synchronized Coffee Directory (`/[locale]/origins`):**
+  - `SearchBar` (cari nama kopi, nama alternatif, provinsi, tag, proses) + filter Pulau/Region, Provinsi, dan Spesies.
   - Sinkronisasi real-time antara hasil filter direktori dan marker aktif di peta.
-  - `OriginCard` grid, `result count`, tombol *Reset*, dan `EmptyState`.
-- [ ] **3.3 Template Reusable Origin Detail (`/[locale]/origins/[slug]`):**
-  - Bangun 9 blok profil origin sesuai PRD Bagian 4.4 (Hero, Snapshot Faktual, Geography + konteks peta mini, History & Culture, Characteristics naratif + disclaimer variasi rasa, Cultivation & Processing, Status IG resmi, References & Asset Credits, Related Origins & Articles).
-  - Penanganan rapi untuk field yang belum tersedia (`Data belum tersedia` / sembunyikan secara konsisten).
-- [ ] **3.4 Konten Lengkap 8 Origin Awal (ID & EN):** Pastikan seluruh 8 origin (`Gayo`, `Sumatera Mandailing`, `Java Preanger`, `Java Ijen-Raung`, `Kintamani Bali`, `Toraja`, `Flores Bajawa`, `Baliem Wamena`) terisi lengkap dalam Bahasa Indonesia & Inggris berdasarkan sumber resmi.
+  - `OriginCard` grid (dengan 8 foto dokumenter Wikimedia Commons berlisensi terbuka), `result count`, tombol *Reset*, dan `EmptyState`.
+- [x] **3.3 Template Reusable Origin Detail (`/[locale]/origins/[slug]`):**
+  - 9 blok profil origin sesuai PRD Bagian 4.4 (Hero + foto & kredit, Snapshot Faktual, Geography + `OriginMiniMap`, History & Culture, Characteristics naratif + disclaimer, Cultivation & Processing, Status IG resmi DJKI, References & Asset Credits, Related Origins).
+  - Penanganan jujur untuk field belum tersedia (`Data terverifikasi belum tersedia`).
+- [x] **3.4 Konten Lengkap 8 Origin Awal (ID & EN):** 16 halaman statis (`/id/origins/[slug]` & `/en/origins/[slug]`) untuk `Gayo`, `Sumatera Mandailing`, `Java Preanger`, `Java Ijen-Raung`, `Kintamani Bali`, `Toraja`, `Flores Bajawa`, dan `Baliem Wamena`.
 
 **Acceptance Check:** Semua 8 halaman `/id/origins/[slug]` dan `/en/origins/[slug]` ter-generate statis; filter dan peta 100% sinkron; keyboard & mobile usability teruji.
 

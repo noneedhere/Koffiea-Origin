@@ -21,5 +21,187 @@
     "accessedAt": "2026-12-21",
     "clearanceStatus": "CLEARED",
     "isIndonesianOriginDocumentary": false
+  },
+  {
+    "id": "ASSET-ORIGIN-GAYO",
+    "src": "/images/origins/gayo.jpg",
+    "alt": {
+      "id": "Pohon kopi terawat di perkebunan Dataran Tinggi Gayo, Takengon, Aceh",
+      "en": "Pruned and maintained coffee trees in the Gayo Highlands, Takengon, Aceh"
+    },
+    "caption": {
+      "id": "Perkebunan pohon kopi di Takengon, Dataran Tinggi Gayo, Aceh.",
+      "en": "Coffee trees cultivated in Takengon, Gayo Highlands, Aceh."
+    },
+    "subjectType": "documentary",
+    "creator": "USAID Indonesia",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pruned_and_well_maintained_coffee_trees_in_Takengon_Aceh_(5281249301).jpg",
+    "license": "Public domain",
+    "attributionText": "USAID Indonesia, Public domain, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ORIGIN-MANDAILING",
+    "src": "/images/origins/sumatera-mandailing.jpg",
+    "alt": {
+      "id": "Perkebunan kopi Arabika di perbukitan Mandailing, Sumatera Utara",
+      "en": "Arabica coffee plantation on the highlands of Mandailing, North Sumatra"
+    },
+    "caption": {
+      "id": "Kebun kopi Arabika di lereng perbukitan Mandailing, Sumatera Utara.",
+      "en": "Arabica coffee farm in the Mandailing highlands, North Sumatra."
+    },
+    "subjectType": "documentary",
+    "creator": "AHMatondang",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gambar_ni_kobun_kopi_arabika_i_Mandailing.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "AHMatondang, CC BY-SA 4.0, via Wikimedia Commons.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ORIGIN-JAVA-PREANGER",
+    "src": "/images/origins/java-preanger.jpg",
+    "alt": {
+      "id": "Lanskap pegunungan vulkanik Gunung Papandayan di dataran tinggi Priangan, Garut, Jawa Barat",
+      "en": "Volcanic highland terrain of Mount Papandayan in the Priangan region, Garut, West Java"
+    },
+    "caption": {
+      "id": "Kawasan pegunungan vulkanik Gunung Papandayan, salah satu gugusan pegunungan dataran tinggi Priangan, Jawa Barat.",
+      "en": "Volcanic terrain of Mount Papandayan, part of West Java's Priangan highland coffee corridor."
+    },
+    "subjectType": "documentary",
+    "creator": "Ghifari Dermatiar",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afternoon_in_papandayan.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "Ghifari Dermatiar, CC BY-SA 4.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ORIGIN-JAVA-IJEN-RAUNG",
+    "src": "/images/origins/java-ijen-raung.jpg",
+    "alt": {
+      "id": "Panorama pegunungan dari lereng Gunung Ijen menuju Banyuwangi, Jawa Timur",
+      "en": "Highland panorama overlooking Banyuwangi from the slopes of Mount Ijen, East Java"
+    },
+    "caption": {
+      "id": "Lanskap dataran tinggi Gunung Ijen menghadap wilayah Banyuwangi, Jawa Timur.",
+      "en": "Highland ridge of Mount Ijen overlooking Banyuwangi, East Java."
+    },
+    "subjectType": "documentary",
+    "creator": "Avrian Priyono",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banyuwangi_Landscapce_View_from_Ijen_Mountain.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "Avrian Priyono, CC BY-SA 4.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ORIGIN-KINTAMANI-BALI",
+    "src": "/images/origins/kintamani-bali.jpg",
+    "alt": {
+      "id": "Pertanian dataran tinggi vulkanik di tepi Danau Batur, Kintamani, Bali",
+      "en": "Volcanic highland agriculture beside Lake Batur in Kintamani, Bali"
+    },
+    "caption": {
+      "id": "Lanskap pertanian dataran tinggi vulkanik di kawasan Danau Batur, Kintamani, Bali.",
+      "en": "Volcanic highland farming terrain beside Lake Batur in Kintamani, Bali."
+    },
+    "subjectType": "documentary",
+    "creator": "William Cho",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bali_%E2%80%93_Lake_Batur_Agriculture_(2684069285).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "attributionText": "William Cho, CC BY-SA 2.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ORIGIN-TORAJA",
+    "src": "/images/origins/toraja.jpg",
+    "alt": {
+      "id": "Arsitektur adat Tongkonan di dataran tinggi berkabut Buntu Pune, Toraja Utara, Sulawesi Selatan",
+      "en": "Traditional Tongkonan structures in the misty highlands of Buntu Pune, North Toraja, South Sulawesi"
+    },
+    "caption": {
+      "id": "Lanskap budaya dan dataran tinggi berkabut Buntu Pune, Toraja Utara, Sulawesi Selatan.",
+      "en": "Misty highland cultural landscape at Buntu Pune, North Toraja, South Sulawesi."
+    },
+    "subjectType": "documentary",
+    "creator": "Cahyo Ramadhani",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buntu_Pune_Toraja.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attributionText": "Cahyo Ramadhani, CC BY-SA 3.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ORIGIN-FLORES-BAJAWA",
+    "src": "/images/origins/flores-bajawa.jpg",
+    "alt": {
+      "id": "Panorama pagi dataran tinggi berkabut Bajawa, Kabupaten Ngada, Pulau Flores, NTT",
+      "en": "Misty morning highland panorama over Bajawa, Ngada Regency, Flores Island, East Nusa Tenggara"
+    },
+    "caption": {
+      "id": "Panorama pagi dataran tinggi Bajawa, Kabupaten Ngada, Pulau Flores, Nusa Tenggara Timur.",
+      "en": "Morning highland view over Bajawa, Ngada Regency, Flores Island, East Nusa Tenggara."
+    },
+    "subjectType": "documentary",
+    "creator": "Felix Dance",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160330071419_-_Leaving_Bajawa_in_the_morning_(25528630964).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "attributionText": "Felix Dance, CC BY 2.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ORIGIN-BALIEM-WAMENA",
+    "src": "/images/origins/baliem-wamena.jpg",
+    "alt": {
+      "id": "Lanskap pegunungan dan pemukiman adat Honai di Lembah Baliem, Papua Pegunungan",
+      "en": "Highland mountain terrain and traditional Honai dwellings in the Baliem Valley, Papua Pegunungan"
+    },
+    "caption": {
+      "id": "Kawasan pegunungan Lembah Baliem, Kabupaten Jayawijaya, Papua Pegunungan.",
+      "en": "Mountain terrain of the Baliem Valley, Jayawijaya Regency, Papua Pegunungan."
+    },
+    "subjectType": "documentary",
+    "creator": "Lasthib",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20170903_Papouasie_Baliem_valley_14.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "Lasthib, CC BY-SA 4.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-21",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
   }
 ]

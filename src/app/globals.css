@@ -119,6 +119,56 @@
   left: 0.75rem;
 }
 
+/* Editorial Atlas — Leaflet overrides */
+.koffiea-atlas-container {
+  background-color: #ebe4d5;
+  background-image: radial-gradient(rgba(73, 51, 36, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.koffiea-atlas-container .leaflet-popup-content-wrapper {
+  background-color: var(--soft-white);
+  color: var(--espresso);
+  border: 1px solid rgba(73, 51, 36, 0.22);
+  border-radius: 4px;
+  box-shadow: 0 10px 28px rgba(36, 24, 16, 0.14);
+  padding: 0;
+}
+
+.koffiea-atlas-container .leaflet-popup-content {
+  margin: 0;
+  min-width: 230px;
+  max-width: 270px;
+  font-family: var(--font-sans);
+}
+
+.koffiea-atlas-container .leaflet-popup-tip {
+  background-color: var(--soft-white);
+  border: 1px solid rgba(73, 51, 36, 0.18);
+}
+
+.koffiea-atlas-container .leaflet-popup-close-button {
+  color: var(--deep-coffee) !important;
+  font-size: 18px !important;
+  padding: 6px 8px 0 0 !important;
+}
+
+.koffiea-atlas-container .leaflet-tooltip {
+  background-color: var(--espresso);
+  color: var(--soft-white);
+  border: none;
+  border-radius: 3px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 8px;
+  box-shadow: 0 2px 8px rgba(36, 24, 16, 0.2);
+}
+
+.koffiea-atlas-container .leaflet-tooltip-top::before {
+  border-top-color: var(--espresso);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

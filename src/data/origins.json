@@ -64,7 +64,7 @@
       "registrationDate": "2010-04-28",
       "status": "REGISTERED"
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-GAYO",
     "tags": ["aceh", "sumatra", "arabica", "indikasi-geografis", "giling-basah"],
     "sourceIds": ["IDN-01", "SRC-DJKI", "SRC-KEMENTAN"],
     "relatedOriginSlugs": ["sumatera-mandailing", "toraja", "java-preanger"],
@@ -140,7 +140,7 @@
         "en": "The commercial trade name 'Mandheling' is not automatically synonymous with the legal GI scope of Sumatra Mandailing Arabica Coffee."
       }
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-MANDAILING",
     "tags": ["sumatera-utara", "sumatra", "arabica", "indikasi-geografis", "mandheling"],
     "sourceIds": ["IDN-02", "SRC-DJKI", "SRC-KEMENTAN"],
     "relatedOriginSlugs": ["gayo", "java-preanger", "toraja"],
@@ -208,7 +208,7 @@
       "registrationDate": "2013-09-10",
       "status": "REGISTERED"
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-JAVA-PREANGER",
     "tags": ["jawa-barat", "java", "arabica", "indikasi-geografis", "priangan", "sejarah"],
     "sourceIds": ["IDN-03", "SRC-DJKI", "HIST-02", "HIST-03"],
     "relatedOriginSlugs": ["java-ijen-raung", "kintamani-bali", "gayo"],
@@ -280,7 +280,7 @@
       "registrationDate": "2013-09-10",
       "status": "REGISTERED"
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-JAVA-IJEN-RAUNG",
     "tags": ["jawa-timur", "java", "arabica", "indikasi-geografis", "ijen", "bondowoso"],
     "sourceIds": ["IDN-04", "SRC-DJKI", "SRC-ICCRI"],
     "relatedOriginSlugs": ["java-preanger", "kintamani-bali", "flores-bajawa"],
@@ -356,7 +356,7 @@
         "en": "The first Geographical Indication product registered in Indonesia."
       }
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-KINTAMANI-BALI",
     "tags": ["bali", "kintamani", "arabica", "indikasi-geografis", "subak-abian", "washed"],
     "sourceIds": ["IDN-05", "SRC-DJKI", "SRC-KEMENTAN"],
     "relatedOriginSlugs": ["flores-bajawa", "java-ijen-raung", "java-preanger"],
@@ -428,7 +428,7 @@
       "registrationDate": "2013-10-09",
       "status": "REGISTERED"
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-TORAJA",
     "tags": ["sulawesi-selatan", "sulawesi", "toraja", "arabica", "indikasi-geografis"],
     "sourceIds": ["IDN-06", "SRC-DJKI", "SRC-KEMENTAN"],
     "relatedOriginSlugs": ["gayo", "flores-bajawa", "baliem-wamena"],
@@ -500,7 +500,7 @@
       "registrationDate": "2012-03-28",
       "status": "REGISTERED"
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-FLORES-BAJAWA",
     "tags": ["ntt", "flores", "bajawa", "arabica", "indikasi-geografis", "vulkanik"],
     "sourceIds": ["IDN-07", "SRC-DJKI", "SRC-KEMENTAN"],
     "relatedOriginSlugs": ["kintamani-bali", "toraja", "baliem-wamena"],
@@ -576,7 +576,7 @@
         "en": "The 2019 GI registration predates the 2022 establishment of Papua Pegunungan Province."
       }
     },
-    "coverAssetId": null,
+    "coverAssetId": "ASSET-ORIGIN-BALIEM-WAMENA",
     "tags": ["papua-pegunungan", "papua", "wamena", "arabica", "indikasi-geografis", "organik"],
     "sourceIds": ["IDN-08", "SRC-DJKI", "SRC-KEMENTAN"],
     "relatedOriginSlugs": ["toraja", "flores-bajawa", "gayo"],
