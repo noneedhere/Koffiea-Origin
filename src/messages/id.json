@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "siteTitle": "Koffiea Origin — Ensiklopedia & Atlas Kopi Indonesia",
+    "siteDescription": "Platform edukasi publik dwibahasa tentang pengetahuan kopi, kekayaan origin kopi Indonesia, serta manfaat dan risiko kopi berbasis bukti ilmiah."
+  },
+  "a11y": {
+    "skipToContent": "Lewati ke konten utama",
+    "mainNavigation": "Navigasi utama",
+    "mobileNavigation": "Menu navigasi seluler",
+    "openMenu": "Buka menu navigasi",
+    "closeMenu": "Tutup menu navigasi",
+    "languageSwitcher": "Pilih bahasa",
+    "breadcrumb": "Navigasi jejak halaman"
+  },
+  "nav": {
+    "home": "Beranda",
+    "learn": "Pengetahuan",
+    "origins": "Asal Kopi",
+    "about": "Tentang",
+    "references": "Referensi"
+  },
+  "common": {
+    "phaseBadge": "Tahap 1 — Fondasi Sistem",
+    "upcomingNoticeTitle": "Kerangka Halaman Tahap 1",
+    "upcomingNoticeBody": "Struktur navigasi, sistem desain Editorial Atlas, dan arsitektur dwibahasa telah aktif. Konten faktual dan dataset resmi akan diisikan pada tahap berikutnya setelah verifikasi sumber selesai.",
+    "exploreOrigins": "Jelajahi Asal Kopi",
+    "startLearning": "Mulai Belajar Kopi",
+    "viewReferences": "Lihat Sumber & Referensi",
+    "backToHome": "Kembali ke Beranda",
+    "plannedSections": "Susunan Section Terencana",
+    "statusFoundation": "Fondasi Aktif",
+    "statusNextPhase": "Dijadwalkan di Tahap Berikutnya"
+  },
+  "footer": {
+    "mission": "Platform edukasi publik dan atlas digital independen untuk memperkenalkan kopi secara objektif serta mengangkat kekayaan origin kopi Indonesia ke panggung domestik dan global.",
+    "exploreHeading": "Jelajahi",
+    "projectHeading": "Proyek & Transparansi",
+    "faqLink": "Pertanyaan Umum (FAQ)",
+    "feedbackLink": "Kirim Masukan & Koreksi",
+    "contactLink": "Kontak & Kolaborasi",
+    "creditsNote": "Seluruh klaim faktual dan aset publik dirancang untuk tertelusur ke sumber resmi di halaman Referensi.",
+    "copyright": "Koffiea Origin — Proyek edukasi non-komersial oleh Zidane Rosyidi."
+  },
+  "home": {
+    "eyebrow": "Ensiklopedia & Atlas Kopi Indonesia",
+    "title": "Menjelajahi Kopi dari Akar Botani hingga Ragam Origin Nusantara",
+    "subtitle": "Pelajari dasar kopi, keragaman kopi dari berbagai wilayah Indonesia, serta wawasan kopi dan kesehatan berdasarkan sumber resmi dan literatur ilmiah.",
+    "pillar1Title": "Pengetahuan Kopi Dasar",
+    "pillar1Desc": "Memahami tanaman kopi, spesies utama, proses pascapanen, pemanggangan, hingga metode penyeduhan tanpa jargon berlebih.",
+    "pillar2Title": "Atlas Origin Indonesia",
+    "pillar2Desc": "Menelusuri profil kopi daerah dari Aceh hingga Papua Pegunungan melalui peta interaktif dan direktori berbasis data resmi.",
+    "pillar3Title": "Kopi & Kesehatan Berimbang",
+    "pillar3Desc": "Menyajikan ringkasan riset ilmiah mengenai manfaat potensial, efek samping, dampak tidur, dan batasan bukti secara objektif."
+  },
+  "learn": {
+    "eyebrow": "Pusat Pengetahuan Kopi",
+    "title": "Pengetahuan Kopi",
+    "subtitle": "Kumpulan artikel edukatif dwibahasa yang dirancang bagi pemula maupun pecinta kopi—dari botani hingga riset kesehatan harian.",
+    "categoriesHeading": "Kategori Pembelajaran Inti",
+    "categories": [
+      {
+        "title": "Dasar-Dasar Kopi",
+        "description": "Pengertian kopi, botani, anatomi buah/biji, serta perbedaan spesies dan varietas."
+      },
+      {
+        "title": "Dari Biji ke Cangkir",
+        "description": "Budidaya, panen, metode pengolahan pascapanen, pengeringan, roasting, dan ekstraksi."
+      },
+      {
+        "title": "Kopi & Kesehatan",
+        "description": "Bukti ilmiah terkait kewaspadaan, aktivitas sehari-hari, manfaat potensial, kualitas tidur, dan risiko."
+      },
+      {
+        "title": "Jenis Kopi & Penyeduhan",
+        "description": "Perbedaan spesies, origin, minuman kopi, dan pengenalan metode seduh."
+      },
+      {
+        "title": "Sejarah & Budaya",
+        "description": "Sejarah kopi dunia dan perjalanan panjang kopi serta tradisi daerah di Indonesia."
+      }
+    ]
+  },
+  "origins": {
+    "eyebrow": "Atlas & Direktori Kopi Indonesia",
+    "title": "Asal Kopi Indonesia",
+    "subtitle": "Eksplorasi geografis keragaman kopi Nusantara melalui peta interaktif, filter wilayah & spesies, serta profil daerah berbasis dokumen resmi.",
+    "atlasTitle": "Peta Interaktif Kopi Indonesia (Tahap 3)",
+    "atlasDescription": "Komponen peta Leaflet berbasis GeoJSON lokal Indonesia dengan marker origin terverifikasi dan daftar fallback aksesibel akan diintegrasikan pada Tahap 3 setelah verifikasi dataset resmi di Tahap 2."
+  },
+  "about": {
+    "eyebrow": "Tentang Proyek",
+    "title": "Tentang Koffiea Origin",
+    "subtitle": "Misi edukasi, prinsip editorial, profil pengembang, pertanyaan umum, dan jalur partisipasi pengunjung.",
+    "developerHeading": "Di Balik Proyek",
+    "faqHeading": "Pertanyaan Umum (FAQ)",
+    "faqPlaceholder": "Daftar FAQ interaktif berbasis dataset lokal (faq.json) akan diisikan pada Tahap 6.",
+    "feedbackHeading": "Masukan Komunitas & Koreksi",
+    "feedbackDescription": "Menemukan kekeliruan data, ingin mengusulkan origin kopi Indonesia baru, atau memiliki saran pengembangan? Kirim masukan langsung melalui saluran resmi berikut.",
+    "feedbackCta": "Kirim Masukan via Email",
+    "correctionCta": "Laporkan Koreksi Sumber",
+    "contactHeading": "Kontak & Kolaborasi"
+  },
+  "references": {
+    "eyebrow": "Transparansi & Kredibilitas",
+    "title": "Sumber & Referensi",
+    "subtitle": "Metodologi riset, daftar sumber resmi pemerintah, publikasi ilmiah, serta catatan lisensi dan atribusi aset visual.",
+    "methodologyHeading": "Prinsip Verifikasi Sumber",
+    "methodologyPoints": [
+      "Mengutamakan dokumen pemerintah (DJKI, Kementan, BPS), lembaga riset botani (Kew, WCR, ICCRI), dan jurnal peer-reviewed (BMJ, PubMed).",
+      "Membedakan asosiasi dan kausalitas pada topik kesehatan serta menghindari klaim medis atau dosis personal.",
+      "Tidak memublikasikan fakta, koordinat, skor rasa, atau atribusi foto tanpa dasar sumber yang jelas."
+    ],
+    "groupsHeading": "Kelompok Direktori Referensi (Tahap 2 & 5)",
+    "groups": [
+      "Riset Kopi & Botani",
+      "Data Resmi Pemerintah & Pertanian",
+      "Dokumentasi Sejarah, Budaya & Origin",
+      "Riset Kesehatan & Publikasi Ilmiah",
+      "Peta, Gambar & Kredit Aset"
+    ]
+  },
+  "notFound": {
+    "eyebrow": "404 — Halaman Tidak Ditemukan",
+    "title": "Halaman yang Anda cari tidak tersedia",
+    "description": "Tautan mungkin telah berpindah atau belum tersedia pada tahap pengembangan saat ini.",
+    "cta": "Kembali ke Beranda"
+  }
+}

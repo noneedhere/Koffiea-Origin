@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "siteTitle": "Koffiea Origin — Indonesian Coffee Encyclopedia & Atlas",
+    "siteDescription": "A bilingual public educational platform exploring coffee fundamentals, Indonesia's diverse coffee origins, and evidence-based coffee and health insights."
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation menu",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "languageSwitcher": "Select language",
+    "breadcrumb": "Breadcrumb navigation"
+  },
+  "nav": {
+    "home": "Home",
+    "learn": "Learn",
+    "origins": "Origins",
+    "about": "About",
+    "references": "References"
+  },
+  "common": {
+    "phaseBadge": "Phase 1 — System Foundation",
+    "upcomingNoticeTitle": "Phase 1 Structural Shell",
+    "upcomingNoticeBody": "Core navigation, the Editorial Atlas design system, and bilingual routing are active. Verified factual datasets, interactive map layers, and articles will be populated in the upcoming stages.",
+    "exploreOrigins": "Explore Indonesian Origins",
+    "startLearning": "Start Learning",
+    "viewReferences": "View Sources & References",
+    "backToHome": "Back to Home",
+    "plannedSections": "Planned Section Architecture",
+    "statusFoundation": "Foundation Ready",
+    "statusNextPhase": "Scheduled in Next Phase"
+  },
+  "footer": {
+    "mission": "An independent public educational platform and digital atlas designed to explain coffee objectively and showcase Indonesia's coffee heritage to domestic and international readers.",
+    "exploreHeading": "Explore",
+    "projectHeading": "Project & Transparency",
+    "faqLink": "Frequently Asked Questions",
+    "feedbackLink": "Submit Feedback & Corrections",
+    "contactLink": "Contact & Collaboration",
+    "creditsNote": "All factual claims and published visual assets are structured to be traceable on the References page.",
+    "copyright": "Koffiea Origin — Non-commercial educational project by Zidane Rosyidi."
+  },
+  "home": {
+    "eyebrow": "Indonesian Coffee Encyclopedia & Atlas",
+    "title": "Exploring Coffee from Botanical Roots to Indonesia's Diverse Origins",
+    "subtitle": "Discover coffee fundamentals, regional origins across the Indonesian archipelago, and balanced health insights grounded in official sources and scientific literature.",
+    "pillar1Title": "Coffee Fundamentals",
+    "pillar1Desc": "Clear, approachable explanations covering botany, major species, post-harvest processing, roasting, and brewing methods.",
+    "pillar2Title": "Indonesian Origin Atlas",
+    "pillar2Desc": "Explore regional coffee profiles from Aceh to Highland Papua through an interactive map and source-verified directory.",
+    "pillar3Title": "Balanced Coffee & Science",
+    "pillar3Desc": "Objective summaries of peer-reviewed research on daily alertness, potential health associations, sleep impact, and evidence limits."
+  },
+  "learn": {
+    "eyebrow": "Coffee Knowledge Hub",
+    "title": "Learn About Coffee",
+    "subtitle": "Bilingual educational articles designed for both curious beginners and enthusiasts—from botany to evidence-based daily health.",
+    "categoriesHeading": "Core Learning Categories",
+    "categories": [
+      {
+        "title": "Coffee Fundamentals",
+        "description": "What coffee is, botany, cherry and bean anatomy, and the distinction between species and cultivars."
+      },
+      {
+        "title": "From Seed to Cup",
+        "description": "Cultivation, harvesting, post-harvest processing methods, drying, roasting, and extraction."
+      },
+      {
+        "title": "Coffee & Health",
+        "description": "Scientific evidence on alertness, daily activity, potential benefits, sleep quality, risks, and myths vs facts."
+      },
+      {
+        "title": "Coffee Types & Brewing",
+        "description": "Distinguishing botanical species, origins, beverage styles, and foundational brewing methods."
+      },
+      {
+        "title": "History & Culture",
+        "description": "Global coffee history alongside Indonesia's regional coffee heritage and farming traditions."
+      }
+    ]
+  },
+  "origins": {
+    "eyebrow": "Indonesian Coffee Atlas & Directory",
+    "title": "Indonesian Coffee Origins",
+    "subtitle": "Geographical exploration of Indonesia's coffee diversity through an interactive map, region and species filters, and officially documented profiles.",
+    "atlasTitle": "Interactive Indonesian Coffee Atlas (Phase 3)",
+    "atlasDescription": "The Leaflet map backed by local Indonesian GeoJSON, verified origin markers, and an accessible directory fallback will be built in Phase 3 right after data verification in Phase 2."
+  },
+  "about": {
+    "eyebrow": "About the Project",
+    "title": "About Koffiea Origin",
+    "subtitle": "Educational mission, editorial principles, developer profile, frequently asked questions, and community participation channels.",
+    "developerHeading": "Behind the Project",
+    "faqHeading": "Frequently Asked Questions",
+    "faqPlaceholder": "The keyboard-accessible FAQ accordion backed by local faq.json data will be populated in Phase 6.",
+    "feedbackHeading": "Community Feedback & Corrections",
+    "feedbackDescription": "Spotted a factual error, want to suggest an Indonesian coffee origin, or have feedback to improve the platform? Reach out via the official channels below.",
+    "feedbackCta": "Send Feedback via Email",
+    "correctionCta": "Report a Source Correction",
+    "contactHeading": "Contact & Collaboration"
+  },
+  "references": {
+    "eyebrow": "Transparency & Credibility",
+    "title": "Sources & References",
+    "subtitle": "Research methodology, official government and agricultural documentation, scientific publications, and visual asset attribution.",
+    "methodologyHeading": "Source Verification Principles",
+    "methodologyPoints": [
+      "Prioritizes official government records (DJKI, Ministry of Agriculture, BPS), botanical authorities (Kew, WCR, ICCRI), and peer-reviewed journals (BMJ, PubMed).",
+      "Distinguishes association from causation on health topics and avoids personal medical advice or dosage prescriptions.",
+      "Never publishes invented facts, unverified coordinates, fabricated flavor scores, or unattributed imagery."
+    ],
+    "groupsHeading": "Reference Directory Groups (Phase 2 & 5)",
+    "groups": [
+      "Coffee Research & Botany",
+      "Official Government & Agricultural Data",
+      "History, Culture & Origin Documentation",
+      "Health Research & Scientific Publications",
+      "Maps, Images & Asset Credits"
+    ]
+  },
+  "notFound": {
+    "eyebrow": "404 — Page Not Found",
+    "title": "The page you are looking for is unavailable",
+    "description": "The link may have moved or belongs to an upcoming development stage.",
+    "cta": "Return to Home"
+  }
+}

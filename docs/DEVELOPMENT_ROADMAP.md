@@ -1,0 +1,236 @@
+# Development Roadmap & Phased Execution Plan
+## Indonesian Coffee Encyclopedia & Discovery Platform
+
+> **Tujuan Dokumen:** Memandu pembangunan proyek secara **bertahap (incremental)** berdasarkan tingkat **kepentingan (importance)**, **urgensi (urgency)**, dan **ketergantungan teknis (dependencies)**.  
+> **Aturan Eksekusi:** Setiap tahap diselesaikan, diuji, dan ditinjau terlebih dahulu sebelum melangkah ke tahap berikutnya. Tidak ada pengembangan "langsung jadi sekaligus" agar kualitas kode, akurasi data, dan tampilan visual tetap terjaga.
+
+---
+
+## 1. Matriks Prioritas & Urgensi
+
+Pengurutan tahapan disusun mengikuti prinsip **Data & Fondasi → Fitur Inti (Signature) → Integrasi & Kredibilitas → Kualitas Rilis → Ekspansi**:
+
+| Prioritas | Kategori | Tahap | Alasan Kepentingan & Urgensi |
+|---|---|---|---|
+| **P0 (Kritis & Mendesak)** | Fondasi Data, Aset & Sistem Inti | **Tahap 0, Tahap 1, Tahap 2** | Tanpa data resmi terverifikasi, arsitektur i18n, design tokens, dan validator skema, halaman UI yang dibangun akan penuh *dummy* dan rawan *refactor* besar. |
+| **P1 (Inti MVP)** | Fitur Utama & Diferensiator | **Tahap 3, Tahap 4, Tahap 5** | Membangun nilai utama produk: Atlas Kopi Indonesia (*Origins*), Pusat Pengetahuan & Kesehatan (*Learn*), Entry Point (*Home*), dan Transparansi Sumber (*References*). |
+| **P2 (Kelengkapan Rilis)** | Halaman Pendukung & Siap Publikasi | **Tahap 6, Tahap 7** | Melengkapi identitas proyek/portofolio (*About*), lalu mengunci kualitas produksi melalui QA lintas perangkat, aksesibilitas, SEO, performa, dan *deploy* Rp0. |
+| **P3 (Opsional Pasca-MVP)** | Fitur Nilai Tambah | **Tahap 8** | Fitur pengayaan (Comparison, Glossary, Quiz, Statistik BPS/FAO) yang dikerjakan **hanya setelah** MVP stabil dan terpublikasi. |
+
+---
+
+## 2. Ringkasan Tracker Kemajuan
+
+| Tahap | Nama Tahap | Prioritas | Status | Gate / Syarat Lanjut |
+|---|---|---|---|---|
+| **Tahap 0** | Keputusan Produk, Riset Data Resmi & Kurasi Aset Legal | P0 | `[~] In Progress (0.1 Done)` | Dataset 8 origin + sumber inti terverifikasi & aset hero/origin legal siap |
+| **Tahap 1** | Inisialisasi Proyek, Design System & Fondasi Bilingual (i18n) | P0 | `[x] Done` | Build sukses, 5 shell halaman responsif, switch ID/EN berfungsi |
+| **Tahap 2** | Data Layer, Content Engine (MDX + JSON) & Validator Otomatis | P0 | `[ ] Not Started` | Script `validate:data` lolos 100% tanpa error |
+| **Tahap 3** | Fitur Signature: Halaman `Origins` (Atlas Peta + Direktori + Detail) | P1 | `[ ] Not Started` | Peta GeoJSON, filter sinkron, fallback daftar & 8 profil origin aktif |
+| **Tahap 4** | Pusat Pengetahuan: Halaman `Learn` (Artikel Umum & Kesehatan + Detail) | P1 | `[ ] Not Started` | Search/filter aktif, minimal 6 artikel ID/EN terverifikasi + sitasi inline |
+| **Tahap 5** | Halaman `Home` (Editorial Landing) & `References` (Source Hub) | P1 | `[ ] Not Started` | Seluruh preview Home dari data nyata, semua sitasi tertaut ke `/references` |
+| **Tahap 6** | Halaman `About` (Story, Portofolio Developer, FAQ, Feedback, Contact) | P2 | `[ ] Not Started` | FAQ keyboard-accessible, profil & jalur feedback valid terpasang |
+| **Tahap 7** | QA Menyeluruh, Aksesibilitas, SEO, Optimasi & Deployment Rp0 | P2 | `[ ] Not Started` | Lint/type-check/build bersih, audit responsif & SEO lolos, live URL aktif |
+| **Tahap 8** | Ekspansi Pasca-MVP (Comparison, Glossary, Quiz, Statistik, Origin+) | P3 | `[ ] Not Started` | Opsional bertahap setelah MVP live |
+
+---
+
+## 3. Rincian Tahapan Pengerjaan
+
+---
+
+### TAHAP 0 — Keputusan Produk, Verifikasi Data Resmi & Kurasi Aset Legal *(P0 — Urgent)*
+
+**Mengapa harus pertama?**  
+Dokumen `Coffee_Platform_Project_Structure.md` dan `Indonesian_Coffee_Official_Sources.md` mewajibkan nol data fiktif. Selain itu, audit `aset foto/` menemukan belum ada foto *landscape* resolusi tinggi maupun foto dokumenter origin Indonesia berlisensi jelas. Membereskan data dan aset di awal mencegah *rework* di tahap UI.
+
+**Ruang Lingkup Pekerjaan:**
+- [x] **0.1 Finalisasi Keputusan Pemilik Proyek:** Brand **Koffiea Origin**, hosting **Cloudflare Pages**, profil developer **Zidane Rosyidi** & link resmi, rekomendasi jalur feedback (`mailto:` + opsi form eksternal gratis), dan izin pengelolaan aset foto.
+- [ ] **0.2 Verifikasi Fakta 8 Origin Awal (`IDN-01` s.d. `IDN-08`):** Ekstrak dan verifikasi data dari Katalog IG DJKI 2026, Profil IG Kementan 2020, dan berita resmi DJKI (nama resmi IG, kabupaten/provinsi, ketinggian jika tercantum, spesies, metode proses, catatan sejarah/sensorik, koordinat representatif publik, dan status field yang belum tersedia).
+- [ ] **0.3 Susun Inventaris Referensi Terverifikasi:** Cek aksesibilitas URL/DOI utama (`SRC-DJKI`, `SRC-KEMENTAN`, `BOT-01..06`, `PROC-01..05`, `HIST-01..03`, `HEALTH-01..07`) dan tandai status `VERIFIED` / `NEEDS_REVIEW`.
+- [ ] **0.4 Akuisisi Peta GeoJSON Indonesia:** Unduh dan sederhanakan batas provinsi Indonesia berlisensi terbuka (`Natural Earth` Public Domain atau `geoBoundaries` dengan verifikasi lisensi & pembaruan provinsi Papua) menjadi file lokal ringan di `public/maps/`.
+- [ ] **0.5 Kurasi Aset Visual Legal:** Siapkan daftar foto legal terverifikasi (Wikimedia Commons untuk origin Indonesia, Unsplash/Pexels untuk hero *landscape* `>=1600px` & foto proses/brewing, BHL/Smithsonian/Rijksmuseum untuk ilustrasi botani/sejarah) lengkap dengan metadata atribusi (`author`, `url`, `license`).
+
+**Deliverable:** Dokumen/draf data terverifikasi (`origins`, `references`, `assets` metadata) dan file `indonesia-provinces.geojson` siap pakai.
+
+---
+
+### TAHAP 1 — Inisialisasi Proyek, Design System & Fondasi Bilingual *(P0 — Critical System)*
+
+**Mengapa penting & urgent?**  
+Menetapkan tulang punggung arsitektur aplikasi, sistem desain *Editorial Atlas*, dan routing dwibahasa (`/id` & `/en`) sehingga semua fitur selanjutnya dibangun di atas fondasi yang seragam dan bebas utang teknis.
+
+**Ruang Lingkup Pekerjaan:**
+- [x] **1.1 Setup Repository & Tooling:** Inisialisasi Next.js (App Router, TypeScript strict, Tailwind CSS, ESLint), konfigurasi `next.config` untuk *static export* (`output: 'export'`, pengaturan optimasi gambar kompatibel static hosting), serta inisialisasi Git (`.gitignore`).
+- [x] **1.2 Implementasi Design Tokens (`DESIGN_REFERENCE.md`):** Definisikan variabel warna (`Parchment`, `Soft White`, `Espresso`, `Deep Coffee`, `Coffee Brown`, `Terracotta`, `Warm Sand`, `Muted Olive`), skala tipografi (`Fraunces`/`Playfair Display` + `DM Sans`/`Inter`), spacing, radius, dan aturan `prefers-reduced-motion`.
+- [x] **1.3 Sistem Routing & i18n Statis:**
+  - Route `[locale]` mendukung `id` (default) dan `en` dengan `generateStaticParams`.
+  - Pengalihan root (`/`) ke `/id` yang kompatibel dengan static hosting.
+  - Kamus UI awal (`src/messages/id.json` dan `src/messages/en.json`) + helper i18n type-safe.
+- [x] **1.4 Shared Layout & UI Primitives:**
+  - `Header` (5 menu utama + active state), `MobileNavigation` (aksesibel keyboard), `LanguageSwitcher` (menjaga route/slug aktif), `SharedFooter`, `Breadcrumb`.
+  - Komponen dasar: `Container`, `SectionHeading`, `Button`, `Badge`, `EmptyState`.
+- [x] **1.5 Shell 5 Halaman Utama:** Buat kerangka responsif untuk `/[locale]`, `/[locale]/learn`, `/[locale]/origins`, `/[locale]/about`, dan `/[locale]/references` untuk memverifikasi alur navigasi dan responsivitas sejak dini.
+
+**Acceptance Check:** `npm run lint`, `npm run type-check`, dan `npm run build` sukses; navigasi 5 menu dan pergantian bahasa ID ↔ EN bekerja mulus di desktop & mobile.
+
+---
+
+### TAHAP 2 — Data Layer, Content Engine & Validasi Otomatis *(P0 — Critical System)*
+
+**Mengapa sebelum membangun halaman fitur?**  
+Website ini berarsitektur *data-driven* dan *single source of truth*. Memastikan skema data, loader MDX/JSON, dan validator berjalan sebelum mengisi konten mencegah inkonsistensi sitasi, koordinat salah, atau error saat *static export*.
+
+**Ruang Lingkup Pekerjaan:**
+- [ ] **2.1 Definisi TypeScript Contracts (`src/types/`):** Tipe ketat untuk `CoffeeOrigin`, `Region`, `ArticleMeta`, `Source`, `ImageAsset`, `FAQItem`, `Locale`.
+- [ ] **2.2 Populate File Data Terstruktur (`src/data/`):** Buat `regions.json`, `references.json`, `assets.json`, `origins.json`, dan `faq.json` menggunakan hasil verifikasi Tahap 0.
+- [ ] **2.3 Content Loader (`src/lib/content/`):**
+  - Loader JSON untuk origins, regions, references, assets, FAQ.
+  - Loader MDX untuk `src/content/articles/id/` dan `src/content/articles/en/` lengkap dengan parsing frontmatter, penghitungan otomatis `readingTime`, dan ekstraksi heading untuk *Table of Contents*.
+- [ ] **2.4 Reusable Search & Filter Utilities (`src/lib/search/`):** Fungsi pencarian *case-insensitive* dan penyaringan multi-kriteria (client-side, pure TypeScript, mudah diuji).
+- [ ] **2.5 Automated Validation Script (`scripts/validate-data.ts`):**
+  - Validasi skema (Zod) semua file JSON & frontmatter MDX.
+  - Pastikan setiap `sourceId` pada origin/artikel benar-benar ada di `references.json`.
+  - Pastikan setiap `assetId`/gambar terdaftar di `assets.json` dengan status lisensi tercatat.
+  - Pastikan koordinat berada dalam batas wilayah Indonesia (`[lon, lat]` GeoJSON valid) dan tidak ada duplikasi slug.
+
+**Acceptance Check:** `npm run validate:data` berjalan cepat dan lolos 100% pada dataset awal.
+
+---
+
+### TAHAP 3 — Fitur Signature: Halaman `Origins` (Atlas Kopi Indonesia & Profil Origin) *(P1 — Core MVP)*
+
+**Mengapa didahulukan di antara fitur halaman?**  
+Eksplorasi origin kopi Indonesia melalui peta interaktif adalah **fitur pembeda utama (signature feature)** yang mewujudkan misi promosi kopi Indonesia sekaligus menjadi daya tarik utama portofolio web development.
+
+**Ruang Lingkup Pekerjaan:**
+- [ ] **3.1 Interactive Coffee Atlas (`src/components/map/`):**
+  - Integrasi Leaflet (`client-only` dengan `next/dynamic`) memuat `public/maps/indonesia-provinces.geojson`.
+  - Styling peta bernuansa *Editorial Atlas* sesuai palet `DESIGN_REFERENCE.md`.
+  - Marker kustom untuk 8 origin terverifikasi + `MapMarkerPopup` (nama, provinsi, ringkasan, CTA `View Details`).
+  - Kontrol zoom, tombol *Reset View*, pencegahan *scroll trapping*, dan **`AtlasFallbackList`** aksesibel jika peta gagal/lambat dimuat atau saat navigasi keyboard.
+- [ ] **3.2 Synchronized Coffee Directory (`/[locale]/origins`):**
+  - `SearchBar` (cari nama kopi, nama alternatif, provinsi, tag terverifikasi) + `FilterBar` (Pulau/Region, Provinsi, Spesies).
+  - Sinkronisasi real-time antara hasil filter direktori dan marker aktif di peta.
+  - `OriginCard` grid, `result count`, tombol *Reset*, dan `EmptyState`.
+- [ ] **3.3 Template Reusable Origin Detail (`/[locale]/origins/[slug]`):**
+  - Bangun 9 blok profil origin sesuai PRD Bagian 4.4 (Hero, Snapshot Faktual, Geography + konteks peta mini, History & Culture, Characteristics naratif + disclaimer variasi rasa, Cultivation & Processing, Status IG resmi, References & Asset Credits, Related Origins & Articles).
+  - Penanganan rapi untuk field yang belum tersedia (`Data belum tersedia` / sembunyikan secara konsisten).
+- [ ] **3.4 Konten Lengkap 8 Origin Awal (ID & EN):** Pastikan seluruh 8 origin (`Gayo`, `Sumatera Mandailing`, `Java Preanger`, `Java Ijen-Raung`, `Kintamani Bali`, `Toraja`, `Flores Bajawa`, `Baliem Wamena`) terisi lengkap dalam Bahasa Indonesia & Inggris berdasarkan sumber resmi.
+
+**Acceptance Check:** Semua 8 halaman `/id/origins/[slug]` dan `/en/origins/[slug]` ter-generate statis; filter dan peta 100% sinkron; keyboard & mobile usability teruji.
+
+---
+
+### TAHAP 4 — Pusat Pengetahuan: Halaman `Learn` & Artikel Berbasis Bukti *(P1 — Core MVP)*
+
+**Mengapa tahap ke-4?**  
+Mewujudkan dua pilar misi proyek lainnya: edukasi pengetahuan umum kopi untuk masyarakat awam serta penyadaran manfaat & risiko kesehatan kopi berbasis bukti ilmiah.
+
+**Ruang Lingkup Pekerjaan:**
+- [ ] **4.1 Halaman Knowledge Hub (`/[locale]/learn`):**
+  - Page Header editorial, navigasi 5 kategori inti (*Coffee Fundamentals*, *From Seed to Cup*, *Coffee & Health*, *Coffee Types & Brewing*, *History & Culture*).
+  - Kombinasi `SearchBar` + filter kategori + `result count` + reset + `EmptyState`.
+  - Sorotan *Featured Article* + grid `ArticleCard` (dengan estimasi waktu baca).
+- [ ] **4.2 Template Reusable Article Detail (`/[locale]/learn/[slug]`):**
+  - Breadcrumb, header artikel + cover & kredit foto, *Table of Contents* responsif dengan anchor heading.
+  - Custom MDX Components: `<SourceCitation id="..." />` (link ke bibliografi artikel & `/references#id`), `<EvidenceNote />` (untuk catatan keterbatasan studi kesehatan / asosiasi vs kausalitas), tabel perbandingan taksonomi/proses yang responsif tanpa overflow.
+  - Bibliografi khusus artikel, tanggal peninjauan, serta *Related Articles* & *Related Origins*.
+- [ ] **4.3 Penulisan 6 Artikel Inti Terverifikasi (ID & EN):**
+  1. *Mengenal Kopi: Botani, Buah, dan 4 Spesies Utama* (`Coffee Fundamentals`)
+  2. *Dari Biji ke Cangkir: Panen, Proses Pascapanen, dan Roasting* (`From Seed to Cup`)
+  3. *Kopi dan Kesehatan Sehari-hari: Fokus, Aktivitas, dan Bukti Ilmiah Jangka Panjang* (`Coffee & Health`)
+  4. *Kafein, Kualitas Tidur, Risiko, dan Mitos vs Fakta Kopi* (`Coffee & Health`)
+  5. *Jenis Minuman Kopi dan Pengenalan Metode Penyeduhan* (`Coffee Types & Brewing`)
+  6. *Sejarah Kopi Dunia dan Warisan Kopi di Nusantara* (`History & Culture`)
+
+**Acceptance Check:** Seluruh artikel ID & EN ter-render rapi dengan tipografi nyaman dibaca (`65–72ch`), setiap klaim kesehatan memiliki sitasi ilmiah valid dan nada berimbang, tidak ada horizontal overflow pada tabel di mobile.
+
+---
+
+### TAHAP 5 — Halaman `Home` (Editorial Landing) & `References` (Source Hub) *(P1 — Core MVP)*
+
+**Mengapa dibangun setelah Tahap 3 & 4?**  
+Halaman `Home` merangkum dan menautkan ke data nyata dari `Origins` dan `Learn` (bukan hardcoded/placeholder), sementara `References` mengonsolidasikan seluruh sitasi dan kredit aset yang sudah dipakai di seluruh artikel & profil origin.
+
+**Ruang Lingkup Pekerjaan:**
+- [ ] **5.1 Halaman Home (`/[locale]/page.tsx`) — 9 Section Lengkap:**
+  1. Editorial Hero + CTA ke `/origins` dan `/learn`
+  2. Introduction to Coffee (editorial split + visual bersih)
+  3. Indonesian Coffee Heritage (identitas kopi Indonesia + CTA `/origins`)
+  4. Explore Indonesian Coffee (`FeaturedOriginGrid` dari `origins.json` + preview visual peta + CTA)
+  5. From Seed to Cup (`JourneyTimeline` interaktif ringan + CTA artikel proses)
+  6. Coffee & Science (preview berimbang kesehatan & aktivitas harian + CTA kategori Health)
+  7. Featured Knowledge (`ArticleCardGrid` dari MDX articles)
+  8. Source Transparency (trust banner ringkas + CTA `/references`)
+  9. Shared Footer
+- [ ] **5.2 Halaman References (`/[locale]/references`):**
+  - Page Header & *Research Methodology* (cara verifikasi, pemisahan fakta, keterbatasan bukti).
+  - *Reference Directory* terkelompok dalam 5 kategori (Botany, Official Gov/Agri, History/Culture, Health Science, Maps & Image Credits) membaca langsung dari `references.json` & `assets.json`.
+  - Anchor ID stabil (`#SRC-DJKI`, `#HEALTH-01`, dll.) + filter/pencarian kategori referensi.
+  - Bagian *Update & Corrections Policy* tertaut ke `/about#feedback`.
+
+**Acceptance Check:** Seluruh CTA di Home mengarah ke konten hidup (0 broken link); klik sitasi dari halaman artikel/origin berhasil melompat tepat ke entri di `/references`.
+
+---
+
+### TAHAP 6 — Halaman `About` (Identitas Proyek, Portofolio, FAQ, Feedback & Contact) *(P2 — Supporting MVP)*
+
+**Mengapa tahap ke-6?**  
+Menyempurnakan narasi proyek, menampilkan profil pengembang sebagai karya portofolio, serta membuka jalur transparansi, koreksi publik, dan kolaborasi.
+
+**Ruang Lingkup Pekerjaan:**
+- [ ] **6.1 Implementasi 7 Section `/[locale]/about`:**
+  1. *About the Project*
+  2. *Mission & Vision*
+  3. *Behind the Project* (profil pengembang & tautan portofolio/GitHub resmi)
+  4. *Editorial Principles*
+  5. *FAQ (`#faq`)* menggunakan komponen `FAQAccordion` aksesibel keyboard (data dari `faq.json`, ID & EN)
+  6. *Community Feedback (`#feedback`)* dengan CTA ke formulir eksternal gratis yang valid
+  7. *Contact / Collaboration (`#contact`)*
+
+**Acceptance Check:** Anchor `#faq`, `#feedback`, dan `#contact` bekerja dari halaman lain (mis. footer & `/references`); seluruh tombol/link valid; tidak ada testimoni atau form palsu.
+
+---
+
+### TAHAP 7 — QA Menyeluruh, Aksesibilitas, SEO, Optimasi & Deployment Rp0 *(P2 — Release Quality)*
+
+**Mengapa krusial sebelum publikasi?**  
+Tahap ini memastikan website benar-benar layak dipamerkan sebagai portofolio profesional dan ramah diakses publik domestik maupun internasional.
+
+**Ruang Lingkup Pekerjaan:**
+- [ ] **7.1 Uji Responsif & Bilingual:** Verifikasi semua 5 halaman + 2 template detail di viewport Mobile (360px), Tablet (768px), dan Desktop (1280px+) untuk Bahasa Indonesia & Inggris; pastikan teks panjang tidak merusak layout dan nol horizontal overflow.
+- [ ] **7.2 Audit Aksesibilitas & Motion:** Cek navigasi keyboard (tab order, focus ring, modal/drawer mobile, accordion, fallback peta), kontras warna WCAG AA, `alt` text semua gambar, serta uji mode `prefers-reduced-motion`.
+- [ ] **7.3 SEO Teknis & Metadata:**
+  - Unik `<title>`, `<meta name="description">`, dan OpenGraph untuk setiap halaman/slug/locale.
+  - Implementasi `canonical` dan `hreflang` (`id`, `en`, `x-default`).
+  - Generasi `sitemap.xml` dan `robots.txt` untuk static export.
+- [ ] **7.4 Optimasi Performa & Bundle:** Konversi/kompresi gambar ke WebP, lazy-loading gambar *below-the-fold*, verifikasi ukuran GeoJSON & JS bundle, uji Lighthouse.
+- [ ] **7.5 Audit Integritas Akhir:** Pastikan 0 placeholder/dummy teks tersisa, 100% aset foto terpublikasi memiliki lisensi & kredit di `/references`, `npm run validate:data`, `npm run lint`, `npm run type-check`, dan `npm run build` bersih.
+- [ ] **7.6 Dokumentasi & Deployment Gratis (Rp0):**
+  - Tulis `README.md` komprehensif (cara install, dev, build, deploy, cara menambah origin/artikel/terjemahan/referensi baru, serta catatan batas free tier).
+  - Deploy static build ke Cloudflare Pages atau Vercel Hobby dan verifikasi live URL.
+
+**Acceptance Check:** Seluruh 10 Acceptance Criteria MVP pada `Coffee_Platform_Project_Structure.md` §8 terpenuhi 100%.
+
+---
+
+### TAHAP 8 — Ekspansi Pasca-MVP (Opsional, Bertahap & Tetap Rp0) *(P3 — Enhancements)*
+
+Dikerjakan per fitur setelah MVP stabil dan rilis publik:
+- [ ] **8.1 Origin Comparison Tool (Client-Side):** Membandingkan 2 origin Indonesia berdampingan pada atribut terdokumentasi (wilayah, spesies, altitude, proses, profil naratif) tanpa ranking/skor fiktif.
+- [ ] **8.2 Penambahan Origin Nusantara Lanjutan:** Menambahkan `IDN-09` (Robusta Temanggung), `IDN-10` (Liberika Tungkal Jambi), dan origin IG resmi lainnya cukup melalui pembaruan `origins.json` + aset legal.
+- [ ] **8.3 Interactive Coffee Glossary:** Kamus istilah kopi (botani, pascapanen, penyeduhan) dengan pencarian instan dan tautan silang ke artikel `Learn`.
+- [ ] **8.4 Visualisasi Data Produksi Kopi (BPS & FAOSTAT):** Grafik produksi kopi per provinsi Indonesia & posisi Indonesia secara global dengan tahun, satuan, catatan metodologi, dan sitasi resmi.
+- [ ] **8.5 Coffee Knowledge Quiz (Client-Side):** Kuis edukatif berbasis sumber (tanpa login/DB) dengan penjelasan jawaban & tautan ke artikel terkait.
+- [ ] **8.6 Community Feedback Publik Terkurasi:** Menampilkan tanggapan nyata pengunjung yang telah disetujui secara eksplisit (opsional).
+
+---
+
+## 4. Alur Kerja Per Tahap (Working Agreement)
+
+Setiap kali pemilik proyek meminta memulai satu tahap (contoh: *"Mulai Tahap 0"* atau *"Lanjut ke Tahap 1"*), siklus kerja standar adalah:
+1. **Kickoff & Plan Singkat:** Konfirmasi ruang lingkup sub-tugas tahap tersebut dan prasyaratnya.
+2. **Implementasi Terfokus:** Kerjakan hanya ruang lingkup tahap berjalan tanpa melompat ke tahap lain.
+3. **Verifikasi Nyata:** Jalankan pemeriksaan (validator data, lint, type-check, build, atau uji visual sesuai tahap).
+4. **Laporan & Review:** Laporkan hasil, file yang berubah, serta keterbatasan/catatan terbuka kepada pemilik proyek, lalu perbarui status pada tabel tracker di Bagian 2 dokumen ini sebelum melanjutkan ke tahap berikutnya.
