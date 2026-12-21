@@ -1,0 +1,77 @@
+[
+  {
+    "id": "sumatra",
+    "name": {
+      "id": "Sumatera",
+      "en": "Sumatra"
+    },
+    "description": {
+      "id": "Jajaran pegunungan Bukit Barisan dari Aceh hingga Sumatera Utara menjadi sentra utama Arabika dataran tinggi Indonesia dengan tradisi pengolahan khas.",
+      "en": "The Bukit Barisan mountain range from Aceh to North Sumatra forms one of Indonesia's primary highland Arabica corridors with distinct post-harvest traditions."
+    },
+    "geoBoundsHint": {
+      "center": [98.5, 2.5],
+      "zoom": 6
+    }
+  },
+  {
+    "id": "java",
+    "name": {
+      "id": "Jawa",
+      "en": "Java"
+    },
+    "description": {
+      "id": "Salah satu wilayah bersejarah perkembangan budidaya kopi di Nusantara sejak era kolonial, dengan sentra vulkanik dari dataran tinggi Priangan hingga lereng Ijen-Raung.",
+      "en": "One of the earliest documented coffee-growing islands in the Indonesian archipelago, spanning volcanic highlands from Priangan in West Java to the Ijen-Raung slopes in East Java."
+    },
+    "geoBoundsHint": {
+      "center": [110.2, -7.4],
+      "zoom": 7
+    }
+  },
+  {
+    "id": "bali-nusa-tenggara",
+    "name": {
+      "id": "Bali & Nusa Tenggara",
+      "en": "Bali & Nusa Tenggara"
+    },
+    "description": {
+      "id": "Kawasan kepulauan vulkanik di Indonesia bagian tengah-selatan, dikenal melalui sistem pertanian tradisional Subak Abian di Kintamani dan dataran tinggi vulkanik Flores.",
+      "en": "A volcanic island arc in south-central Indonesia, noted for traditional Subak Abian coffee farming in Kintamani and highland volcanic soils across Flores."
+    },
+    "geoBoundsHint": {
+      "center": [118.2, -8.5],
+      "zoom": 7
+    }
+  },
+  {
+    "id": "sulawesi",
+    "name": {
+      "id": "Sulawesi",
+      "en": "Sulawesi"
+    },
+    "description": {
+      "id": "Dataran tinggi pegunungan di Sulawesi Selatan, khususnya kawasan Toraja, merupakan sentra kopi Arabika yang erat kaitannya dengan budaya dan komunitas petani setempat.",
+      "en": "The mountainous highlands of South Sulawesi, notably the Toraja region, host Arabica coffee cultivation closely tied to local highland communities and heritage."
+    },
+    "geoBoundsHint": {
+      "center": [119.9, -2.9],
+      "zoom": 7
+    }
+  },
+  {
+    "id": "papua",
+    "name": {
+      "id": "Papua",
+      "en": "Papua"
+    },
+    "description": {
+      "id": "Kawasan pegunungan tengah di timur Indonesia, termasuk Lembah Baliem di Papua Pegunungan, tempat kopi Arabika tumbuh pada ketinggian sejuk secara tradisional.",
+      "en": "Indonesia's eastern central highlands, including the Baliem Valley in Highland Papua, where Arabica coffee is cultivated at cool high elevations using traditional practices."
+    },
+    "geoBoundsHint": {
+      "center": [138.9, -4.1],
+      "zoom": 7
+    }
+  }
+]

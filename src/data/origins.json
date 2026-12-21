@@ -1,0 +1,586 @@
+[
+  {
+    "id": "IDN-01",
+    "slug": "gayo",
+    "name": {
+      "id": "Kopi Arabika Gayo",
+      "en": "Gayo Arabica Coffee"
+    },
+    "alternativeNames": ["Gayo Highland", "Aceh Gayo", "Kopi Gayo"],
+    "regionId": "sumatra",
+    "province": {
+      "id": "Aceh",
+      "en": "Aceh"
+    },
+    "regencies": ["Aceh Tengah", "Bener Meriah", "Gayo Lues"],
+    "coordinates": {
+      "lon": 96.842,
+      "lat": 4.627,
+      "precisionNote": {
+        "id": "Koordinat representatif wilayah Dataran Tinggi Gayo (sekitar Takengon, Aceh Tengah), bukan titik koordinat kebun tertentu.",
+        "en": "Representative regional coordinates for the Gayo Highlands (near Takengon, Central Aceh), not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 900,
+      "max": 1700,
+      "note": {
+        "id": "Rentang ketinggian budidaya di Dataran Tinggi Gayo menurut dokumentasi IG DJKI.",
+        "en": "Documented cultivation elevation range across the Gayo Highlands per DJKI GI records."
+      }
+    },
+    "processingMethods": ["Wet-hulled (Giling Basah)", "Washed", "Honey", "Natural"],
+    "summary": {
+      "id": "Kopi Arabika dataran tinggi dari Aceh Tengah, Bener Meriah, dan Gayo Lues yang menjadi salah satu origin kopi Indonesia paling dikenal di pasar domestik dan internasional.",
+      "en": "A highland Arabica coffee grown across Central Aceh, Bener Meriah, and Gayo Lues—one of Indonesia's most recognized coffee origins both domestically and internationally."
+    },
+    "geography": {
+      "id": "Dibudidayakan di kawasan Dataran Tinggi Gayo pada lereng pegunungan Bukit Barisan di Provinsi Aceh, mencakup Kabupaten Aceh Tengah, Bener Meriah, dan Gayo Lues pada ketinggian 900 hingga 1.700 mdpl dengan iklim pegunungan tropis yang sejuk.",
+      "en": "Cultivated in the Gayo Highlands along the Bukit Barisan range in Aceh Province, spanning Central Aceh, Bener Meriah, and Gayo Lues regencies at elevations between 900 and 1,700 meters above sea level in a cool tropical highland climate."
+    },
+    "historyAndCulture": {
+      "id": "Budidaya kopi di Dataran Tinggi Gayo berkembang sejak awal abad ke-20 dan telah menjadi tulang punggung ekonomi sekaligus bagian kuat dari identitas sosial budaya masyarakat Gayo, didukung oleh jaringan koperasi petani lokal.",
+      "en": "Coffee cultivation in the Gayo Highlands expanded from the early 20th century onward and has become both an economic pillar and a defining cultural heritage of the Gayo community, supported by longstanding smallholder cooperatives."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Dokumentasi Indikasi Geografis umumnya menggambarkan Kopi Arabika Gayo memiliki karakter aroma kompleks, keasaman seimbang, serta body yang kuat dengan nuansa rempah dan manis bersih yang berbeda-beda mengikuti metode pengolahan.",
+        "en": "Geographical Indication records generally describe Gayo Arabica as having complex aromatics, balanced acidity, and a full body with clean sweetness and subtle spice notes that vary by post-harvest processing."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Mayoritas diproduksi oleh petani rakyat di bawah pohon penaung. Selain metode tradisional giling basah (wet-hulled) yang umum di Sumatera, banyak produsen di Gayo juga menerapkan metode washed, honey, dan natural.",
+      "en": "Predominantly grown by smallholder farmers under shade trees. Alongside Sumatra's traditional wet-hulled (giling basah) method, many Gayo producers also apply washed, honey, and natural processing."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Gayo",
+      "registrationNumber": "IDG000000005",
+      "registrationDate": "2010-04-28",
+      "status": "REGISTERED"
+    },
+    "coverAssetId": null,
+    "tags": ["aceh", "sumatra", "arabica", "indikasi-geografis", "giling-basah"],
+    "sourceIds": ["IDN-01", "SRC-DJKI", "SRC-KEMENTAN"],
+    "relatedOriginSlugs": ["sumatera-mandailing", "toraja", "java-preanger"],
+    "featured": true,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "IDN-02",
+    "slug": "sumatera-mandailing",
+    "name": {
+      "id": "Kopi Arabika Sumatera Mandailing",
+      "en": "Sumatra Mandailing Arabica Coffee"
+    },
+    "alternativeNames": ["Mandheling", "Sumatra Mandheling", "Kopi Mandailing"],
+    "regionId": "sumatra",
+    "province": {
+      "id": "Sumatera Utara",
+      "en": "North Sumatra"
+    },
+    "regencies": ["Mandailing Natal"],
+    "coordinates": {
+      "lon": 99.561,
+      "lat": 0.854,
+      "precisionNote": {
+        "id": "Koordinat representatif wilayah Kabupaten Mandailing Natal, Sumatera Utara, bukan titik koordinat kebun tertentu.",
+        "en": "Representative regional coordinates for Mandailing Natal Regency, North Sumatra, not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 900,
+      "max": 1400,
+      "note": {
+        "id": "Sentra utama di dataran tinggi Bukit Barisan (sebagian lahan lokal mencapai ketinggian lebih tinggi tergantung topografi).",
+        "en": "Primary highland production zone in the Bukit Barisan range (some localized plots extend higher depending on topography)."
+      }
+    },
+    "processingMethods": ["Semi-washed / Wet-hulled (Giling Basah)", "Washed"],
+    "summary": {
+      "id": "Kopi Arabika dataran tinggi dari kawasan Mandailing Natal, Sumatera Utara, yang dikenal luas dalam sejarah perdagangan kopi Sumatera.",
+      "en": "A highland Arabica coffee from Mandailing Natal, North Sumatra, rooted in Sumatra's storied coffee trade heritage."
+    },
+    "geography": {
+      "id": "Tumbuh di jajaran pegunungan Bukit Barisan di Kabupaten Mandailing Natal (seperti Ulu Pungkut, Kotanopan, Pakantan, Puncak Sorik Marapi, Panyabungan Timur, dan Batang Natal) pada ketinggian sekitar 900 hingga 1.400 mdpl.",
+      "en": "Grown across the Bukit Barisan highlands of Mandailing Natal Regency—including Ulu Pungkut, Kotanopan, Pakantan, Puncak Sorik Marapi, East Panyabungan, and Batang Natal—at elevations around 900 to 1,400 meters above sea level."
+    },
+    "historyAndCulture": {
+      "id": "Nama Mandailing telah lama populer di perdagangan internasional dengan ejaan dagang 'Mandheling'. Secara resmi, cakupan Indikasi Geografis Kopi Arabika Sumatera Mandailing merujuk pada wilayah dan standar produksi yang terdaftar di DJKI—tidak otomatis identik dengan seluruh kopi berlabel dagang 'Mandheling' di pasar global.",
+      "en": "The region's name became internationally renowned under the trade spelling 'Mandheling'. Officially, the registered Sumatra Mandailing Geographical Indication defines a specific protected territory and production standard in DJKI records and is not automatically identical to every commercial lot marketed globally as 'Mandheling'."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Secara umum didokumentasikan memiliki karakter body yang kental dan kuat, keasaman lembut, serta nuansa manis dan rempah khas pengolahan semi-washed / giling basah Sumatera.",
+        "en": "Commonly documented as exhibiting a heavy, syrupy body, gentle acidity, and rich sweet-herbal spice notes typical of Sumatran semi-washed / wet-hulled coffees."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Umumnya diolah menggunakan metode pengolahan basah atau semi-washed (giling basah) oleh petani rakyat di lereng pegunungan dengan binaan Masyarakat Perlindungan Indikasi Geografis (MPIG) setempat.",
+      "en": "Predominantly processed via wet or semi-washed (wet-hulled) methods by highland smallholder farmers supported by the local Geographical Indication Protection Society (MPIG)."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Sumatera Mandailing",
+      "registrationNumber": "IDG000000048",
+      "registrationDate": "2016-09-09",
+      "status": "REGISTERED",
+      "notes": {
+        "id": "Nama dagang 'Mandheling' di pasar bebas tidak otomatis identik dengan cakupan hukum IG Kopi Arabika Sumatera Mandailing.",
+        "en": "The commercial trade name 'Mandheling' is not automatically synonymous with the legal GI scope of Sumatra Mandailing Arabica Coffee."
+      }
+    },
+    "coverAssetId": null,
+    "tags": ["sumatera-utara", "sumatra", "arabica", "indikasi-geografis", "mandheling"],
+    "sourceIds": ["IDN-02", "SRC-DJKI", "SRC-KEMENTAN"],
+    "relatedOriginSlugs": ["gayo", "java-preanger", "toraja"],
+    "featured": true,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "IDN-03",
+    "slug": "java-preanger",
+    "name": {
+      "id": "Kopi Arabika Java Preanger",
+      "en": "Java Preanger Arabica Coffee"
+    },
+    "alternativeNames": ["Priangan", "Java Priangan", "Kopi Sunda", "Jawa Barat"],
+    "regionId": "java",
+    "province": {
+      "id": "Jawa Barat",
+      "en": "West Java"
+    },
+    "regencies": ["Bandung", "Bandung Barat", "Garut", "Cianjur", "Sumedang", "Subang", "Purwakarta"],
+    "coordinates": {
+      "lon": 107.618,
+      "lat": -7.194,
+      "precisionNote": {
+        "id": "Koordinat representatif kawasan dataran tinggi Priangan (sekitar Pangalengan/Gunung Malabar, Kabupaten Bandung), bukan titik kebun tertentu.",
+        "en": "Representative regional coordinates for the Priangan highlands (near Pangalengan / Mount Malabar, Bandung Regency), not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 1000,
+      "max": 1700
+    },
+    "processingMethods": ["Washed (Full Washed)", "Honey", "Natural"],
+    "summary": {
+      "id": "Warisan kopi Arabika dataran tinggi Priangan, Jawa Barat, yang memiliki akar sejarah panjang sejak abad ke-18 dan ke-19.",
+      "en": "Highland Arabica coffee from West Java's Priangan mountains, carrying a documented history stretching back to the 18th and 19th centuries."
+    },
+    "geography": {
+      "id": "Tersebar di gugusan pegunungan vulkanik dataran tinggi Priangan, Jawa Barat—meliputi kawasan Gunung Malabar, Patuha, Tilu, Papandayan, Cikuray, Burangrang, dan Tangkuban Parahu—pada ketinggian 1.000 hingga 1.700 mdpl.",
+      "en": "Grown across the volcanic mountain ranges of West Java's Priangan highlands—including Mount Malabar, Patuha, Tilu, Papandayan, Cikuray, Burangrang, and Tangkuban Parahu—at 1,000 to 1,700 meters above sea level."
+    },
+    "historyAndCulture": {
+      "id": "Kawasan Priangan (Preanger) merupakan salah satu pusat awal budidaya kopi komersial di Nusantara pada era kolonial Belanda (sistem Preangerstelsel) yang turut memopulerkan sebutan 'Java' sebagai identik dengan kopi di dunia internasional.",
+      "en": "The Priangan ('Preanger') highlands were among the earliest commercial coffee-growing centers in the archipelago during the Dutch colonial era (the Preangerstelsel period), helping make the word 'Java' globally synonymous with coffee."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Umumnya dikenal melalui karakter cangkir yang bersih dengan keasaman cerah, nuansa manis dan aroma flora atau buah yang menonjol pada proses washed, serta karakter lebih manis dan kompleks pada proses honey dan natural.",
+        "en": "Generally recognized for a clean cup profile with bright acidity and floral or fruity aromatics in washed lots, alongside sweeter, fuller expressions in honey and natural processes."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Petani dan pengolah di kawasan Java Preanger menerapkan beragam metode pascapanen modern maupun tradisional, meliputi full washed, honey, hingga natural, dengan pembinaan mutu bersama MPIG Java Preanger.",
+      "en": "Producers across Java Preanger employ a range of post-harvest methods—including full washed, honey, and natural processing—under quality coordination with MPIG Java Preanger."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Java Preanger",
+      "registrationNumber": "IDG000000022",
+      "registrationDate": "2013-09-10",
+      "status": "REGISTERED"
+    },
+    "coverAssetId": null,
+    "tags": ["jawa-barat", "java", "arabica", "indikasi-geografis", "priangan", "sejarah"],
+    "sourceIds": ["IDN-03", "SRC-DJKI", "HIST-02", "HIST-03"],
+    "relatedOriginSlugs": ["java-ijen-raung", "kintamani-bali", "gayo"],
+    "featured": true,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "IDN-04",
+    "slug": "java-ijen-raung",
+    "name": {
+      "id": "Kopi Arabika Java Ijen-Raung",
+      "en": "Java Ijen-Raung Arabica Coffee"
+    },
+    "alternativeNames": ["Ijen Raung", "Kopi Bondowoso", "Blue Mountain of Java"],
+    "regionId": "java",
+    "province": {
+      "id": "Jawa Timur",
+      "en": "East Java"
+    },
+    "regencies": ["Bondowoso", "Situbondo", "Banyuwangi"],
+    "coordinates": {
+      "lon": 114.155,
+      "lat": -8.042,
+      "precisionNote": {
+        "id": "Koordinat representatif kawasan dataran tinggi lereng Ijen-Raung (wilayah Bondowoso–Banyuwangi, Jawa Timur), bukan titik kebun tertentu.",
+        "en": "Representative regional coordinates for the Ijen-Raung highland plateau (Bondowoso–Banyuwangi area, East Java), not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 800,
+      "max": 2000,
+      "note": {
+        "id": "Sentra utama budidaya umumnya berada di atas 900–1.000 mdpl di sekitar kaldera Ijen dan lereng Raung.",
+        "en": "Primary Arabica cultivation zones are generally concentrated above 900–1,000 meters around the Ijen caldera and Raung slopes."
+      }
+    },
+    "processingMethods": ["Washed", "Natural"],
+    "summary": {
+      "id": "Kopi Arabika dari lereng vulkanik Pegunungan Ijen dan Raung yang mencakup Bondowoso, Situbondo, dan Banyuwangi di Jawa Timur.",
+      "en": "Arabica coffee grown on the volcanic slopes of Mount Ijen and Mount Raung across Bondowoso, Situbondo, and Banyuwangi in East Java."
+    },
+    "geography": {
+      "id": "Tumbuh di tanah vulkanik subur kawasan Dataran Tinggi Ijen dan lereng Gunung Raung yang melintasi Kabupaten Bondowoso, Situbondo, dan Banyuwangi di Jawa Timur pada rentang ketinggian 800 hingga 2.000 mdpl.",
+      "en": "Cultivated in fertile volcanic soils across the Ijen plateau and Mount Raung slopes spanning Bondowoso, Situbondo, and Banyuwangi regencies in East Java at elevations ranging from 800 to 2,000 meters above sea level."
+    },
+    "historyAndCulture": {
+      "id": "Kawasan Dataran Tinggi Ijen memiliki sejarah panjang perkebunan kopi Jawa Timur dan kini berkembang kuat melalui kolaborasi petani hutan rakyat, pemerintah daerah, serta lembaga penelitian kopi nasional (ICCRI/Puslitkoka).",
+      "en": "The Ijen plateau carries a deep East Javanese estate and agroforestry heritage, strengthened today through partnerships among smallholder forest-farming communities, regional institutions, and the Indonesian Coffee and Cocoa Research Institute (ICCRI)."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Dokumentasi resmi menggambarkan profil yang seimbang dengan keasaman segar, aroma flora atau buah, serta sentuhan manis rempah lembut yang mencerminkan tanah vulkanik Ijen-Raung.",
+        "en": "Official documentation describes a balanced cup featuring crisp acidity, floral or fruity notes, and gentle sweet-spice undertones shaped by Ijen-Raung's volcanic terrain."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Dibudidayakan di bawah tutupan pohon penaung kawasan pegunungan dengan penerapan proses pascapanen basah (washed) maupun kering (natural) untuk menjaga standar kualitas ekspor kopi spesialti.",
+      "en": "Cultivated under highland shade canopy using washed and natural post-harvest methods guided toward specialty export standards."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Java Ijen-Raung",
+      "registrationNumber": "IDG000000023",
+      "registrationDate": "2013-09-10",
+      "status": "REGISTERED"
+    },
+    "coverAssetId": null,
+    "tags": ["jawa-timur", "java", "arabica", "indikasi-geografis", "ijen", "bondowoso"],
+    "sourceIds": ["IDN-04", "SRC-DJKI", "SRC-ICCRI"],
+    "relatedOriginSlugs": ["java-preanger", "kintamani-bali", "flores-bajawa"],
+    "featured": false,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "IDN-05",
+    "slug": "kintamani-bali",
+    "name": {
+      "id": "Kopi Arabika Kintamani Bali",
+      "en": "Kintamani Bali Arabica Coffee"
+    },
+    "alternativeNames": ["Bali Kintamani", "Kopi Kintamani"],
+    "regionId": "bali-nusa-tenggara",
+    "province": {
+      "id": "Bali",
+      "en": "Bali"
+    },
+    "regencies": ["Bangli", "Badung", "Buleleng"],
+    "coordinates": {
+      "lon": 115.326,
+      "lat": -8.243,
+      "precisionNote": {
+        "id": "Koordinat representatif kawasan dataran tinggi Kintamani di sekitar Gunung Batur, Kabupaten Bangli, Bali, bukan titik kebun tertentu.",
+        "en": "Representative regional coordinates for the Kintamani highlands near Mount Batur, Bangli Regency, Bali, not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 900,
+      "max": 1550,
+      "note": {
+        "id": "Sebagian besar sentra penanaman efektif berada pada kisaran 1.100–1.400 mdpl.",
+        "en": "Most core cultivation zones sit between 1,100 and 1,400 meters above sea level."
+      }
+    },
+    "processingMethods": ["Washed (Wet Process)"],
+    "summary": {
+      "id": "Produk Indikasi Geografis pertama yang terdaftar di Indonesia (2008), tumbuh di lereng vulkanik Gunung Batur dengan sistem pertanian tradisional Subak Abian.",
+      "en": "Indonesia's very first registered Geographical Indication product (2008), grown on the volcanic slopes of Mount Batur under Bali's traditional Subak Abian farming system."
+    },
+    "geography": {
+      "id": "Berada di kawasan dataran tinggi Kintamani di lereng Gunung Batur, mencakup Kabupaten Bangli serta sebagian wilayah Badung dan Buleleng, pada ketinggian 900 hingga 1.550 mdpl dengan tanah vulkanik dan pola tanam tumpang sari bersama tanaman jeruk dan pohon penaung.",
+      "en": "Situated in the Kintamani highlands on Mount Batur's slopes across Bangli Regency and parts of Badung and Buleleng at 900 to 1,550 meters above sea level, characterized by volcanic soils and intercropping alongside citrus trees and shade canopy."
+    },
+    "historyAndCulture": {
+      "id": "Kopi Arabika Kintamani Bali mencatat tonggak penting hukum kekayaan intelektual Indonesia sebagai produk Indikasi Geografis pertama (ID G 000000001) pada 5 Desember 2008. Pengelolaannya berakar pada filosofi Tri Hita Karana melalui organisasi petani adat Subak Abian.",
+      "en": "Kintamani Bali Arabica marked a milestone in Indonesian intellectual property history as the nation's first registered Geographical Indication (ID G 000000001) on December 5, 2008. Its stewardship is rooted in Balinese Tri Hita Karana philosophy through traditional Subak Abian farmer collectives."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Dokumentasi IG mencatat karakter cangkir yang bersih dan lembut dengan keasaman segar bernuansa jeruk (citrus) serta aroma manis bersih dari metode pengolahan basah.",
+        "en": "GI documentation highlights a clean, mild cup profile with bright citrus-like acidity and clean sweetness shaped by traditional wet processing."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Ditanam dengan sistem tumpang sari di bawah naungan melalui kelembagaan Subak Abian. Pascapanen tradisional mengutamakan petik selektif buah merah matang diikuti pengolahan basah (pulping, fermentasi, pencucian, dan penjemuran).",
+      "en": "Grown via intercropped shaded agroforestry coordinated by Subak Abian groups. Traditional post-harvest standards emphasize selective picking of ripe red cherries followed by wet processing (pulping, fermentation, washing, and sun-drying)."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Kintamani Bali",
+      "registrationNumber": "IDG000000001",
+      "registrationDate": "2008-12-05",
+      "status": "REGISTERED",
+      "notes": {
+        "id": "Produk Indikasi Geografis pertama yang terdaftar di Indonesia.",
+        "en": "The first Geographical Indication product registered in Indonesia."
+      }
+    },
+    "coverAssetId": null,
+    "tags": ["bali", "kintamani", "arabica", "indikasi-geografis", "subak-abian", "washed"],
+    "sourceIds": ["IDN-05", "SRC-DJKI", "SRC-KEMENTAN"],
+    "relatedOriginSlugs": ["flores-bajawa", "java-ijen-raung", "java-preanger"],
+    "featured": true,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "IDN-06",
+    "slug": "toraja",
+    "name": {
+      "id": "Kopi Arabika Toraja",
+      "en": "Toraja Arabica Coffee"
+    },
+    "alternativeNames": ["Tana Toraja", "Toraja Utara", "Sulawesi Toraja"],
+    "regionId": "sulawesi",
+    "province": {
+      "id": "Sulawesi Selatan",
+      "en": "South Sulawesi"
+    },
+    "regencies": ["Tana Toraja", "Toraja Utara"],
+    "coordinates": {
+      "lon": 119.859,
+      "lat": -2.976,
+      "precisionNote": {
+        "id": "Koordinat representatif kawasan dataran tinggi Toraja (sekitar Rantepao–Makale, Sulawesi Selatan), bukan titik kebun tertentu.",
+        "en": "Representative regional coordinates for the Toraja highlands (near Rantepao–Makale, South Sulawesi), not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 900,
+      "max": 2000,
+      "note": {
+        "id": "Rentang utama budidaya Arabika Toraja umumnya berada di kisaran 1.200–2.000 mdpl (sebagian topografi pegunungan lebih tinggi).",
+        "en": "Core Arabica cultivation is concentrated around 1,200–2,000 meters above sea level within the mountainous Toraja terrain."
+      }
+    },
+    "processingMethods": ["Washed (Wet Process)", "Semi-washed / Wet-hulled"],
+    "summary": {
+      "id": "Kopi Arabika pegunungan Sulawesi Selatan dari Tana Toraja dan Toraja Utara dengan karakter kaya rempah dan keseimbangan rasa yang tersohor.",
+      "en": "Mountain-grown Arabica coffee from Tana Toraja and North Toraja in South Sulawesi, celebrated for its balanced richness and highland spice nuances."
+    },
+    "geography": {
+      "id": "Dibudidayakan di perbukitan dan pegunungan tinggi Kabupaten Tana Toraja serta Kabupaten Toraja Utara, Sulawesi Selatan, di antaranya di kawasan Sesean, Buntu Pepasan, Rinding Allo, dan Bittuang.",
+      "en": "Cultivated across the steep highlands of Tana Toraja and North Toraja regencies in South Sulawesi, including Sesean, Buntu Pepasan, Rinding Allo, and Bittuang."
+    },
+    "historyAndCulture": {
+      "id": "Kopi telah menjadi bagian erat kehidupan masyarakat pegunungan Toraja selama beberapa generasi—hadir dalam ruang sosial, tradisi adat, hingga perekonomian petani rakyat setempat.",
+      "en": "Coffee has been woven into Torajan highland life for generations, playing a vital role in community hospitality, cultural gatherings, and smallholder rural livelihoods."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Secara umum didokumentasikan memiliki keseimbangan antara body yang penuh, keasaman lembut hingga sedang, serta nuansa rempah hangat dan aroma bersih.",
+        "en": "Generally documented for a well-proportioned balance of full body, mild-to-moderate acidity, warm spice notes, and a clean finish."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Petani rakyat Toraja mengolah hasil petik buah merah melalui pengolahan basah (washed) maupun giling basah (semi-washed), meliputi pulping, fermentasi peluruhan lendir, pencucian, dan pengeringan gabah sebelum pengupasan kulit tanduk.",
+      "en": "Toraja smallholders process ripe harvested cherries via both washed and semi-washed (wet-hulled) methods—pulping, mucilage fermentation, washing, and parchment drying prior to hulling."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Toraja",
+      "registrationNumber": "IDG000000025",
+      "registrationDate": "2013-10-09",
+      "status": "REGISTERED"
+    },
+    "coverAssetId": null,
+    "tags": ["sulawesi-selatan", "sulawesi", "toraja", "arabica", "indikasi-geografis"],
+    "sourceIds": ["IDN-06", "SRC-DJKI", "SRC-KEMENTAN"],
+    "relatedOriginSlugs": ["gayo", "flores-bajawa", "baliem-wamena"],
+    "featured": true,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "IDN-07",
+    "slug": "flores-bajawa",
+    "name": {
+      "id": "Kopi Arabika Flores Bajawa",
+      "en": "Flores Bajawa Arabica Coffee"
+    },
+    "alternativeNames": ["Bajawa", "Kopi Ngada", "Flores"],
+    "regionId": "bali-nusa-tenggara",
+    "province": {
+      "id": "Nusa Tenggara Timur",
+      "en": "East Nusa Tenggara"
+    },
+    "regencies": ["Ngada"],
+    "coordinates": {
+      "lon": 120.971,
+      "lat": -8.786,
+      "precisionNote": {
+        "id": "Koordinat representatif dataran tinggi Bajawa (Kabupaten Ngada, Pulau Flores, NTT), bukan titik kebun tertentu.",
+        "en": "Representative regional coordinates for the Bajawa highlands (Ngada Regency, Flores Island, East Nusa Tenggara), not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 1000,
+      "max": 1550,
+      "note": {
+        "id": "Sebagian sumber mencatat budidaya lokal di lereng gunung api Flores dapat mencapai sekitar 1.800 mdpl.",
+        "en": "Some local accounts note volcanic-slope plots reaching up to approximately 1,800 meters above sea level."
+      }
+    },
+    "processingMethods": ["Semi-washed / Wet-hulled", "Washed"],
+    "summary": {
+      "id": "Kopi Arabika dataran tinggi vulkanik dari Kabupaten Ngada di Pulau Flores, Nusa Tenggara Timur, di lereng Gunung Inerie.",
+      "en": "Volcanic highland Arabica coffee from Ngada Regency on Flores Island, East Nusa Tenggara, grown on the slopes of Mount Inerie."
+    },
+    "geography": {
+      "id": "Tumbuh di dataran tinggi vulkanik sekitar lereng Gunung Inerie dan Gunung Ebulobo di Kabupaten Ngada (khususnya Kecamatan Bajawa dan Golewa), Pulau Flores, NTT pada ketinggian sekitar 1.000 hingga 1.550 mdpl.",
+      "en": "Grown on fertile volcanic highlands around the slopes of Mount Inerie and Mount Ebulobo in Ngada Regency—especially Bajawa and Golewa districts—on Flores Island, East Nusa Tenggara, at around 1,000 to 1,550 meters above sea level."
+    },
+    "historyAndCulture": {
+      "id": "Kopi Arabika Flores Bajawa dikelola luas oleh kelompok tani dan koperasi masyarakat Ngada dengan praktik pertanian ramah lingkungan serta telah memperoleh pelindungan Indikasi Geografis sejak 2012.",
+      "en": "Flores Bajawa Arabica is stewarded widely by Ngada smallholder farmer groups and cooperatives emphasizing low-input organic-style practices, and has held Geographical Indication protection since 2012."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Umumnya didokumentasikan menghadirkan aroma manis lembut seperti cokelat atau kacang dengan body sedang hingga penuh dan keasaman seimbang.",
+        "en": "Commonly documented with gentle sweet chocolate or nutty aromatics, medium-to-full body, and balanced acidity."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Sebagian besar dibudidayakan secara organik tradisional di bawah pohon penaung oleh kelompok tani, dengan panen petik selektif buah merah dan pengolahan basah atau semi-washed.",
+      "en": "Largely cultivated using traditional low-input agroforestry under shade trees, relying on selective ripe-cherry harvesting and wet or semi-washed post-harvest processing."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Flores Bajawa",
+      "registrationNumber": "IDG000000014",
+      "registrationDate": "2012-03-28",
+      "status": "REGISTERED"
+    },
+    "coverAssetId": null,
+    "tags": ["ntt", "flores", "bajawa", "arabica", "indikasi-geografis", "vulkanik"],
+    "sourceIds": ["IDN-07", "SRC-DJKI", "SRC-KEMENTAN"],
+    "relatedOriginSlugs": ["kintamani-bali", "toraja", "baliem-wamena"],
+    "featured": true,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "IDN-08",
+    "slug": "baliem-wamena",
+    "name": {
+      "id": "Kopi Arabika Baliem Wamena",
+      "en": "Baliem Wamena Arabica Coffee"
+    },
+    "alternativeNames": ["Wamena", "Papua Wamena", "Lembah Baliem"],
+    "regionId": "papua",
+    "province": {
+      "id": "Papua Pegunungan",
+      "en": "Highland Papua (Papua Pegunungan)"
+    },
+    "regencies": ["Jayawijaya"],
+    "coordinates": {
+      "lon": 138.944,
+      "lat": -4.098,
+      "precisionNote": {
+        "id": "Koordinat representatif kawasan Lembah Baliem (sekitar Wamena, Kabupaten Jayawijaya, Papua Pegunungan), bukan titik kebun tertentu.",
+        "en": "Representative regional coordinates for the Baliem Valley (near Wamena, Jayawijaya Regency, Papua Pegunungan), not a specific farm location."
+      }
+    },
+    "species": ["arabica"],
+    "cultivars": null,
+    "altitudeMeters": {
+      "min": 1200,
+      "max": 2000,
+      "note": {
+        "id": "Sentra utama di Lembah Baliem berada di sekitar 1.600 mdpl.",
+        "en": "Core cultivation in the Baliem Valley centers around 1,600 meters above sea level."
+      }
+    },
+    "processingMethods": ["Washed"],
+    "summary": {
+      "id": "Kopi Arabika dataran tinggi dari Lembah Baliem, Kabupaten Jayawijaya, Papua Pegunungan, yang dibudidayakan secara tradisional tanpa pupuk kimia sintetis.",
+      "en": "High-elevation Arabica coffee from the Baliem Valley in Jayawijaya Regency, Papua Pegunungan, cultivated traditionally without synthetic chemical fertilizers."
+    },
+    "geography": {
+      "id": "Tumbuh di kawasan Lembah Baliem, Pegunungan Tengah Papua (secara administratif kini termasuk Kabupaten Jayawijaya, Provinsi Papua Pegunungan) pada ketinggian sejuk sekitar 1.200 hingga 2.000 mdpl.",
+      "en": "Grown in the Baliem Valley of Papua's central highlands—administratively part of Jayawijaya Regency in Papua Pegunungan Province—at cool elevations between 1,200 and 2,000 meters above sea level."
+    },
+    "historyAndCulture": {
+      "id": "Dikelola oleh petani dan masyarakat adat Lembah Baliem sebagai komoditas bernilai tinggi yang mendukung ekonomi daerah pegunungan. Dokumen historis IG dan Kementan (2019–2020) mencatatnya di bawah Provinsi Papua sebelum pemekaran Provinsi Papua Pegunungan pada 2022.",
+      "en": "Stewarded by Indigenous highland farmers across the Baliem Valley as a vital rural livelihood crop. Earlier 2019–2020 GI and Ministry of Agriculture records list the region under Papua Province prior to the 2022 creation of Papua Pegunungan Province."
+    },
+    "sensoryProfile": {
+      "description": {
+        "id": "Dokumentasi IG dan profil pertanian menggambarkan karakter yang lembut, aromatik, dengan keseimbangan manis dan keasaman halus serta kesan cangkir yang bersih.",
+        "en": "GI records and agricultural profiles describe a smooth, aromatic cup with gentle sweetness, balanced acidity, and a clean finish."
+      },
+      "disclaimer": {
+        "id": "Karakter rasa aktual bergantung pada lot panen, varietas, ketinggian kebun, metode pascapanen, tingkat roasting, dan teknik penyeduhan.",
+        "en": "Actual cup characteristics vary significantly depending on harvest lot, cultivar, elevation, post-harvest process, roast level, and brewing method."
+      }
+    },
+    "cultivationAndProcessing": {
+      "id": "Umumnya dibudidayakan secara organik alami tanpa pupuk kimia maupun pestisida sintetis, mengandalkan kesuburan alami tanah pegunungan dan iklim sejuk Lembah Baliem dengan pemetikan buah matang selektif.",
+      "en": "Predominantly grown naturally without synthetic fertilizers or chemical pesticides, relying on fertile mountain soils, the cool Baliem Valley climate, and selective ripe-cherry harvesting."
+    },
+    "geographicalIndication": {
+      "officialName": "Kopi Arabika Baliem Wamena",
+      "registrationNumber": "IDG000000083",
+      "registrationDate": "2019-08-23",
+      "status": "REGISTERED",
+      "notes": {
+        "id": "Dokumen pendaftaran 2019 diterbitkan sebelum pemekaran Provinsi Papua Pegunungan (2022).",
+        "en": "The 2019 GI registration predates the 2022 establishment of Papua Pegunungan Province."
+      }
+    },
+    "coverAssetId": null,
+    "tags": ["papua-pegunungan", "papua", "wamena", "arabica", "indikasi-geografis", "organik"],
+    "sourceIds": ["IDN-08", "SRC-DJKI", "SRC-KEMENTAN"],
+    "relatedOriginSlugs": ["toraja", "flores-bajawa", "gayo"],
+    "featured": false,
+    "updatedAt": "2026-12-21"
+  }
+]

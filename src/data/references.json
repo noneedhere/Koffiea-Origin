@@ -1,0 +1,520 @@
+[
+  {
+    "id": "SRC-DJKI",
+    "title": "Katalog Produk Indikasi Geografis Indonesia 2026",
+    "organization": "Direktorat Jenderal Kekayaan Intelektual (DJKI), Kementerian Hukum RI",
+    "publicationYear": 2026,
+    "url": "https://dgip.go.id/unduhan/download/katalog-produk-indikasi-geografis-indonesia-67-2026",
+    "category": "government",
+    "sourceType": "Official Government Catalog (PDF)",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document (redistribution terms unverified)",
+    "reuseRestrictions": {
+      "id": "Digunakan sebagai rujukan fakta dalam narasi orisinal; tidak menyalin teks atau foto katalog secara utuh.",
+      "en": "Used as a factual reference for original narrative synthesis; catalog text and photographs are not reproduced verbatim."
+    },
+    "limitations": {
+      "id": "Status administratif daerah atau dokumen deskripsi dapat diperbarui pada penerbitan DJKI berikutnya.",
+      "en": "Administrative boundaries or product specification documents may be amended in future DJKI releases."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "SRC-KEMENTAN",
+    "title": "Profil Indikasi Geografis Produk Pertanian 2020",
+    "organization": "Kementerian Pertanian Republik Indonesia",
+    "publicationYear": 2020,
+    "url": "https://repository.pertanian.go.id/server/api/core/bitstreams/0e436df0-123a-4c94-be62-6decd9d93734/content",
+    "category": "government",
+    "sourceType": "Official Government Profile (PDF)",
+    "accessedAt": "2026-12-21",
+    "license": "Public government publication (reuse terms unverified)",
+    "reuseRestrictions": {
+      "id": "Gunakan sebagai acuan fakta geografis dan budidaya dengan parafrase orisinal; verifikasi pembaruan administrasi terbaru.",
+      "en": "Use as a factual agricultural and geographic reference with original paraphrasing; verify against current administrative divisions."
+    },
+    "limitations": {
+      "id": "Terbitan tahun 2020 masih menggunakan pembagian provinsi Papua sebelum pemekaran 2022.",
+      "en": "The 2020 publication uses pre-2022 Papua provincial boundaries."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-01",
+    "title": "Profil Indikasi Geografis: Kopi Arabika Gayo",
+    "organization": "DJKI — Katalog Produk Indikasi Geografis Indonesia 2026 (hal. 6)",
+    "publicationYear": 2026,
+    "url": "https://dgip.go.id/unduhan/download/katalog-produk-indikasi-geografis-indonesia-67-2026#page=6",
+    "category": "government",
+    "sourceType": "Geographical Indication Profile",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi wilayah, nomor pendaftaran IG, dan karakter umum Kopi Arabika Gayo.",
+      "en": "Official factual reference for territory, GI registration details, and documented profile of Gayo Arabica Coffee."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-02",
+    "title": "Profil Indikasi Geografis: Kopi Arabika Sumatera Mandailing",
+    "organization": "DJKI — Katalog Produk Indikasi Geografis Indonesia 2026 (hal. 13)",
+    "publicationYear": 2026,
+    "url": "https://dgip.go.id/unduhan/download/katalog-produk-indikasi-geografis-indonesia-67-2026#page=13",
+    "category": "government",
+    "sourceType": "Geographical Indication Profile",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi IG Kopi Arabika Sumatera Mandailing; bedakan dengan nama dagang luas 'Mandheling'.",
+      "en": "Official GI factual reference for Sumatra Mandailing Arabica Coffee; distinct from broader commercial usage of 'Mandheling'."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-03",
+    "title": "Profil Indikasi Geografis: Kopi Arabika Java Preanger",
+    "organization": "DJKI — Katalog Produk Indikasi Geografis Indonesia 2026 (hal. 83)",
+    "publicationYear": 2026,
+    "url": "https://dgip.go.id/unduhan/download/katalog-produk-indikasi-geografis-indonesia-67-2026#page=83",
+    "category": "government",
+    "sourceType": "Geographical Indication Profile",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi IG Kopi Arabika Java Preanger.",
+      "en": "Official GI factual reference for Java Preanger Arabica Coffee."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-04",
+    "title": "Profil Indikasi Geografis: Kopi Arabika Java Ijen-Raung",
+    "organization": "DJKI — Katalog Produk Indikasi Geografis Indonesia 2026 (hal. 129)",
+    "publicationYear": 2026,
+    "url": "https://dgip.go.id/unduhan/download/katalog-produk-indikasi-geografis-indonesia-67-2026#page=129",
+    "category": "government",
+    "sourceType": "Geographical Indication Profile",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi IG Kopi Arabika Java Ijen-Raung.",
+      "en": "Official GI factual reference for Java Ijen-Raung Arabica Coffee."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-05",
+    "title": "Panduan & Dokumen Deskripsi Indikasi Geografis: Kopi Arabika Kintamani Bali",
+    "organization": "Direktorat Jenderal Kekayaan Intelektual (DJKI)",
+    "publicationYear": 2019,
+    "url": "https://www.dgip.go.id/unduhan/download/panduan-permohonan-indikasi-geografis-22-2019",
+    "category": "government",
+    "sourceType": "Geographical Indication Documentation",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi IG pertama di Indonesia (Kopi Arabika Kintamani Bali).",
+      "en": "Official factual reference for Indonesia's first registered Geographical Indication (Kintamani Bali Arabica Coffee)."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-06",
+    "title": "Profil Indikasi Geografis: Kopi Arabika Toraja",
+    "organization": "DJKI — Katalog Produk Indikasi Geografis Indonesia 2026 (hal. 187)",
+    "publicationYear": 2026,
+    "url": "https://dgip.go.id/unduhan/download/katalog-produk-indikasi-geografis-indonesia-67-2026#page=187",
+    "category": "government",
+    "sourceType": "Geographical Indication Profile",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi IG Kopi Arabika Toraja.",
+      "en": "Official GI factual reference for Toraja Arabica Coffee."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-07",
+    "title": "Berita Resmi Perubahan Dokumen Deskripsi IG: Kopi Arabika Flores Bajawa",
+    "organization": "Direktorat Jenderal Kekayaan Intelektual (DJKI)",
+    "publicationYear": null,
+    "url": "https://www.dgip.go.id/berita-resmi/964/download",
+    "category": "government",
+    "sourceType": "Official GI Gazette",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi IG Kopi Arabika Flores Bajawa.",
+      "en": "Official GI factual reference for Flores Bajawa Arabica Coffee."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "IDN-08",
+    "title": "Berita Resmi IG & Profil Kementan: Kopi Arabika Baliem Wamena",
+    "organization": "DJKI (Berita Resmi 1600) & Kementerian Pertanian RI (2020)",
+    "publicationYear": 2020,
+    "url": "https://dgip.go.id/berita-resmi/1600/download#page=5",
+    "category": "government",
+    "sourceType": "Official GI Gazette & Profile",
+    "accessedAt": "2026-12-21",
+    "license": "Public government document",
+    "reuseRestrictions": {
+      "id": "Rujukan fakta resmi IG Kopi Arabika Baliem Wamena; nama provinsi disesuaikan dengan pemekaran Papua Pegunungan.",
+      "en": "Official GI factual reference for Baliem Wamena Arabica Coffee; province name updated to Papua Pegunungan."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "SRC-KEW",
+    "title": "Plants of the World Online (POWO)",
+    "organization": "Royal Botanic Gardens, Kew",
+    "publicationYear": 2026,
+    "url": "https://powo.science.kew.org/",
+    "category": "botany",
+    "sourceType": "Botanical Taxonomic Database",
+    "accessedAt": "2026-12-21",
+    "license": "Per-dataset license (see POWO citation guidelines)",
+    "licenseUrl": "https://powo.science.kew.org/cite-us",
+    "reuseRestrictions": {
+      "id": "Digunakan sebagai rujukan taksonomi resmi genus Coffea (C. arabica, C. canephora, C. liberica, C. dewevrei).",
+      "en": "Used as an authoritative taxonomic reference for genus Coffea (C. arabica, C. canephora, C. liberica, C. dewevrei)."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "BOT-01",
+    "title": "Coffea arabica L. — Taxon Profile",
+    "organization": "Royal Botanic Gardens, Kew (POWO)",
+    "publicationYear": 2026,
+    "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:747038-1",
+    "category": "botany",
+    "sourceType": "Taxonomic Record",
+    "accessedAt": "2026-12-21",
+    "license": "POWO Citation Terms",
+    "reuseRestrictions": {
+      "id": "Validasi nama ilmiah, habitat, dan sebaran alami Coffea arabica.",
+      "en": "Validation of scientific name, habitat, and native distribution of Coffea arabica."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "BOT-02",
+    "title": "Coffea canephora Pierre ex A.Froehner — Taxon Profile",
+    "organization": "Royal Botanic Gardens, Kew (POWO)",
+    "publicationYear": 2026,
+    "url": "https://powo.science.kew.org/taxon/747068-1",
+    "category": "botany",
+    "sourceType": "Taxonomic Record",
+    "accessedAt": "2026-12-21",
+    "license": "POWO Citation Terms",
+    "reuseRestrictions": {
+      "id": "Validasi taksonomi Coffea canephora (kopi Robusta).",
+      "en": "Taxonomic validation of Coffea canephora (Robusta coffee)."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "BOT-03",
+    "title": "Coffea liberica W.Bull — Taxon Profile",
+    "organization": "Royal Botanic Gardens, Kew (POWO)",
+    "publicationYear": 2026,
+    "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77368785-1",
+    "category": "botany",
+    "sourceType": "Taxonomic Record",
+    "accessedAt": "2026-12-21",
+    "license": "POWO Citation Terms",
+    "reuseRestrictions": {
+      "id": "Validasi taksonomi Coffea liberica.",
+      "en": "Taxonomic validation of Coffea liberica."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "BOT-04",
+    "title": "Coffea dewevrei De Wild. & T.Durand — Taxon Profile",
+    "organization": "Royal Botanic Gardens, Kew (POWO)",
+    "publicationYear": 2026,
+    "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:747092-1",
+    "category": "botany",
+    "sourceType": "Taxonomic Record",
+    "accessedAt": "2026-12-21",
+    "license": "POWO Citation Terms",
+    "reuseRestrictions": {
+      "id": "Validasi taksonomi Excelsa (C. dewevrei).",
+      "en": "Taxonomic validation of Excelsa coffee (C. dewevrei)."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "BOT-05",
+    "title": "Genomic data define species delimitation in Liberica coffee",
+    "organization": "Davis et al. — Nature Plants",
+    "publicationYear": 2025,
+    "url": "https://doi.org/10.1038/s41477-025-02073-y",
+    "doi": "10.1038/s41477-025-02073-y",
+    "category": "botany",
+    "sourceType": "Peer-Reviewed Research Article",
+    "accessedAt": "2026-12-21",
+    "license": "CC BY 4.0 (excluding marked third-party material)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "reuseRestrictions": {
+      "id": "Akses terbuka CC BY 4.0 dengan atribusi; rujukan pemisahan spesies C. liberica, C. dewevrei, dan C. klainei.",
+      "en": "Open access CC BY 4.0 with attribution; documents species delimitation among C. liberica, C. dewevrei, and C. klainei."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "SRC-WCR",
+    "title": "Coffee Varieties Catalog (Arabica & Robusta)",
+    "organization": "World Coffee Research (WCR)",
+    "publicationYear": 2025,
+    "url": "https://varieties.worldcoffeeresearch.org/",
+    "category": "botany",
+    "sourceType": "Agronomic Varieties Catalog",
+    "accessedAt": "2026-12-21",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "reuseRestrictions": {
+      "id": "Lisensi NoDerivatives (ND): hanya digunakan sebagai rujukan fakta; katalog dan tabelnya tidak diadaptasi atau diterbitkan ulang.",
+      "en": "NoDerivatives (ND) license: used solely as a factual reference; catalog entries and tables are not adapted or republished."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "SRC-NCA",
+    "title": "About Coffee — Coffee Fundamentals, Lifecycle, Processes & History",
+    "organization": "National Coffee Association (NCA)",
+    "publicationYear": 2026,
+    "url": "https://www.aboutcoffee.org/",
+    "category": "history_culture",
+    "sourceType": "Industry Educational Guide",
+    "accessedAt": "2026-12-21",
+    "license": "Copyrighted (read-only web reference)",
+    "licenseUrl": "https://www.aboutcoffee.org/website-terms-of-use/",
+    "reuseRestrictions": {
+      "id": "Konten dilindungi hak cipta; hanya dijadikan acuan pendamping untuk penulisan ringkasan orisinal, bukan sumber tunggal klaim kesehatan.",
+      "en": "Copyrighted content; used strictly as a supplementary reference for original summaries, never as a standalone source for health claims."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "SRC-CQI",
+    "title": "Coffee Processing & Post-Harvest Education Resources",
+    "organization": "Coffee Quality Institute (CQI)",
+    "publicationYear": 2026,
+    "url": "https://id.coffeeinstitute.org/education/education-resources",
+    "category": "history_culture",
+    "sourceType": "Educational Resource Portal",
+    "accessedAt": "2026-12-21",
+    "license": "Per-resource license",
+    "reuseRestrictions": {
+      "id": "Digunakan sebagai acuan edukasi anatomi buah dan perbandingan metode pengolahan pascapanen.",
+      "en": "Used as an educational reference for coffee cherry anatomy and post-harvest processing method comparisons."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HIST-02",
+    "title": "Coffee Priangan in the Nineteenth Century",
+    "organization": "Historia: Jurnal Pendidik dan Peneliti Sejarah — UPI",
+    "publicationYear": 2018,
+    "url": "https://ejournal.upi.edu/index.php/historia/article/view/12227/7314",
+    "category": "history_culture",
+    "sourceType": "Peer-Reviewed Historical Journal",
+    "accessedAt": "2026-12-21",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "reuseRestrictions": {
+      "id": "Rujukan akademik sejarah kopi Priangan abad ke-19 di Jawa Barat.",
+      "en": "Academic historical reference covering 19th-century Priangan coffee cultivation in West Java."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HIST-03",
+    "title": "The Story of Coffee",
+    "organization": "Erasmus Huis — Google Arts & Culture",
+    "publicationYear": null,
+    "url": "https://artsandculture.google.com/story/the-story-of-coffee-erasmus-huis/mgWRK6tz4TOlJA?hl=en",
+    "category": "history_culture",
+    "sourceType": "Curated Museum Exhibition",
+    "accessedAt": "2026-12-21",
+    "license": "Copyrighted exhibition (viewable online; individual works carry separate rights)",
+    "reuseRestrictions": {
+      "id": "Rujukan konteks sejarah dan budaya kopi di Indonesia; tidak menyalin foto pameran.",
+      "en": "Contextual historical and cultural reference on Indonesian coffee; exhibition images are not copied."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "SRC-ICCRI",
+    "title": "Pelita Perkebunan — Coffee and Cocoa Research Journal",
+    "organization": "Indonesian Coffee and Cocoa Research Institute (ICCRI / Puslitkoka)",
+    "publicationYear": 2026,
+    "url": "https://ccrjournal.com/index.php/ccrj",
+    "category": "botany",
+    "sourceType": "Open Access Agronomic Journal",
+    "accessedAt": "2026-12-21",
+    "license": "Open Access (check per-article copyright policy)",
+    "reuseRestrictions": {
+      "id": "Rujukan ilmiah agronomi, pascapanen, dan studi sensorik kopi di Indonesia.",
+      "en": "Scientific reference for Indonesian coffee agronomy, post-harvest processing, and sensory research."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HEALTH-01",
+    "title": "Coffee consumption and health: umbrella review of meta-analyses of multiple health outcomes",
+    "organization": "Poole et al. — The BMJ",
+    "publicationYear": 2017,
+    "url": "https://doi.org/10.1136/bmj.j5024",
+    "doi": "10.1136/bmj.j5024",
+    "category": "health",
+    "sourceType": "Peer-Reviewed Umbrella Review",
+    "accessedAt": "2026-12-21",
+    "license": "Open Access (CC BY-NC)",
+    "reuseRestrictions": {
+      "id": "Rujukan utama manfaat dan risiko jangka panjang konsumsi kopi secara berimbang.",
+      "en": "Primary reference for balanced long-term coffee consumption health outcomes."
+    },
+    "limitations": {
+      "id": "Sebagian besar studi yang dirangkum bersifat observasional sehingga menunjukkan asosiasi, bukan bukti sebab-akibat langsung.",
+      "en": "Most included meta-analyses rely on observational studies, indicating association rather than direct causation."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HEALTH-02",
+    "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+    "organization": "Gardiner et al. — Sleep Medicine Reviews",
+    "publicationYear": 2023,
+    "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+    "doi": "10.1016/j.smrv.2023.101764",
+    "category": "health",
+    "sourceType": "Systematic Review & Meta-Analysis",
+    "accessedAt": "2026-12-21",
+    "license": "Open Access (check article CC variant)",
+    "reuseRestrictions": {
+      "id": "Rujukan ilmiah mengenai dampak waktu dan dosis kafein terhadap durasi serta kualitas tidur.",
+      "en": "Scientific reference on the timing and dose effects of caffeine on subsequent sleep duration and quality."
+    },
+    "limitations": {
+      "id": "Respons individu terhadap kafein bervariasi menurut usia, genetika, dan kebiasaan konsumsi.",
+      "en": "Individual sensitivity to caffeine varies by age, genetics, and habitual intake."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HEALTH-03",
+    "title": "A systematic review and meta-analysis of the acute effect of caffeine on attention",
+    "organization": "PubMed Indexed Systematic Review",
+    "publicationYear": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40335666/",
+    "category": "health",
+    "sourceType": "Systematic Review & Meta-Analysis (PubMed)",
+    "accessedAt": "2026-12-21",
+    "license": "Public abstract metadata (full-text license varies)",
+    "reuseRestrictions": {
+      "id": "Rujukan efek akut kafein terhadap perhatian/kewaspadaan pada orang dewasa sehat.",
+      "en": "Reference on the acute effect of caffeine on attention in healthy adults."
+    },
+    "limitations": {
+      "id": "Berbasis studi terkontrol pada dewasa sehat; tidak boleh digeneralisasikan ke anak-anak atau populasi klinis tertentu.",
+      "en": "Based on controlled studies in healthy adults; should not be generalized to children or clinical populations."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HEALTH-04",
+    "title": "Wake up and smell the coffee: caffeine supplementation and exercise performance — an umbrella review",
+    "organization": "Grgic et al. — British Journal of Sports Medicine (PubMed)",
+    "publicationYear": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30926628/",
+    "category": "health",
+    "sourceType": "Umbrella Review (PubMed)",
+    "accessedAt": "2026-12-21",
+    "license": "Public abstract metadata",
+    "reuseRestrictions": {
+      "id": "Rujukan literatur ilmiah tentang kafein dan performa aktivitas fisik; bedakan suplementasi kafein murni dari minuman kopi.",
+      "en": "Scientific review on caffeine and exercise performance; distinguishes isolated caffeine supplementation from brewed coffee."
+    },
+    "limitations": {
+      "id": "Bukan saran suplementasi personal; efek berbeda antar individu.",
+      "en": "Not personal supplementation advice; physiological effects vary by individual."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HEALTH-05",
+    "title": "Spilling the Beans: How Much Caffeine is Too Much?",
+    "organization": "U.S. Food and Drug Administration (FDA)",
+    "publicationYear": 2024,
+    "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+    "category": "health",
+    "sourceType": "Public Health Regulatory Guidance",
+    "accessedAt": "2026-12-21",
+    "license": "Public U.S. government information",
+    "reuseRestrictions": {
+      "id": "Rujukan resmi mengenai batas umum konsumsi kafein orang dewasa sehat, sensitivitas individu, serta kelompok berisiko.",
+      "en": "Official public health guidance on general adult caffeine thresholds, individual sensitivity, and higher-risk groups."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HEALTH-06",
+    "title": "Scientific Opinion on the Safety of Caffeine",
+    "organization": "European Food Safety Authority (EFSA)",
+    "publicationYear": 2015,
+    "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine",
+    "category": "health",
+    "sourceType": "Regulatory Scientific Assessment",
+    "accessedAt": "2026-12-21",
+    "license": "Public EU agency information",
+    "reuseRestrictions": {
+      "id": "Rujukan penilaian keamanan kafein untuk orang dewasa sehat, ibu hamil/menyusui, serta remaja.",
+      "en": "Reference for caffeine safety assessments across healthy adults, pregnant/lactating individuals, and adolescents."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HEALTH-07",
+    "title": "FoodData Central — Brewed Coffee Composition Reference",
+    "organization": "U.S. Department of Agriculture (USDA)",
+    "publicationYear": 2026,
+    "url": "https://fdc.nal.usda.gov/",
+    "category": "health",
+    "sourceType": "Open Nutritional Database",
+    "accessedAt": "2026-12-21",
+    "license": "CC0 1.0 Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "reuseRestrictions": {
+      "id": "Data komposisi sampel minuman kopi; kandungan kafein nyata sangat bergantung pada spesies, rasio seduh, dan volume sajian.",
+      "en": "Sample-based coffee composition data; actual caffeine content varies widely by species, brew ratio, and serving size."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "GEO-02",
+    "title": "geoBoundaries Open Administrative Boundaries — Indonesia ADM1 (IDN-ADM1-65028918)",
+    "organization": "geoBoundaries (William & Mary geoLab) / OpenStreetMap, Wambacher",
+    "publicationYear": 2017,
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM1/",
+    "category": "assets_maps",
+    "sourceType": "Open Geospatial Dataset (GeoJSON)",
+    "accessedAt": "2026-12-21",
+    "license": "Open Data Commons Open Database License 1.0 (ODbL-1.0)",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "reuseRestrictions": {
+      "id": "Wajib mencantumkan atribusi geoBoundaries & OpenStreetMap (ODbL 1.0). Disimpan lokal dalam versi yang disederhanakan (156 KB) di public/maps/indonesia-provinces.geojson.",
+      "en": "Requires attribution to geoBoundaries & OpenStreetMap (ODbL 1.0). Stored locally in simplified web format (156 KB) at public/maps/indonesia-provinces.geojson."
+    },
+    "limitations": {
+      "id": "Batas provinsi merepresentasikan data dasar ADM1 tahun 2017 (34 provinsi, sebelum pemekaran provinsi di Papua tahun 2022). Profil origin Papua Pegunungan telah menggunakan nomenklatur administrasi terbaru.",
+      "en": "Provincial polygons represent the 2017 ADM1 baseline (34 provinces, prior to the 2022 Papua administrative reorganization). The Baliem Wamena origin profile uses the updated Papua Pegunungan province name."
+    },
+    "verificationStatus": "VERIFIED"
+  }
+]

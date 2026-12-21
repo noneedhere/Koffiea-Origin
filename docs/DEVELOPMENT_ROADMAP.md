@@ -23,9 +23,9 @@ Pengurutan tahapan disusun mengikuti prinsip **Data & Fondasi → Fitur Inti (Si
 
 | Tahap | Nama Tahap | Prioritas | Status | Gate / Syarat Lanjut |
 |---|---|---|---|---|
-| **Tahap 0** | Keputusan Produk, Riset Data Resmi & Kurasi Aset Legal | P0 | `[~] In Progress (0.1 Done)` | Dataset 8 origin + sumber inti terverifikasi & aset hero/origin legal siap |
+| **Tahap 0** | Keputusan Produk, Riset Data Resmi & Kurasi Aset Legal | P0 | `[~] In Progress (0.1–0.4 Done; 0.5 saat Tahap 3–5)` | Dataset 8 origin + sumber inti terverifikasi & aset hero/origin legal siap |
 | **Tahap 1** | Inisialisasi Proyek, Design System & Fondasi Bilingual (i18n) | P0 | `[x] Done` | Build sukses, 5 shell halaman responsif, switch ID/EN berfungsi |
-| **Tahap 2** | Data Layer, Content Engine (MDX + JSON) & Validator Otomatis | P0 | `[ ] Not Started` | Script `validate:data` lolos 100% tanpa error |
+| **Tahap 2** | Data Layer, Content Engine (MDX + JSON) & Validator Otomatis | P0 | `[x] Done` | Script `validate:data` lolos 100% tanpa error |
 | **Tahap 3** | Fitur Signature: Halaman `Origins` (Atlas Peta + Direktori + Detail) | P1 | `[ ] Not Started` | Peta GeoJSON, filter sinkron, fallback daftar & 8 profil origin aktif |
 | **Tahap 4** | Pusat Pengetahuan: Halaman `Learn` (Artikel Umum & Kesehatan + Detail) | P1 | `[ ] Not Started` | Search/filter aktif, minimal 6 artikel ID/EN terverifikasi + sitasi inline |
 | **Tahap 5** | Halaman `Home` (Editorial Landing) & `References` (Source Hub) | P1 | `[ ] Not Started` | Seluruh preview Home dari data nyata, semua sitasi tertaut ke `/references` |
@@ -46,10 +46,10 @@ Dokumen `Coffee_Platform_Project_Structure.md` dan `Indonesian_Coffee_Official_S
 
 **Ruang Lingkup Pekerjaan:**
 - [x] **0.1 Finalisasi Keputusan Pemilik Proyek:** Brand **Koffiea Origin**, hosting **Cloudflare Pages**, profil developer **Zidane Rosyidi** & link resmi, rekomendasi jalur feedback (`mailto:` + opsi form eksternal gratis), dan izin pengelolaan aset foto.
-- [ ] **0.2 Verifikasi Fakta 8 Origin Awal (`IDN-01` s.d. `IDN-08`):** Ekstrak dan verifikasi data dari Katalog IG DJKI 2026, Profil IG Kementan 2020, dan berita resmi DJKI (nama resmi IG, kabupaten/provinsi, ketinggian jika tercantum, spesies, metode proses, catatan sejarah/sensorik, koordinat representatif publik, dan status field yang belum tersedia).
-- [ ] **0.3 Susun Inventaris Referensi Terverifikasi:** Cek aksesibilitas URL/DOI utama (`SRC-DJKI`, `SRC-KEMENTAN`, `BOT-01..06`, `PROC-01..05`, `HIST-01..03`, `HEALTH-01..07`) dan tandai status `VERIFIED` / `NEEDS_REVIEW`.
-- [ ] **0.4 Akuisisi Peta GeoJSON Indonesia:** Unduh dan sederhanakan batas provinsi Indonesia berlisensi terbuka (`Natural Earth` Public Domain atau `geoBoundaries` dengan verifikasi lisensi & pembaruan provinsi Papua) menjadi file lokal ringan di `public/maps/`.
-- [ ] **0.5 Kurasi Aset Visual Legal:** Siapkan daftar foto legal terverifikasi (Wikimedia Commons untuk origin Indonesia, Unsplash/Pexels untuk hero *landscape* `>=1600px` & foto proses/brewing, BHL/Smithsonian/Rijksmuseum untuk ilustrasi botani/sejarah) lengkap dengan metadata atribusi (`author`, `url`, `license`).
+- [x] **0.2 Verifikasi Fakta 8 Origin Awal (`IDN-01` s.d. `IDN-08`):** Nomor/tanggal pendaftaran IG DJKI, kabupaten/provinsi (termasuk pemutakhiran Papua Pegunungan), rentang ketinggian, metode proses, dan koordinat representatif publik diverifikasi ke `src/data/origins.json`.
+- [x] **0.3 Susun Inventaris Referensi Terverifikasi:** 30 entri referensi resmi (`SRC-DJKI`, `SRC-KEMENTAN`, `IDN-01..08`, `BOT-01..05`, `SRC-KEW`, `SRC-WCR`, `SRC-NCA`, `SRC-CQI`, `HIST-02..03`, `SRC-ICCRI`, `HEALTH-01..07`, `GEO-02`) disusun di `src/data/references.json`.
+- [x] **0.4 Akuisisi Peta GeoJSON Indonesia:** Diunduh dari geoBoundaries (`IDN-ADM1-65028918`, lisensi ODbL 1.0) dan disederhanakan dari 3,3 MB menjadi **155,9 KB** (34 provinsi) di `public/maps/indonesia-provinces.geojson`.
+- [ ] **0.5 Kurasi Aset Visual Legal:** Kurasi foto legal berlisensi (Wikimedia Commons/Unsplash/Pexels/BHL) + pemilihan foto profil dari `aset foto/Foto zidanerosyidi/` untuk dipasang secara bertahap pada Tahap 3–6.
 
 **Deliverable:** Dokumen/draf data terverifikasi (`origins`, `references`, `assets` metadata) dan file `indonesia-provinces.geojson` siap pakai.
 
@@ -82,17 +82,15 @@ Menetapkan tulang punggung arsitektur aplikasi, sistem desain *Editorial Atlas*,
 Website ini berarsitektur *data-driven* dan *single source of truth*. Memastikan skema data, loader MDX/JSON, dan validator berjalan sebelum mengisi konten mencegah inkonsistensi sitasi, koordinat salah, atau error saat *static export*.
 
 **Ruang Lingkup Pekerjaan:**
-- [ ] **2.1 Definisi TypeScript Contracts (`src/types/`):** Tipe ketat untuk `CoffeeOrigin`, `Region`, `ArticleMeta`, `Source`, `ImageAsset`, `FAQItem`, `Locale`.
-- [ ] **2.2 Populate File Data Terstruktur (`src/data/`):** Buat `regions.json`, `references.json`, `assets.json`, `origins.json`, dan `faq.json` menggunakan hasil verifikasi Tahap 0.
-- [ ] **2.3 Content Loader (`src/lib/content/`):**
-  - Loader JSON untuk origins, regions, references, assets, FAQ.
-  - Loader MDX untuk `src/content/articles/id/` dan `src/content/articles/en/` lengkap dengan parsing frontmatter, penghitungan otomatis `readingTime`, dan ekstraksi heading untuk *Table of Contents*.
-- [ ] **2.4 Reusable Search & Filter Utilities (`src/lib/search/`):** Fungsi pencarian *case-insensitive* dan penyaringan multi-kriteria (client-side, pure TypeScript, mudah diuji).
-- [ ] **2.5 Automated Validation Script (`scripts/validate-data.ts`):**
-  - Validasi skema (Zod) semua file JSON & frontmatter MDX.
-  - Pastikan setiap `sourceId` pada origin/artikel benar-benar ada di `references.json`.
-  - Pastikan setiap `assetId`/gambar terdaftar di `assets.json` dengan status lisensi tercatat.
-  - Pastikan koordinat berada dalam batas wilayah Indonesia (`[lon, lat]` GeoJSON valid) dan tidak ada duplikasi slug.
+- [x] **2.1 Definisi TypeScript Contracts (`src/types/`):** Tipe ketat untuk `CoffeeOrigin`, `Region`, `ArticleFrontmatter`/`ArticleRecord`, `SourceReference`, `ImageAsset`, `FAQItem`, `LocalizedText`.
+- [x] **2.2 Populate File Data Terstruktur (`src/data/`):** Dibuat `regions.json`, `references.json`, `assets.json`, `origins.json`, dan `faq.json` menggunakan hasil verifikasi resmi.
+- [x] **2.3 Content Loader (`src/lib/content/`):**
+  - Loader JSON tervalidasi Zod di `src/lib/content/data.ts`.
+  - Loader MDX di `src/lib/content/articles.ts` lengkap dengan parsing frontmatter (`gray-matter`), penghitungan otomatis `readingTimeMinutes`, dan ekstraksi heading (`h2`/`h3`) untuk *Table of Contents*.
+- [x] **2.4 Reusable Search & Filter Utilities (`src/lib/search/filters.ts`):** Fungsi pencarian *case-insensitive* dan filter multi-kriteria (client-safe) untuk origins, articles, dan references.
+- [x] **2.5 Automated Validation Script (`scripts/validate-data.ts`):**
+  - Validasi skema Zod untuk seluruh JSON & frontmatter MDX.
+  - Cross-check `regionId`, `sourceIds`, `relatedOriginSlugs`, `coverAssetId`, keberadaan file di `public/`, ukuran & struktur GeoJSON (`< 300 KB`), serta paritas seluruh kunci i18n `id.json` vs `en.json`.
 
 **Acceptance Check:** `npm run validate:data` berjalan cepat dan lolos 100% pada dataset awal.
 

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "what-is-koffiea-origin",
+    "category": "platform",
+    "question": {
+      "id": "Apa tujuan utama platform Koffiea Origin?",
+      "en": "What is the main purpose of Koffiea Origin?"
+    },
+    "answer": {
+      "id": "Koffiea Origin adalah platform edukasi publik dan atlas digital kopi Indonesia dwibahasa (non-komersial). Tujuannya memperkenalkan dasar-dasar kopi, mengangkat kekayaan origin kopi Indonesia secara objektif, dan menyajikan wawasan kopi serta kesehatan berbasis literatur ilmiah.",
+      "en": "Koffiea Origin is a non-commercial, bilingual public educational platform and digital Indonesian coffee atlas. It aims to explain coffee fundamentals clearly, promote Indonesia's diverse coffee origins objectively, and share evidence-based insights on coffee and health."
+    }
+  },
+  {
+    "id": "not-an-online-store",
+    "category": "platform",
+    "question": {
+      "id": "Apakah saya bisa membeli biji kopi di website ini?",
+      "en": "Can I purchase coffee beans on this website?"
+    },
+    "answer": {
+      "id": "Tidak. Koffiea Origin bukan kedai kopi, roastery, atau toko online. Fokus kami sepenuhnya pada edukasi, eksplorasi geografis kopi Indonesia, dan transparansi referensi.",
+      "en": "No. Koffiea Origin is not a coffee shop, roastery, or e-commerce store. Our focus is exclusively public education, geographical coffee discovery, and source transparency."
+    }
+  },
+  {
+    "id": "why-no-flavor-scores",
+    "category": "origins",
+    "question": {
+      "id": "Mengapa profil origin tidak menampilkan skor numerik atau radar chart rasa?",
+      "en": "Why don't origin profiles display numerical flavor scores or sensory radar charts?"
+    },
+    "answer": {
+      "id": "Profil rasa kopi sangat bervariasi menurut lot panen, varietas, ketinggian kebun, proses pascapanen, roasting, hingga metode seduh. Tanpa protokol pengujian cupping yang sebanding dan terverifikasi untuk seluruh origin, skor numerik justru dapat menyesatkan pembaca.",
+      "en": "Coffee sensory profiles vary substantially by harvest lot, cultivar, elevation, processing, roast profile, and brewing method. Without comparable, verified cupping datasets across every origin, arbitrary numerical scores or radar charts would mislead readers."
+    }
+  },
+  {
+    "id": "where-data-comes-from",
+    "category": "sources",
+    "question": {
+      "id": "Dari mana sumber fakta dan data kesehatan di website ini berasal?",
+      "en": "Where do the factual claims and health articles come from?"
+    },
+    "answer": {
+      "id": "Profil origin mengacu pada dokumen Indikasi Geografis DJKI dan Kementerian Pertanian RI; informasi botani mengacu pada Royal Botanic Gardens Kew dan World Coffee Research; sedangkan topik kesehatan mengacu pada kajian ilmiah peer-reviewed (BMJ, Sleep Medicine Reviews, PubMed) serta lembaga kesehatan resmi (FDA, EFSA). Seluruh rujukan tercantum di halaman Referensi.",
+      "en": "Origin profiles draw on official DJKI Geographical Indication records and Indonesia's Ministry of Agriculture; botany relies on Royal Botanic Gardens Kew and World Coffee Research; health content draws on peer-reviewed reviews (BMJ, Sleep Medicine Reviews, PubMed) and public health authorities (FDA, EFSA). Every citation is listed on the References page."
+    }
+  },
+  {
+    "id": "map-coordinates-meaning",
+    "category": "origins",
+    "question": {
+      "id": "Apakah titik marker di peta menunjukkan lokasi perkebunan kopi tertentu?",
+      "en": "Do map markers pinpoint specific private coffee farms?"
+    },
+    "answer": {
+      "id": "Tidak. Setiap marker menggunakan koordinat publik representatif wilayah dataran tinggi atau kabupaten penghasil kopi terkait untuk memudahkan orientasi geografis di kepulauan Indonesia.",
+      "en": "No. Each marker uses public representative regional coordinates for the associated highland area or regency to aid geographic orientation across the Indonesian archipelago."
+    }
+  },
+  {
+    "id": "how-to-suggest-or-correct",
+    "category": "contribution",
+    "question": {
+      "id": "Bagaimana cara melaporkan kekeliruan fakta atau mengusulkan origin kopi Indonesia baru?",
+      "en": "How can I report a factual error or suggest a new Indonesian coffee origin?"
+    },
+    "answer": {
+      "id": "Anda dapat mengirim masukan atau koreksi sumber melalui tautan di bagian Masukan Komunitas & Koreksi pada halaman Tentang. Sertakan tautan dokumen resmi atau publikasi rujukan agar tim dapat memverifikasinya.",
+      "en": "You can submit feedback or source corrections via the Community Feedback & Corrections links on the About page. Please include official documentation or publication links so the update can be verified."
+    }
+  }
+]
