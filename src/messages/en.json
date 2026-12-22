@@ -55,30 +55,40 @@
   "learn": {
     "eyebrow": "Coffee Knowledge Hub",
     "title": "Learn About Coffee",
-    "subtitle": "Bilingual educational articles designed for both curious beginners and enthusiasts—from botany to evidence-based daily health.",
-    "categoriesHeading": "Core Learning Categories",
-    "categories": [
-      {
-        "title": "Coffee Fundamentals",
-        "description": "What coffee is, botany, cherry and bean anatomy, and the distinction between species and cultivars."
-      },
-      {
-        "title": "From Seed to Cup",
-        "description": "Cultivation, harvesting, post-harvest processing methods, drying, roasting, and extraction."
-      },
-      {
-        "title": "Coffee & Health",
-        "description": "Scientific evidence on alertness, daily activity, potential benefits, sleep quality, risks, and myths vs facts."
-      },
-      {
-        "title": "Coffee Types & Brewing",
-        "description": "Distinguishing botanical species, origins, beverage styles, and foundational brewing methods."
-      },
-      {
-        "title": "History & Culture",
-        "description": "Global coffee history alongside Indonesia's regional coffee heritage and farming traditions."
-      }
-    ]
+    "subtitle": "Bilingual educational articles grounded in official documentation and peer-reviewed literature—from coffee botany and processing to Indonesian heritage and daily health.",
+    "searchPlaceholder": "Search articles by title, topic, or keyword (e.g. caffeine, arabica, sleep)…",
+    "searchLabel": "Search coffee knowledge articles",
+    "clearSearch": "Clear search",
+    "allCategories": "All Topics",
+    "filterCategory": "Category",
+    "resetFilters": "Reset Filters",
+    "showingCount": "Showing {count} of {total} articles",
+    "featuredBadge": "Featured Read",
+    "readingTime": "{minutes} min read",
+    "readArticle": "Read Article",
+    "emptyTitle": "No matching articles found",
+    "emptyDescription": "No article matches your current search query or selected category. Try broadening your search or viewing all topics.",
+    "categoryLabels": {
+      "fundamentals": "Coffee Fundamentals",
+      "seed-to-cup": "From Seed to Cup",
+      "health": "Coffee & Health",
+      "types-brewing": "Types & Brewing",
+      "history-culture": "History & Culture",
+      "glossary-insights": "Glossary & Insights"
+    },
+    "detail": {
+      "backToLearn": "Back to Coffee Knowledge Hub",
+      "tocTitle": "Table of Contents",
+      "publishedLabel": "Published",
+      "updatedLabel": "Updated",
+      "reviewedLabel": "Reviewed",
+      "bibliographyHeading": "Article References",
+      "bibliographyIntro": "Key claims in this article are supported by the official records and scientific literature listed below.",
+      "healthNoticeTitle": "Evidence-Based Educational Notice",
+      "healthNoticeBody": "This article summarizes published scientific literature for general education only. It is not personal medical advice, diagnosis, or a caffeine dosage prescription. Individual responses to coffee vary widely.",
+      "relatedArticlesHeading": "Related Articles",
+      "relatedOriginsHeading": "Related Indonesian Coffee Origins"
+    }
   },
   "origins": {
     "eyebrow": "Indonesian Coffee Atlas & Directory",

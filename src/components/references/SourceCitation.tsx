@@ -6,11 +6,19 @@ import type { SourceReference } from "@/types";
 interface SourceCitationProps {
   source: SourceReference;
   locale: Locale;
+  anchorId?: string;
 }
 
-export function SourceCitation({ source, locale }: SourceCitationProps) {
+export function SourceCitation({
+  source,
+  locale,
+  anchorId,
+}: SourceCitationProps) {
   return (
-    <li className="editorial-card rounded-sm p-4 sm:p-5">
+    <li
+      id={anchorId}
+      className="editorial-card scroll-mt-24 rounded-sm p-4 sm:p-5"
+    >
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">

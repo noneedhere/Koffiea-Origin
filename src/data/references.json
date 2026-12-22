@@ -516,5 +516,72 @@
       "en": "Provincial polygons represent the 2017 ADM1 baseline (34 provinces, prior to the 2022 Papua administrative reorganization). The Baliem Wamena origin profile uses the updated Papua Pegunungan province name."
     },
     "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "HIST-01",
+    "title": "The History of Coffee",
+    "organization": "National Coffee Association (NCA)",
+    "publicationYear": 2026,
+    "url": "https://www.aboutcoffee.org/origins/history-of-coffee/",
+    "category": "history_culture",
+    "sourceType": "Historical Overview",
+    "accessedAt": "2026-12-22",
+    "license": "Copyrighted (read-only web reference)",
+    "licenseUrl": "https://www.aboutcoffee.org/website-terms-of-use/",
+    "reuseRestrictions": {
+      "id": "Rujukan ringkasan sejarah global kopi; memisahkan cerita legenda (seperti kisah Kaldi) dari catatan sejarah perdagangan terdokumentasi.",
+      "en": "Reference for global coffee history summaries; distinguishes folklore (such as the Kaldi legend) from documented trade history."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "PROC-01",
+    "title": "The Lifecycle of Coffee: From Seed to Cup",
+    "organization": "National Coffee Association (NCA)",
+    "publicationYear": 2026,
+    "url": "https://www.aboutcoffee.org/origins/lifecycle-of-coffee/",
+    "category": "history_culture",
+    "sourceType": "Educational Guide",
+    "accessedAt": "2026-12-22",
+    "license": "Copyrighted (read-only web reference)",
+    "licenseUrl": "https://www.aboutcoffee.org/website-terms-of-use/",
+    "reuseRestrictions": {
+      "id": "Acuan tahapan umum perjalanan kopi dari penanaman, panen, pengolahan, pengeringan, hingga roasting.",
+      "en": "Reference for the general lifecycle of coffee from planting and harvesting to processing, drying, and roasting."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "PROC-02",
+    "title": "Coffee Processing Methods",
+    "organization": "National Coffee Association (NCA)",
+    "publicationYear": 2026,
+    "url": "https://www.aboutcoffee.org/beans/processes/",
+    "category": "history_culture",
+    "sourceType": "Educational Guide",
+    "accessedAt": "2026-12-22",
+    "license": "Copyrighted (read-only web reference)",
+    "licenseUrl": "https://www.aboutcoffee.org/website-terms-of-use/",
+    "reuseRestrictions": {
+      "id": "Acuan pendamping untuk ringkasan orisinal mengenai metode pengolahan pascapanen kopi.",
+      "en": "Supplementary reference for original summaries of post-harvest coffee processing methods."
+    },
+    "verificationStatus": "VERIFIED"
+  },
+  {
+    "id": "PROC-03",
+    "title": "Lessons in Coffee Processing: Processing Methods Comparison",
+    "organization": "Coffee Quality Institute (CQI)",
+    "publicationYear": 2026,
+    "url": "https://www.coffeeinstitute.org/education-resources/lessons-in-coffee-processing-processing-methods-comparison",
+    "category": "history_culture",
+    "sourceType": "Technical Educational Resource",
+    "accessedAt": "2026-12-22",
+    "license": "Public educational resource (check per-asset reuse)",
+    "reuseRestrictions": {
+      "id": "Rujukan teknis perbandingan metode natural, washed, honey, dan wet-hulled dalam penulisan orisinal.",
+      "en": "Technical reference comparing natural, washed, honey, and wet-hulled methods for original synthesis."
+    },
+    "verificationStatus": "VERIFIED"
   }
 ]

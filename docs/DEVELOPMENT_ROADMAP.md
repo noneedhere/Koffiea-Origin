@@ -27,7 +27,7 @@ Pengurutan tahapan disusun mengikuti prinsip **Data & Fondasi → Fitur Inti (Si
 | **Tahap 1** | Inisialisasi Proyek, Design System & Fondasi Bilingual (i18n) | P0 | `[x] Done` | Build sukses, 5 shell halaman responsif, switch ID/EN berfungsi |
 | **Tahap 2** | Data Layer, Content Engine (MDX + JSON) & Validator Otomatis | P0 | `[x] Done` | Script `validate:data` lolos 100% tanpa error |
 | **Tahap 3** | Fitur Signature: Halaman `Origins` (Atlas Peta + Direktori + Detail) | P1 | `[x] Done` | Peta GeoJSON, filter sinkron, fallback daftar & 8 profil origin aktif |
-| **Tahap 4** | Pusat Pengetahuan: Halaman `Learn` (Artikel Umum & Kesehatan + Detail) | P1 | `[ ] Not Started` | Search/filter aktif, minimal 6 artikel ID/EN terverifikasi + sitasi inline |
+| **Tahap 4** | Pusat Pengetahuan: Halaman `Learn` (Artikel Umum & Kesehatan + Detail) | P1 | `[x] Done` | Search/filter aktif, minimal 6 artikel ID/EN terverifikasi + sitasi inline |
 | **Tahap 5** | Halaman `Home` (Editorial Landing) & `References` (Source Hub) | P1 | `[ ] Not Started` | Seluruh preview Home dari data nyata, semua sitasi tertaut ke `/references` |
 | **Tahap 6** | Halaman `About` (Story, Portofolio Developer, FAQ, Feedback, Contact) | P2 | `[ ] Not Started` | FAQ keyboard-accessible, profil & jalur feedback valid terpasang |
 | **Tahap 7** | QA Menyeluruh, Aksesibilitas, SEO, Optimasi & Deployment Rp0 | P2 | `[ ] Not Started` | Lint/type-check/build bersih, audit responsif & SEO lolos, live URL aktif |
@@ -126,21 +126,21 @@ Eksplorasi origin kopi Indonesia melalui peta interaktif adalah **fitur pembeda 
 Mewujudkan dua pilar misi proyek lainnya: edukasi pengetahuan umum kopi untuk masyarakat awam serta penyadaran manfaat & risiko kesehatan kopi berbasis bukti ilmiah.
 
 **Ruang Lingkup Pekerjaan:**
-- [ ] **4.1 Halaman Knowledge Hub (`/[locale]/learn`):**
+- [x] **4.1 Halaman Knowledge Hub (`/[locale]/learn`):**
   - Page Header editorial, navigasi 5 kategori inti (*Coffee Fundamentals*, *From Seed to Cup*, *Coffee & Health*, *Coffee Types & Brewing*, *History & Culture*).
   - Kombinasi `SearchBar` + filter kategori + `result count` + reset + `EmptyState`.
-  - Sorotan *Featured Article* + grid `ArticleCard` (dengan estimasi waktu baca).
-- [ ] **4.2 Template Reusable Article Detail (`/[locale]/learn/[slug]`):**
-  - Breadcrumb, header artikel + cover & kredit foto, *Table of Contents* responsif dengan anchor heading.
-  - Custom MDX Components: `<SourceCitation id="..." />` (link ke bibliografi artikel & `/references#id`), `<EvidenceNote />` (untuk catatan keterbatasan studi kesehatan / asosiasi vs kausalitas), tabel perbandingan taksonomi/proses yang responsif tanpa overflow.
-  - Bibliografi khusus artikel, tanggal peninjauan, serta *Related Articles* & *Related Origins*.
-- [ ] **4.3 Penulisan 6 Artikel Inti Terverifikasi (ID & EN):**
-  1. *Mengenal Kopi: Botani, Buah, dan 4 Spesies Utama* (`Coffee Fundamentals`)
-  2. *Dari Biji ke Cangkir: Panen, Proses Pascapanen, dan Roasting* (`From Seed to Cup`)
-  3. *Kopi dan Kesehatan Sehari-hari: Fokus, Aktivitas, dan Bukti Ilmiah Jangka Panjang* (`Coffee & Health`)
-  4. *Kafein, Kualitas Tidur, Risiko, dan Mitos vs Fakta Kopi* (`Coffee & Health`)
-  5. *Jenis Minuman Kopi dan Pengenalan Metode Penyeduhan* (`Coffee Types & Brewing`)
-  6. *Sejarah Kopi Dunia dan Warisan Kopi di Nusantara* (`History & Culture`)
+  - Sorotan *Featured Article* + grid `ArticleCard` (dengan estimasi waktu baca & jumlah sumber).
+- [x] **4.2 Template Reusable Article Detail (`/[locale]/learn/[slug]`):**
+  - Breadcrumb, header artikel + cover berlisensi & kredit foto, *Table of Contents* sticky (desktop) & collapsible (mobile) dengan anchor heading otomatis.
+  - Custom MDX Components (`next-mdx-remote/rsc` + `remark-gfm`): `<Cite id="..." />` inline tertaut ke `#ref-...` & `/references`, `<EvidenceNote />` berimbang, banner edukasi kesehatan netral, serta tabel responsif bebas horizontal overflow.
+  - Bibliografi khusus artikel, tanggal peninjauan, serta *Related Articles* & *Related Indonesian Origins*.
+- [x] **4.3 Penulisan 6 Artikel Inti Terverifikasi (12 file MDX — ID & EN):**
+  1. `coffee-fundamentals-species` (*Coffee Fundamentals*)
+  2. `from-seed-to-cup-processing` (*From Seed to Cup*)
+  3. `coffee-and-daily-health-evidence` (*Coffee & Health*)
+  4. `caffeine-sleep-risks-and-myths` (*Coffee & Health*)
+  5. `coffee-types-and-brewing-basics` (*Coffee Types & Brewing*)
+  6. `coffee-history-and-indonesian-heritage` (*History & Culture*)
 
 **Acceptance Check:** Seluruh artikel ID & EN ter-render rapi dengan tipografi nyaman dibaca (`65–72ch`), setiap klaim kesehatan memiliki sitasi ilmiah valid dan nada berimbang, tidak ada horizontal overflow pada tabel di mobile.
 

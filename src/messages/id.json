@@ -55,30 +55,40 @@
   "learn": {
     "eyebrow": "Pusat Pengetahuan Kopi",
     "title": "Pengetahuan Kopi",
-    "subtitle": "Kumpulan artikel edukatif dwibahasa yang dirancang bagi pemula maupun pecinta kopi—dari botani hingga riset kesehatan harian.",
-    "categoriesHeading": "Kategori Pembelajaran Inti",
-    "categories": [
-      {
-        "title": "Dasar-Dasar Kopi",
-        "description": "Pengertian kopi, botani, anatomi buah/biji, serta perbedaan spesies dan varietas."
-      },
-      {
-        "title": "Dari Biji ke Cangkir",
-        "description": "Budidaya, panen, metode pengolahan pascapanen, pengeringan, roasting, dan ekstraksi."
-      },
-      {
-        "title": "Kopi & Kesehatan",
-        "description": "Bukti ilmiah terkait kewaspadaan, aktivitas sehari-hari, manfaat potensial, kualitas tidur, dan risiko."
-      },
-      {
-        "title": "Jenis Kopi & Penyeduhan",
-        "description": "Perbedaan spesies, origin, minuman kopi, dan pengenalan metode seduh."
-      },
-      {
-        "title": "Sejarah & Budaya",
-        "description": "Sejarah kopi dunia dan perjalanan panjang kopi serta tradisi daerah di Indonesia."
-      }
-    ]
+    "subtitle": "Artikel edukatif dwibahasa berbasis sumber resmi dan literatur ilmiah—dari botani, perjalanan biji ke cangkir, sejarah Nusantara, hingga kopi dan kesehatan sehari-hari.",
+    "searchPlaceholder": "Cari artikel berdasarkan judul, topik, atau kata kunci (mis. kafein, arabika, tidur)…",
+    "searchLabel": "Cari artikel pengetahuan kopi",
+    "clearSearch": "Hapus pencarian",
+    "allCategories": "Semua Topik",
+    "filterCategory": "Kategori",
+    "resetFilters": "Atur Ulang Filter",
+    "showingCount": "Menampilkan {count} dari {total} artikel",
+    "featuredBadge": "Artikel Pilihan",
+    "readingTime": "{minutes} menit baca",
+    "readArticle": "Baca Artikel",
+    "emptyTitle": "Artikel tidak ditemukan",
+    "emptyDescription": "Tidak ada artikel yang sesuai dengan kata kunci atau kategori yang dipilih. Coba ubah pencarian atau tampilkan semua topik.",
+    "categoryLabels": {
+      "fundamentals": "Dasar-Dasar Kopi",
+      "seed-to-cup": "Dari Biji ke Cangkir",
+      "health": "Kopi & Kesehatan",
+      "types-brewing": "Jenis & Penyeduhan",
+      "history-culture": "Sejarah & Budaya",
+      "glossary-insights": "Kamus & Wawasan"
+    },
+    "detail": {
+      "backToLearn": "Kembali ke Pengetahuan Kopi",
+      "tocTitle": "Daftar Isi",
+      "publishedLabel": "Diterbitkan",
+      "updatedLabel": "Diperbarui",
+      "reviewedLabel": "Ditinjau",
+      "bibliographyHeading": "Daftar Pustaka Artikel",
+      "bibliographyIntro": "Setiap klaim utama pada artikel ini merujuk pada dokumen resmi atau publikasi ilmiah berikut.",
+      "healthNoticeTitle": "Catatan Edukasi Kesehatan Berbasis Bukti",
+      "healthNoticeBody": "Artikel ini bersifat informatif berdasarkan literatur ilmiah yang tersedia dan bukan merupakan nasihat medis personal, diagnosis, ataupun anjuran dosis konsumsi kafein. Respons setiap individu terhadap kopi berbeda-beda.",
+      "relatedArticlesHeading": "Artikel Terkait",
+      "relatedOriginsHeading": "Origin Kopi Indonesia Terkait"
+    }
   },
   "origins": {
     "eyebrow": "Atlas & Direktori Kopi Indonesia",

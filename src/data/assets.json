@@ -203,5 +203,143 @@
     "accessedAt": "2026-12-21",
     "clearanceStatus": "CLEARED",
     "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ARTICLE-FUNDAMENTALS",
+    "src": "/images/articles/fundamentals.jpg",
+    "alt": {
+      "id": "Hamparan pohon kopi Coffea arabica tumbuh di bawah naungan alami",
+      "en": "Canopy of shaded Coffea arabica coffee trees growing on a hillside"
+    },
+    "caption": {
+      "id": "Tanaman Coffea arabica yang dibudidayakan di bawah pohon penaung.",
+      "en": "Shade-grown Coffea arabica trees."
+    },
+    "subjectType": "botanical",
+    "creator": "Baruc Acosta",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:500px_photo_(162462755).jpeg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "attributionText": "Baruc Acosta, CC BY 3.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-22",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": false
+  },
+  {
+    "id": "ASSET-ARTICLE-SEED-TO-CUP",
+    "src": "/images/articles/seed-to-cup.jpg",
+    "alt": {
+      "id": "Mesin sangrai kopi (drum roaster) klasik dengan wadah pendingin biji",
+      "en": "Classic drum coffee roasting machine with cooling tray"
+    },
+    "caption": {
+      "id": "Mesin drum roaster yang digunakan dalam tahapan pemanggangan biji kopi.",
+      "en": "Drum coffee roaster used during the roasting stage from green bean to brewed cup."
+    },
+    "subjectType": "illustrative",
+    "creator": "Nienetwiler",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20110216_Kaffeer%C3%B6stmaschine_002.jpg",
+    "license": "CC BY 2.5 CH",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/ch/deed.en",
+    "attributionText": "Nienetwiler, CC BY 2.5 CH, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-22",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": false
+  },
+  {
+    "id": "ASSET-ARTICLE-HEALTH-DAILY",
+    "src": "/images/articles/health-daily.jpg",
+    "alt": {
+      "id": "Secangkir kopi hitam panas di atas meja kayu",
+      "en": "A warm mug of freshly brewed black coffee on a wooden table"
+    },
+    "caption": {
+      "id": "Kopi hitam seduh tanpa gula sebagai ilustrasi studi kopi dan kesehatan harian.",
+      "en": "Unsweetened brewed black coffee illustrating daily coffee and health research."
+    },
+    "subjectType": "illustrative",
+    "creator": "Suginami",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_coffee(hot)_offered_in_Dezhou_city,_China.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "Suginami, CC BY-SA 4.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-22",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": false
+  },
+  {
+    "id": "ASSET-ARTICLE-CAFFEINE-SLEEP",
+    "src": "/images/articles/caffeine-sleep.jpg",
+    "alt": {
+      "id": "Biji kopi sangrai memenuhi cangkir keramik putih di atas meja kayu",
+      "en": "Roasted coffee beans filling a ceramic espresso cup on a wooden table"
+    },
+    "caption": {
+      "id": "Biji kopi panggang sebagai ilustrasi diskusi kandungan kafein, tidur, dan risiko konsumsi.",
+      "en": "Roasted coffee beans illustrating caffeine intake, sleep timing, and safety considerations."
+    },
+    "subjectType": "illustrative",
+    "creator": "Andrés Nieto Porras",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:(C)_Caf%C3%A9_(6729761041).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "attributionText": "Andrés Nieto Porras, CC BY-SA 2.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-22",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": false
+  },
+  {
+    "id": "ASSET-ARTICLE-TYPES-BREWING",
+    "src": "/images/articles/types-brewing.jpg",
+    "alt": {
+      "id": "Segelas minuman kopi berbasis espresso dan susu (cortado) di atas meja kayu terang",
+      "en": "A glass of espresso-and-milk cortado coffee served on a light wooden table"
+    },
+    "caption": {
+      "id": "Ilustrasi minuman kopi berbasis espresso dan susu untuk membedakan jenis sajian dari spesies tanaman kopi.",
+      "en": "An espresso-based milk beverage illustrating the distinction between drink styles and coffee species."
+    },
+    "subjectType": "illustrative",
+    "creator": "MOs810",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_cortado_Poznan.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "MOs810, CC BY-SA 4.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-22",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": false
+  },
+  {
+    "id": "ASSET-ARTICLE-HISTORY-INDONESIA",
+    "src": "/images/articles/history-indonesia.jpg",
+    "alt": {
+      "id": "Lapak perdagangan biji kopi dan rempah tradisional di Pasar Pabean, Surabaya, Indonesia",
+      "en": "Traditional coffee bean and spice merchant stall at historic Pasar Pabean, Surabaya, Indonesia"
+    },
+    "caption": {
+      "id": "Perdagangan tradisional biji kopi dan rempah di Pasar Pabean, Surabaya, mencerminkan sejarah panjang niaga kopi Nusantara.",
+      "en": "Traditional coffee and spice trading at Pasar Pabean in Surabaya, reflecting Indonesia's deep coffee trade history."
+    },
+    "subjectType": "documentary",
+    "creator": "Lasthib",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Pasar_Pabean_coffee.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "Lasthib, CC BY-SA 4.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1280px landscape width for web delivery.",
+    "accessedAt": "2026-12-22",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": false
   }
 ]
