@@ -45,12 +45,87 @@
     "eyebrow": "Ensiklopedia & Atlas Kopi Indonesia",
     "title": "Menjelajahi Kopi dari Akar Botani hingga Ragam Origin Nusantara",
     "subtitle": "Pelajari dasar kopi, keragaman kopi dari berbagai wilayah Indonesia, serta wawasan kopi dan kesehatan berdasarkan sumber resmi dan literatur ilmiah.",
-    "pillar1Title": "Pengetahuan Kopi Dasar",
-    "pillar1Desc": "Memahami tanaman kopi, spesies utama, proses pascapanen, pemanggangan, hingga metode penyeduhan tanpa jargon berlebih.",
-    "pillar2Title": "Atlas Origin Indonesia",
-    "pillar2Desc": "Menelusuri profil kopi daerah dari Aceh hingga Papua Pegunungan melalui peta interaktif dan direktori berbasis data resmi.",
-    "pillar3Title": "Kopi & Kesehatan Berimbang",
-    "pillar3Desc": "Menyajikan ringkasan riset ilmiah mengenai manfaat potensial, efek samping, dampak tidur, dan batasan bukti secara objektif."
+    "statsOrigins": "Origin IG Terdokumentasi",
+    "statsRegions": "Wilayah Kepulauan",
+    "statsSources": "Sumber & Riset Resmi",
+    "introEyebrow": "01 · Pengantar Kopi",
+    "introTitle": "Apa Itu Kopi? Dari Buah Tropis hingga Empat Spesies Utama",
+    "introBody1": "Di balik secangkir kopi seduh terdapat biji buah tanaman genus Coffea (keluarga Rubiaceae) yang tumbuh subur di sabuk tropis dunia. Memahami perbedaan antara spesies, kultivar, wilayah asal, metode proses, dan jenis minuman membantu siapa pun menikmati kopi dengan wawasan lebih utuh.",
+    "introBody2": "Taksonomi botani modern mengenal empat spesies populer—Coffea arabica (Arabika), Coffea canephora (Robusta), Coffea liberica (Liberika), dan Coffea dewevrei (Excelsa)—yang masing-masing memiliki karakter tumbuh dan peran berbeda di perkebunan Indonesia.",
+    "introCta": "Pelajari Dasar & Spesies Kopi",
+    "heritageEyebrow": "02 · Warisan Kopi Nusantara",
+    "heritageTitle": "Kekayaan Geografis & Budaya Kopi dari Aceh hingga Papua Pegunungan",
+    "heritageBody1": "Dari lereng vulkanik Bukit Barisan dan dataran tinggi Priangan hingga sistem adat Subak Abian di Kintamani Bali, perbukitan Toraja, Flores, dan Lembah Baliem, keragaman tanah vulkanik dan iklim mikro melahirkan puluhan karakter kopi khas Indonesia.",
+    "heritageBody2": "Sejak Kopi Arabika Kintamani Bali tercatat sebagai produk Indikasi Geografis pertama di Indonesia (2008), pelindungan asal geografis terus memperkuat pengakuan mutu kopi petani rakyat Indonesia di pasar domestik maupun internasional.",
+    "heritagePrimaryCta": "Buka Atlas Kopi Indonesia",
+    "heritageSecondaryCta": "Baca Sejarah Kopi Nusantara",
+    "originsEyebrow": "03 · Eksplorasi Origin Indonesia",
+    "originsTitle": "Jelajahi Origin Kopi Pilihan Nusantara",
+    "originsSubtitle": "Setiap profil origin terhubung langsung dengan peta interaktif, data Indikasi Geografis DJKI, dan dokumen pertanian resmi.",
+    "originsBrowseAll": "Lihat Semua Origin & Peta Interaktif",
+    "journeyEyebrow": "04 · Dari Biji ke Cangkir",
+    "journeyTitle": "Enam Tahapan Panjang Sebelum Kopi Sampai ke Cangkir Anda",
+    "journeySubtitle": "Rasa akhir kopi dibentuk secara berantai dari budidaya, kematangan panen, pengolahan pascapanen khas daerah, hingga penyeduhan.",
+    "journeyCta": "Baca Panduan Lengkap Seed to Cup",
+    "journeySteps": [
+      {
+        "number": "01",
+        "title": "Budidaya & Naungan",
+        "description": "Tanaman kopi tumbuh di dataran tinggi vulkanik atau dataran rendah tropis sesuai spesiesnya."
+      },
+      {
+        "number": "02",
+        "title": "Panen Selektif",
+        "description": "Buah ceri kopi dipetik saat matang penuh (merah/kuning) untuk menjaga kemanisan alami biji."
+      },
+      {
+        "number": "03",
+        "title": "Pengolahan Pascapanen",
+        "description": "Daging buah dipisahkan melalui metode washed, natural, honey, atau giling basah khas Indonesia."
+      },
+      {
+        "number": "04",
+        "title": "Pengeringan & Sortasi",
+        "description": "Biji dikeringkan hingga kadar air stabil, dikupas kulit tanduknya, dan disortir dari cacat fisik."
+      },
+      {
+        "number": "05",
+        "title": "Pemanggangan (Roasting)",
+        "description": "Panas terkontrol memicu reaksi Maillard & karamelisasi yang membangkitkan ratusan senyawa aroma."
+      },
+      {
+        "number": "06",
+        "title": "Penyeduhan & Ekstraksi",
+        "description": "Gilingan biji diekstraksi dengan air melalui metode tubruk, pour-over, imersi, maupun espresso."
+      }
+    ],
+    "scienceEyebrow": "05 · Kopi & Sains Kesehatan",
+    "scienceTitle": "Memahami Manfaat dan Risiko Kopi Secara Berimbang",
+    "scienceSubtitle": "Literatur ilmiah peer-reviewed meneliti peran kopi dalam aktivitas harian—sekaligus menegaskan batas bukti, sensitivitas individu, dan pentingnya kualitas tidur.",
+    "scienceHighlights": [
+      {
+        "title": "Kewaspadaan & Aktivitas Harian",
+        "body": "Meta-analisis studi terkontrol pada dewasa sehat mengaitkan asupan kafein akut dengan peningkatan perhatian dan performa aktivitas fisik tertentu."
+      },
+      {
+        "title": "Bukti Jangka Panjang: Asosiasi ≠ Kausalitas",
+        "body": "Umbrella review The BMJ (2017) mencatat konsumsi kopi moderat lebih sering berasosiasi dengan manfaat daripada bahaya, namun tidak menjadi alasan menyarankan non-peminum mulai minum kopi."
+      },
+      {
+        "title": "Kualitas Tidur & Acuan Keamanan",
+        "body": "Waktu minum kopi memengaruhi durasi dan kedalaman tidur (Gardiner et al., 2023); FDA dan EFSA menyediakan acuan batas aman populasi, bukan target dosis personal."
+      }
+    ],
+    "sciencePrimaryCta": "Baca Bukti Kopi & Kesehatan",
+    "scienceSecondaryCta": "Kafein, Tidur & Mitos vs Fakta",
+    "knowledgeEyebrow": "06 · Pengetahuan Pilihan",
+    "knowledgeTitle": "Artikel Edukasi Terbaru",
+    "knowledgeSubtitle": "Tulisan ringkas, terstruktur, dan tertaut ke rujukan primer untuk masyarakat awam maupun pecinta kopi.",
+    "knowledgeBrowseAll": "Jelajahi Semua Artikel",
+    "transparencyEyebrow": "07 · Transparansi Sumber",
+    "transparencyTitle": "Setiap Fakta dan Kredit Aset Dapat Ditelusuri",
+    "transparencyBody": "Koffiea Origin tidak menampilkan skor rasa fiktif, testimoni buatan, maupun klaim kesehatan tanpa rujukan. Seluruh profil origin, artikel edukasi, peta GeoJSON, dan foto dokumenter dicatat sumber serta lisensinya secara terbuka.",
+    "transparencyCta": "Buka Direktori Referensi"
   },
   "learn": {
     "eyebrow": "Pusat Pengetahuan Kopi",
@@ -166,21 +241,39 @@
   "references": {
     "eyebrow": "Transparansi & Kredibilitas",
     "title": "Sumber & Referensi",
-    "subtitle": "Metodologi riset, daftar sumber resmi pemerintah, publikasi ilmiah, serta catatan lisensi dan atribusi aset visual.",
-    "methodologyHeading": "Prinsip Verifikasi Sumber",
+    "subtitle": "Metodologi riset, daftar lengkap dokumen resmi pemerintah, publikasi ilmiah peer-reviewed, data geospasial, serta catatan lisensi dan atribusi aset visual.",
+    "methodologyHeading": "Metodologi Riset & Verifikasi",
+    "methodologyIntro": "Koffiea Origin disusun sebagai platform edukasi publik non-komersial. Setiap data yang diterbitkan mengikuti empat prinsip editorial berikut:",
     "methodologyPoints": [
-      "Mengutamakan dokumen pemerintah (DJKI, Kementan, BPS), lembaga riset botani (Kew, WCR, ICCRI), dan jurnal peer-reviewed (BMJ, PubMed).",
-      "Membedakan asosiasi dan kausalitas pada topik kesehatan serta menghindari klaim medis atau dosis personal.",
-      "Tidak memublikasikan fakta, koordinat, skor rasa, atau atribusi foto tanpa dasar sumber yang jelas."
+      "Mengutamakan dokumen pemerintah (DJKI, Kementan, BPS), otoritas botani (Royal Botanic Gardens Kew, WCR, ICCRI), dan publikasi ilmiah peer-reviewed (The BMJ, Sleep Medicine Reviews, PubMed, FDA, EFSA).",
+      "Menulis seluruh artikel sebagai sintesis orisinal dengan mencantumkan tautan sumber asli/DOI, bukan salinan teks atau klaim tanpa rujukan.",
+      "Membedakan asosiasi dan kausalitas pada topik kesehatan, menyebutkan populasi penelitian, serta menghindari anjuran dosis personal.",
+      "Memverifikasi lisensi setiap peta dan foto dokumenter secara terpisah; data yang belum terverifikasi ditandai secara jujur sebagai belum tersedia."
     ],
-    "groupsHeading": "Kelompok Direktori Referensi (Tahap 2 & 5)",
-    "groups": [
-      "Riset Kopi & Botani",
-      "Data Resmi Pemerintah & Pertanian",
-      "Dokumentasi Sejarah, Budaya & Origin",
-      "Riset Kesehatan & Publikasi Ilmiah",
-      "Peta, Gambar & Kredit Aset"
-    ]
+    "searchPlaceholder": "Cari referensi berdasarkan ID (mis. HEALTH-01), judul, lembaga, atau lisensi…",
+    "searchLabel": "Cari referensi dan kredit aset",
+    "clearSearch": "Hapus pencarian",
+    "allGroups": "Semua Kelompok",
+    "resetFilters": "Atur Ulang Filter",
+    "showingCount": "Menampilkan {count} referensi & {assets} aset visual/peta",
+    "emptyTitle": "Referensi tidak ditemukan",
+    "emptyDescription": "Tidak ada sumber atau kredit aset yang sesuai dengan kata kunci atau kategori yang dipilih.",
+    "groupLabels": {
+      "botany": "Riset Kopi & Botani",
+      "government": "Data Resmi Pemerintah & Pertanian",
+      "history_culture": "Dokumentasi Sejarah, Budaya & Origin",
+      "health": "Riset Kesehatan & Publikasi Ilmiah",
+      "assets_maps": "Peta, Gambar & Kredit Aset"
+    },
+    "assetsSubheading": "Inventaris Kredit Foto & Peta Terpublikasi",
+    "assetsSubintro": "Setiap gambar dan lapisan peta yang tampil di Koffiea Origin telah diperiksa hak penggunaannya dan dicantumkan atribusinya di bawah ini.",
+    "licenseLabel": "Lisensi",
+    "accessedLabel": "Diakses",
+    "limitationsLabel": "Batasan / Catatan",
+    "openSourceLabel": "Buka Sumber",
+    "correctionsHeading": "Kebijakan Pembaruan & Koreksi",
+    "correctionsBody": "Dokumen Indikasi Geografis, literatur ilmiah, dan data wilayah dapat berkembang seiring waktu. Jika Anda menemukan tautan rusak, kekeliruan fakta, atau pembaruan dokumen resmi, silakan laporkan melalui saluran koreksi di halaman Tentang.",
+    "correctionsCta": "Laporkan Koreksi di Halaman Tentang"
   },
   "notFound": {
     "eyebrow": "404 — Halaman Tidak Ditemukan",

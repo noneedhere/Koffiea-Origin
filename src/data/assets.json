@@ -341,5 +341,28 @@
     "accessedAt": "2026-12-22",
     "clearanceStatus": "CLEARED",
     "isIndonesianOriginDocumentary": false
+  },
+  {
+    "id": "ASSET-HERO-INDONESIA-HIGHLAND",
+    "src": "/images/hero/indonesia-coffee-highland.jpg",
+    "alt": {
+      "id": "Hamparan perkebunan kopi dataran tinggi Indonesia dengan latar pegunungan di Jangkat, Merangin, Jambi",
+      "en": "Highland Indonesian coffee plantation framed by volcanic mountain ridges in Jangkat, Merangin, Jambi"
+    },
+    "caption": {
+      "id": "Perkebunan kopi dataran tinggi Indonesia di Jangkat, Merangin, Jambi.",
+      "en": "Indonesian highland coffee plantation in Jangkat, Merangin, Jambi."
+    },
+    "subjectType": "documentary",
+    "creator": "Roby diery",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perkebunan_Kopi_Jangkat_Merangin.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attributionText": "Roby diery, CC BY-SA 4.0, via Wikimedia Commons.",
+    "modificationNotes": "Resized to 1920px landscape width for web hero delivery.",
+    "accessedAt": "2026-12-22",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": true
   }
 ]

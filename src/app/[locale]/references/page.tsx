@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { ArrowRight } from "lucide-react";
 import { isValidLocale, localizePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { getAssets, getReferences } from "@/lib/content/data";
 import { Container } from "@/components/ui/Container";
-import { Badge } from "@/components/ui/Badge";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { ButtonLink } from "@/components/ui/Button";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { ReferencesDirectory } from "@/components/references/ReferencesDirectory";
 
 interface PageProps {
   params: Promise<{ locale: string }>;
@@ -33,9 +36,11 @@ export default async function ReferencesPage({ params }: PageProps) {
   if (!isValidLocale(locale)) notFound();
 
   const dict = getDictionary(locale);
+  const references = getReferences();
+  const assets = getAssets();
 
   return (
-    <Container size="narrow" className="py-12 sm:py-16">
+    <Container className="py-10 sm:py-14">
       <Breadcrumb
         ariaLabel={dict.a11y.breadcrumb}
         items={[
@@ -43,10 +48,6 @@ export default async function ReferencesPage({ params }: PageProps) {
           { label: dict.nav.references },
         ]}
       />
-
-      <div className="mb-5">
-        <Badge variant="terracotta">{dict.common.phaseBadge}</Badge>
-      </div>
 
       <SectionHeading
         as="h1"
@@ -56,52 +57,69 @@ export default async function ReferencesPage({ params }: PageProps) {
         bordered
       />
 
-      <section className="mt-10" aria-labelledby="methodology-heading">
+      {/* Research Methodology */}
+      <section
+        aria-labelledby="methodology-heading"
+        className="mt-10 rounded-sm border border-deep-coffee/20 bg-soft-white p-6 sm:p-8"
+      >
         <h2
           id="methodology-heading"
           className="font-display text-2xl font-medium text-espresso"
         >
           {dict.references.methodologyHeading}
         </h2>
-        <ul className="mt-4 space-y-3 text-sm leading-relaxed text-ink-secondary sm:text-base">
-          {dict.references.methodologyPoints.map((point) => (
+        <p className="mt-2.5 max-w-3xl text-sm leading-relaxed text-ink-muted sm:text-base">
+          {dict.references.methodologyIntro}
+        </p>
+        <ul className="mt-5 grid gap-3.5 sm:grid-cols-2">
+          {dict.references.methodologyPoints.map((point, index) => (
             <li
               key={point}
-              className="editorial-card flex gap-3 rounded-sm p-4"
+              className="flex gap-3 rounded-sm border editorial-rule bg-bg-page/60 p-4 text-sm leading-relaxed text-ink-secondary"
             >
-              <span
-                aria-hidden="true"
-                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-terracotta"
-              />
+              <span className="font-mono text-xs font-semibold text-terracotta">
+                0{index + 1}
+              </span>
               <span>{point}</span>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="mt-12" aria-labelledby="ref-groups-heading">
+      {/* Searchable, Categorized Reference & Asset Credit Directory */}
+      <div className="mt-12">
+        <ReferencesDirectory
+          references={references}
+          assets={assets}
+          locale={locale}
+          dict={dict}
+        />
+      </div>
+
+      {/* Update & Corrections Policy */}
+      <section
+        aria-labelledby="corrections-heading"
+        className="mt-14 rounded-sm border border-deep-coffee/20 bg-soft-white p-6 sm:p-8"
+      >
         <h2
-          id="ref-groups-heading"
-          className="font-display text-2xl font-medium text-espresso"
+          id="corrections-heading"
+          className="font-display text-xl font-medium text-espresso sm:text-2xl"
         >
-          {dict.references.groupsHeading}
+          {dict.references.correctionsHeading}
         </h2>
-        <ol className="mt-4 divide-y editorial-rule border-y editorial-rule">
-          {dict.references.groups.map((group, index) => (
-            <li
-              key={group}
-              className="flex items-center justify-between py-3.5 text-sm sm:text-base"
-            >
-              <span className="font-medium text-espresso">
-                <span className="mr-3 font-mono text-xs text-terracotta">
-                  0{index + 1}
-                </span>
-                {group}
-              </span>
-              <Badge variant="outline">{dict.common.statusNextPhase}</Badge>
-            </li>
-          ))}
-        </ol>
+        <p className="mt-2.5 max-w-3xl text-sm leading-relaxed text-ink-muted sm:text-base">
+          {dict.references.correctionsBody}
+        </p>
+        <div className="mt-5">
+          <ButtonLink
+            href={localizePath(locale, "/about#feedback")}
+            variant="secondary"
+            size="md"
+          >
+            {dict.references.correctionsCta}
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </ButtonLink>
+        </div>
       </section>
     </Container>
   );

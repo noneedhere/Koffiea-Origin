@@ -23,12 +23,12 @@ Pengurutan tahapan disusun mengikuti prinsip **Data & Fondasi → Fitur Inti (Si
 
 | Tahap | Nama Tahap | Prioritas | Status | Gate / Syarat Lanjut |
 |---|---|---|---|---|
-| **Tahap 0** | Keputusan Produk, Riset Data Resmi & Kurasi Aset Legal | P0 | `[~] In Progress (0.1–0.4 Done; 0.5 saat Tahap 3–5)` | Dataset 8 origin + sumber inti terverifikasi & aset hero/origin legal siap |
+| **Tahap 0** | Keputusan Produk, Riset Data Resmi & Kurasi Aset Legal | P0 | `[x] Done (16 aset legal terverifikasi)` | Dataset 8 origin + sumber inti terverifikasi & aset hero/origin legal siap |
 | **Tahap 1** | Inisialisasi Proyek, Design System & Fondasi Bilingual (i18n) | P0 | `[x] Done` | Build sukses, 5 shell halaman responsif, switch ID/EN berfungsi |
 | **Tahap 2** | Data Layer, Content Engine (MDX + JSON) & Validator Otomatis | P0 | `[x] Done` | Script `validate:data` lolos 100% tanpa error |
 | **Tahap 3** | Fitur Signature: Halaman `Origins` (Atlas Peta + Direktori + Detail) | P1 | `[x] Done` | Peta GeoJSON, filter sinkron, fallback daftar & 8 profil origin aktif |
 | **Tahap 4** | Pusat Pengetahuan: Halaman `Learn` (Artikel Umum & Kesehatan + Detail) | P1 | `[x] Done` | Search/filter aktif, minimal 6 artikel ID/EN terverifikasi + sitasi inline |
-| **Tahap 5** | Halaman `Home` (Editorial Landing) & `References` (Source Hub) | P1 | `[ ] Not Started` | Seluruh preview Home dari data nyata, semua sitasi tertaut ke `/references` |
+| **Tahap 5** | Halaman `Home` (Editorial Landing) & `References` (Source Hub) | P1 | `[x] Done` | Seluruh preview Home dari data nyata, semua sitasi tertaut ke `/references` |
 | **Tahap 6** | Halaman `About` (Story, Portofolio Developer, FAQ, Feedback, Contact) | P2 | `[ ] Not Started` | FAQ keyboard-accessible, profil & jalur feedback valid terpasang |
 | **Tahap 7** | QA Menyeluruh, Aksesibilitas, SEO, Optimasi & Deployment Rp0 | P2 | `[ ] Not Started` | Lint/type-check/build bersih, audit responsif & SEO lolos, live URL aktif |
 | **Tahap 8** | Ekspansi Pasca-MVP (Comparison, Glossary, Quiz, Statistik, Origin+) | P3 | `[ ] Not Started` | Opsional bertahap setelah MVP live |
@@ -49,7 +49,7 @@ Dokumen `Coffee_Platform_Project_Structure.md` dan `Indonesian_Coffee_Official_S
 - [x] **0.2 Verifikasi Fakta 8 Origin Awal (`IDN-01` s.d. `IDN-08`):** Nomor/tanggal pendaftaran IG DJKI, kabupaten/provinsi (termasuk pemutakhiran Papua Pegunungan), rentang ketinggian, metode proses, dan koordinat representatif publik diverifikasi ke `src/data/origins.json`.
 - [x] **0.3 Susun Inventaris Referensi Terverifikasi:** 30 entri referensi resmi (`SRC-DJKI`, `SRC-KEMENTAN`, `IDN-01..08`, `BOT-01..05`, `SRC-KEW`, `SRC-WCR`, `SRC-NCA`, `SRC-CQI`, `HIST-02..03`, `SRC-ICCRI`, `HEALTH-01..07`, `GEO-02`) disusun di `src/data/references.json`.
 - [x] **0.4 Akuisisi Peta GeoJSON Indonesia:** Diunduh dari geoBoundaries (`IDN-ADM1-65028918`, lisensi ODbL 1.0) dan disederhanakan dari 3,3 MB menjadi **155,9 KB** (34 provinsi) di `public/maps/indonesia-provinces.geojson`.
-- [ ] **0.5 Kurasi Aset Visual Legal:** Kurasi foto legal berlisensi (Wikimedia Commons/Unsplash/Pexels/BHL) + pemilihan foto profil dari `aset foto/Foto zidanerosyidi/` untuk dipasang secara bertahap pada Tahap 3–6.
+- [x] **0.5 Kurasi Aset Visual Legal:** 16 aset berlisensi terbuka terverifikasi & terdaftar penuh atribusinya di `src/data/assets.json` (1 Hero dataran tinggi Indonesia `1920px`, 8 foto dokumenter origin Indonesia, 6 foto artikel editorial Wikimedia Commons, dan 1 GeoJSON ODbL 1.0).
 
 **Deliverable:** Dokumen/draf data terverifikasi (`origins`, `references`, `assets` metadata) dan file `indonesia-provinces.geojson` siap pakai.
 
@@ -152,20 +152,20 @@ Mewujudkan dua pilar misi proyek lainnya: edukasi pengetahuan umum kopi untuk ma
 Halaman `Home` merangkum dan menautkan ke data nyata dari `Origins` dan `Learn` (bukan hardcoded/placeholder), sementara `References` mengonsolidasikan seluruh sitasi dan kredit aset yang sudah dipakai di seluruh artikel & profil origin.
 
 **Ruang Lingkup Pekerjaan:**
-- [ ] **5.1 Halaman Home (`/[locale]/page.tsx`) — 9 Section Lengkap:**
-  1. Editorial Hero + CTA ke `/origins` dan `/learn`
-  2. Introduction to Coffee (editorial split + visual bersih)
-  3. Indonesian Coffee Heritage (identitas kopi Indonesia + CTA `/origins`)
-  4. Explore Indonesian Coffee (`FeaturedOriginGrid` dari `origins.json` + preview visual peta + CTA)
-  5. From Seed to Cup (`JourneyTimeline` interaktif ringan + CTA artikel proses)
-  6. Coffee & Science (preview berimbang kesehatan & aktivitas harian + CTA kategori Health)
-  7. Featured Knowledge (`ArticleCardGrid` dari MDX articles)
+- [x] **5.1 Halaman Home (`/[locale]/page.tsx`) — 9 Section Lengkap:**
+  1. Editorial Hero (`HeroSection.tsx`) dengan foto dataran tinggi kopi Indonesia `1920px`, metrik live dataset, dan CTA ke `/origins` & `/learn`
+  2. Introduction to Coffee (editorial split + foto botani + tautan artikel fundamentals)
+  3. Indonesian Coffee Heritage (identitas kopi Nusantara + CTA `/origins` & sejarah)
+  4. Explore Indonesian Coffee (6 `OriginCard` pilihan dari `origins.json` + strip 5 wilayah kepulauan)
+  5. From Seed to Cup (`JourneyTimeline.tsx` 6 tahap + CTA artikel proses)
+  6. Coffee & Science (3 kartu ringkasan riset berimbang + CTA 2 artikel kesehatan)
+  7. Featured Knowledge (3 `ArticleCard` pilihan dari MDX articles)
   8. Source Transparency (trust banner ringkas + CTA `/references`)
   9. Shared Footer
-- [ ] **5.2 Halaman References (`/[locale]/references`):**
-  - Page Header & *Research Methodology* (cara verifikasi, pemisahan fakta, keterbatasan bukti).
-  - *Reference Directory* terkelompok dalam 5 kategori (Botany, Official Gov/Agri, History/Culture, Health Science, Maps & Image Credits) membaca langsung dari `references.json` & `assets.json`.
-  - Anchor ID stabil (`#SRC-DJKI`, `#HEALTH-01`, dll.) + filter/pencarian kategori referensi.
+- [x] **5.2 Halaman References (`/[locale]/references`):**
+  - Page Header & *Research Methodology* (4 prinsip verifikasi).
+  - `ReferencesDirectory.tsx`: 34 referensi terkelompok dalam 5 kategori (Botany, Government, History/Culture, Health, Maps & Assets) + inventaris lengkap 16 kredit foto & peta dari `assets.json`.
+  - Anchor ID stabil (`#SRC-DJKI`, `#IDN-01`, `#HEALTH-01`, `#GEO-02`, `#ASSET-...`) + pencarian & filter kategori.
   - Bagian *Update & Corrections Policy* tertaut ke `/about#feedback`.
 
 **Acceptance Check:** Seluruh CTA di Home mengarah ke konten hidup (0 broken link); klik sitasi dari halaman artikel/origin berhasil melompat tepat ke entri di `/references`.

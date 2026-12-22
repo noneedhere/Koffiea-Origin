@@ -45,12 +45,87 @@
     "eyebrow": "Indonesian Coffee Encyclopedia & Atlas",
     "title": "Exploring Coffee from Botanical Roots to Indonesia's Diverse Origins",
     "subtitle": "Discover coffee fundamentals, regional origins across the Indonesian archipelago, and balanced health insights grounded in official sources and scientific literature.",
-    "pillar1Title": "Coffee Fundamentals",
-    "pillar1Desc": "Clear, approachable explanations covering botany, major species, post-harvest processing, roasting, and brewing methods.",
-    "pillar2Title": "Indonesian Origin Atlas",
-    "pillar2Desc": "Explore regional coffee profiles from Aceh to Highland Papua through an interactive map and source-verified directory.",
-    "pillar3Title": "Balanced Coffee & Science",
-    "pillar3Desc": "Objective summaries of peer-reviewed research on daily alertness, potential health associations, sleep impact, and evidence limits."
+    "statsOrigins": "Documented GI Origins",
+    "statsRegions": "Archipelago Regions",
+    "statsSources": "Verified Official Sources",
+    "introEyebrow": "01 · Introduction to Coffee",
+    "introTitle": "What Is Coffee? From Tropical Cherry to Four Core Species",
+    "introBody1": "Behind every brewed cup lies the seed of a flowering tropical plant in the genus Coffea (family Rubiaceae). Learning how botanical species, cultivars, geographic origins, processing methods, and drink styles differ brings clarity to every cup.",
+    "introBody2": "Modern botanical taxonomy recognizes four widely discussed species—Coffea arabica (Arabica), Coffea canephora (Robusta), Coffea liberica (Liberica), and Coffea dewevrei (Excelsa)—each playing a distinct role across coffee-growing regions.",
+    "introCta": "Explore Coffee Fundamentals",
+    "heritageEyebrow": "02 · Indonesian Coffee Heritage",
+    "heritageTitle": "Volcanic Landscapes & Living Coffee Cultures Across the Archipelago",
+    "heritageBody1": "From the Bukit Barisan highlands and West Java's Priangan mountains to Bali's traditional Subak Abian collectives, Toraja, Flores, and Papua's Baliem Valley, Indonesia's volcanic soils and microclimates shape extraordinary regional coffee diversity.",
+    "heritageBody2": "Since Kintamani Bali Arabica became Indonesia's very first registered Geographical Indication in 2008, official origin recognition has strengthened quality standards and visibility for Indonesian smallholder farmers at home and abroad.",
+    "heritagePrimaryCta": "Open Indonesian Coffee Atlas",
+    "heritageSecondaryCta": "Read Indonesian Coffee History",
+    "originsEyebrow": "03 · Explore Indonesian Coffee",
+    "originsTitle": "Featured Indonesian Coffee Origins",
+    "originsSubtitle": "Every regional profile connects directly to our interactive archipelago atlas, DJKI Geographical Indication records, and agricultural documentation.",
+    "originsBrowseAll": "Browse All Origins & Interactive Map",
+    "journeyEyebrow": "04 · From Seed to Cup",
+    "journeyTitle": "Six Key Stages Behind Every Cup of Coffee",
+    "journeySubtitle": "Flavor develops cumulatively across cultivation, selective harvesting, regional post-harvest processing, roasting, and brewing.",
+    "journeyCta": "Read the Full Seed-to-Cup Guide",
+    "journeySteps": [
+      {
+        "number": "01",
+        "title": "Cultivation & Shade",
+        "description": "Coffee plants thrive across tropical highlands and lowlands tailored to each species."
+      },
+      {
+        "number": "02",
+        "title": "Selective Harvest",
+        "description": "Ripe coffee cherries are picked at peak maturity to preserve natural sweetness."
+      },
+      {
+        "number": "03",
+        "title": "Post-Harvest Process",
+        "description": "Fruit layers are managed via washed, natural, honey, or Indonesia's wet-hulled method."
+      },
+      {
+        "number": "04",
+        "title": "Drying & Sorting",
+        "description": "Seeds dry to stable moisture, are hulled from parchment, and sorted to remove defects."
+      },
+      {
+        "number": "05",
+        "title": "Roasting",
+        "description": "Controlled heat drives Maillard reactions and caramelization, unlocking aromatic compounds."
+      },
+      {
+        "number": "06",
+        "title": "Brewing & Extraction",
+        "description": "Ground coffee is extracted via tubruk, pour-over, immersion, or espresso methods."
+      }
+    ],
+    "scienceEyebrow": "05 · Coffee & Science",
+    "scienceTitle": "Understanding Coffee and Health with Scientific Balance",
+    "scienceSubtitle": "Peer-reviewed literature examines how coffee interacts with daily alertness, exercise, and long-term health—while clearly stating evidence limits and sleep risks.",
+    "scienceHighlights": [
+      {
+        "title": "Daily Alertness & Physical Activity",
+        "body": "Controlled studies in healthy adults associate acute caffeine intake with sharper attention and measurable effects in selected exercise tasks."
+      },
+      {
+        "title": "Long-Term Evidence: Association ≠ Causation",
+        "body": "A landmark BMJ umbrella review (2017) found moderate intake more often linked to benefit than harm, while cautioning non-drinkers not to start for health reasons."
+      },
+      {
+        "title": "Sleep Timing & Safety Guidance",
+        "body": "Late-day caffeine can shorten and lighten sleep (Gardiner et al., 2023); FDA and EFSA provide population safety thresholds rather than personal dosage prescriptions."
+      }
+    ],
+    "sciencePrimaryCta": "Read Coffee & Daily Health",
+    "scienceSecondaryCta": "Caffeine, Sleep & Myths vs. Facts",
+    "knowledgeEyebrow": "06 · Featured Knowledge",
+    "knowledgeTitle": "Editorial Articles & Guides",
+    "knowledgeSubtitle": "Clear, structured reading grounded in primary documentation for curious newcomers and seasoned coffee enthusiasts alike.",
+    "knowledgeBrowseAll": "Browse All Articles",
+    "transparencyEyebrow": "07 · Source Transparency",
+    "transparencyTitle": "Every Fact and Visual Asset Is Openly Traceable",
+    "transparencyBody": "Koffiea Origin never publishes invented flavor scores, fabricated testimonials, or uncited health claims. Every origin profile, educational article, GeoJSON boundary layer, and photograph links back to its official record and license.",
+    "transparencyCta": "Explore Reference Directory"
   },
   "learn": {
     "eyebrow": "Coffee Knowledge Hub",
@@ -166,21 +241,39 @@
   "references": {
     "eyebrow": "Transparency & Credibility",
     "title": "Sources & References",
-    "subtitle": "Research methodology, official government and agricultural documentation, scientific publications, and visual asset attribution.",
-    "methodologyHeading": "Source Verification Principles",
+    "subtitle": "Research methodology, official government documentation, peer-reviewed scientific publications, geospatial datasets, and verified visual asset credits.",
+    "methodologyHeading": "Research & Verification Methodology",
+    "methodologyIntro": "Koffiea Origin operates as a non-commercial public educational platform. Every published entry follows four editorial principles:",
     "methodologyPoints": [
-      "Prioritizes official government records (DJKI, Ministry of Agriculture, BPS), botanical authorities (Kew, WCR, ICCRI), and peer-reviewed journals (BMJ, PubMed).",
-      "Distinguishes association from causation on health topics and avoids personal medical advice or dosage prescriptions.",
-      "Never publishes invented facts, unverified coordinates, fabricated flavor scores, or unattributed imagery."
+      "Prioritizes official government records (DJKI, Ministry of Agriculture, BPS), botanical authorities (Royal Botanic Gardens Kew, WCR, ICCRI), and peer-reviewed health literature (The BMJ, Sleep Medicine Reviews, PubMed, FDA, EFSA).",
+      "Writes original narrative syntheses paired with original URLs or DOIs rather than copying third-party text or publishing uncited assertions.",
+      "Separates observational association from causation in health coverage, notes study populations, and avoids personal medical or dosage recommendations.",
+      "Verifies licenses individually for every map layer and photograph; unverified attributes are honestly marked as unavailable rather than invented."
     ],
-    "groupsHeading": "Reference Directory Groups (Phase 2 & 5)",
-    "groups": [
-      "Coffee Research & Botany",
-      "Official Government & Agricultural Data",
-      "History, Culture & Origin Documentation",
-      "Health Research & Scientific Publications",
-      "Maps, Images & Asset Credits"
-    ]
+    "searchPlaceholder": "Search references by ID (e.g. HEALTH-01), title, organization, or license…",
+    "searchLabel": "Search references and visual credits",
+    "clearSearch": "Clear search",
+    "allGroups": "All Groups",
+    "resetFilters": "Reset Filters",
+    "showingCount": "Showing {count} references & {assets} visual/map assets",
+    "emptyTitle": "No matching references found",
+    "emptyDescription": "No source or asset credit matches your current search query or selected group.",
+    "groupLabels": {
+      "botany": "Coffee Research & Botany",
+      "government": "Official Government & Agricultural Data",
+      "history_culture": "History, Culture & Origin Documentation",
+      "health": "Health Research & Scientific Publications",
+      "assets_maps": "Maps, Images & Asset Credits"
+    },
+    "assetsSubheading": "Published Photography & Map Attribution Registry",
+    "assetsSubintro": "Every photograph and map dataset displayed on Koffiea Origin has verified licensing and full creator attribution listed below.",
+    "licenseLabel": "License",
+    "accessedLabel": "Accessed",
+    "limitationsLabel": "Limitations / Notes",
+    "openSourceLabel": "Open Source",
+    "correctionsHeading": "Update & Corrections Policy",
+    "correctionsBody": "Geographical Indication records, scientific reviews, and administrative boundaries evolve over time. If you notice a broken link, factual discrepancy, or updated official publication, please let us know via the About page.",
+    "correctionsCta": "Report a Correction on About Page"
   },
   "notFound": {
     "eyebrow": "404 — Page Not Found",
