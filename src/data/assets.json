@@ -364,5 +364,26 @@
     "accessedAt": "2026-12-22",
     "clearanceStatus": "CLEARED",
     "isIndonesianOriginDocumentary": true
+  },
+  {
+    "id": "ASSET-ABOUT-DEVELOPER",
+    "src": "/images/about/zidane-rosyidi.jpg",
+    "alt": {
+      "id": "Foto profil Zidane Rosyidi, pengembang Koffiea Origin",
+      "en": "Portrait of Zidane Rosyidi, developer of Koffiea Origin"
+    },
+    "caption": {
+      "id": "Zidane Rosyidi — Pengembang Koffiea Origin.",
+      "en": "Zidane Rosyidi — Developer of Koffiea Origin."
+    },
+    "subjectType": "documentary",
+    "creator": "Zidane Rosyidi",
+    "sourceName": "Project Author Archive",
+    "license": "Provided by project author",
+    "attributionText": "Portrait provided by Zidane Rosyidi (project author).",
+    "modificationNotes": "Resized and compressed from original PNG to 640px JPEG for fast static delivery.",
+    "accessedAt": "2026-12-24",
+    "clearanceStatus": "CLEARED",
+    "isIndonesianOriginDocumentary": false
   }
 ]

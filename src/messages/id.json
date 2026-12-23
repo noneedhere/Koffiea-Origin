@@ -228,15 +228,64 @@
   "about": {
     "eyebrow": "Tentang Proyek",
     "title": "Tentang Koffiea Origin",
-    "subtitle": "Misi edukasi, prinsip editorial, profil pengembang, pertanyaan umum, dan jalur partisipasi pengunjung.",
+    "subtitle": "Latar belakang platform, misi edukasi & promosi kopi Indonesia, profil pengembang, prinsip editorial, pertanyaan umum, dan jalur partisipasi pengunjung.",
+    "quickNavLabel": "Lompat ke bagian:",
+    "projectHeading": "Tentang Proyek Ini",
+    "projectBody1": "Koffiea Origin adalah platform edukasi publik, ensiklopedia digital, dan atlas kopi Indonesia dwibahasa (Indonesia & Inggris) yang bersifat independen dan non-komersial. Platform ini dibangun agar masyarakat awam, pecinta kopi, hingga pembaca internasional dapat memahami kopi secara jernih dalam satu ruang yang tenang dan mudah ditelusuri.",
+    "projectBody2": "Berbeda dari situs kedai kopi atau toko daring, Koffiea Origin tidak menjual produk dan tidak memuat skor rasa fiktif. Fokus kami sepenuhnya pada pengenalan dasar-dasar kopi, keragaman origin kopi Indonesia berbasis dokumen resmi, serta literasi kopi dan kesehatan yang berimbang.",
+    "missionHeading": "Misi & Visi",
+    "missionItems": [
+      {
+        "title": "Edukasi Kopi yang Mudah Dipahami",
+        "body": "Menjelaskan botani, spesies, proses pascapanen, penyeduhan, dan sains kesehatan kopi dengan bahasa yang ramah pemula tanpa mengorbankan ketepatan ilmiah."
+      },
+      {
+        "title": "Memperkenalkan Kopi Indonesia ke Dunia",
+        "body": "Mengangkat kekayaan origin kopi dari Aceh hingga Papua Pegunungan melalui atlas peta interaktif dan profil Indikasi Geografis agar kopi Indonesia semakin dikenal di dalam dan luar negeri."
+      },
+      {
+        "title": "Karya Portofolio Web Development Terbuka",
+        "body": "Menunjukkan standar arsitektur web modern berbasis data, dwibahasa, aksesibel, cepat, dan dirancang beroperasi dengan biaya infrastruktur Rp0 melalui static export."
+      }
+    ],
     "developerHeading": "Di Balik Proyek",
+    "educationLabel": "Latar Belakang Pendidikan",
+    "principlesHeading": "Prinsip Editorial & Verifikasi",
+    "principlesIntro": "Untuk menjaga kepercayaan pembaca, setiap konten yang diterbitkan di Koffiea Origin mengikuti standar berikut:",
+    "principlesItems": [
+      {
+        "title": "Berbasis Sumber Resmi & Ilmiah",
+        "body": "Profil origin merujuk pada DJKI dan Kementerian Pertanian RI; botani merujuk pada Royal Botanic Gardens Kew & WCR; kesehatan merujuk pada tinjauan peer-reviewed (BMJ, Sleep Medicine Reviews, PubMed) serta FDA & EFSA."
+      },
+      {
+        "title": "Jujur terhadap Batasan Data",
+        "body": "Jika atribut tertentu (seperti kultivar spesifik) belum terverifikasi dari dokumen primer, data ditandai secara jujur sebagai belum tersedia—bukan diisi tebakan atau skor buatan."
+      },
+      {
+        "title": "Berimbang pada Topik Kesehatan",
+        "body": "Membedakan asosiasi observasional dan sebab-akibat, menyajikan manfaat sekaligus efek samping/dampak tidur, serta tidak memberikan dosis medis personal."
+      },
+      {
+        "title": "Transparansi Koreksi & Lisensi Aset",
+        "body": "Setiap peta dan foto memiliki catatan lisensi serta atribusi di halaman Referensi, dan kekeliruan data terbuka untuk dilaporkan dan diperbaiki."
+      }
+    ],
+    "principlesCta": "Pelajari Metodologi & Daftar Referensi",
     "faqHeading": "Pertanyaan Umum (FAQ)",
-    "faqPlaceholder": "Daftar FAQ interaktif berbasis dataset lokal (faq.json) akan diisikan pada Tahap 6.",
+    "faqSubtitle": "Jawaban ringkas mengenai ruang lingkup Koffiea Origin, cara menjelajahi atlas, sumber data, serta cara berkontribusi.",
+    "faqCategoryLabels": {
+      "platform": "Platform",
+      "origins": "Asal Kopi & Peta",
+      "sources": "Sumber & Sains",
+      "contribution": "Partisipasi"
+    },
     "feedbackHeading": "Masukan Komunitas & Koreksi",
-    "feedbackDescription": "Menemukan kekeliruan data, ingin mengusulkan origin kopi Indonesia baru, atau memiliki saran pengembangan? Kirim masukan langsung melalui saluran resmi berikut.",
-    "feedbackCta": "Kirim Masukan via Email",
-    "correctionCta": "Laporkan Koreksi Sumber",
-    "contactHeading": "Kontak & Kolaborasi"
+    "feedbackDescription": "Menemukan kekeliruan fakta, tautan sumber yang perlu diperbarui, ingin mengusulkan origin kopi Indonesia baru, atau memiliki saran pengembangan? Kami sangat menghargai masukan yang membantu meningkatkan akurasi platform ini.",
+    "feedbackNote": "Catatan transparansi: Tombol di bawah membuka aplikasi email Anda secara langsung dengan format subjek terstruktur. Koffiea Origin tidak menampilkan testimoni buatan maupun formulir tiruan tanpa penerima nyata.",
+    "feedbackCta": "Kirim Masukan & Usulan Topik",
+    "correctionCta": "Laporkan Koreksi Data / Sumber",
+    "contactHeading": "Kontak & Kolaborasi",
+    "contactDescription": "Terbuka untuk kolaborasi pengembangan web, diskusi teknologi, maupun kontribusi data resmi kopi Indonesia melalui saluran resmi berikut."
   },
   "references": {
     "eyebrow": "Transparansi & Kredibilitas",

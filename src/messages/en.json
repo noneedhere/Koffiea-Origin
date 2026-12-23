@@ -228,15 +228,64 @@
   "about": {
     "eyebrow": "About the Project",
     "title": "About Koffiea Origin",
-    "subtitle": "Educational mission, editorial principles, developer profile, frequently asked questions, and community participation channels.",
+    "subtitle": "Project story, educational mission, developer profile, editorial principles, frequently asked questions, and community participation channels.",
+    "quickNavLabel": "Jump to section:",
+    "projectHeading": "About the Project",
+    "projectBody1": "Koffiea Origin is an independent, non-commercial bilingual (Indonesian and English) public educational platform, digital encyclopedia, and Indonesian coffee atlas. It was created so everyday readers, coffee enthusiasts, and international visitors can explore coffee clearly in one calm, verifiable space.",
+    "projectBody2": "Unlike a café website or online store, Koffiea Origin sells no products and publishes no invented flavor scores. Our focus stays strictly on coffee fundamentals, officially documented Indonesian coffee origins, and balanced, evidence-based coffee and health literacy.",
+    "missionHeading": "Mission & Vision",
+    "missionItems": [
+      {
+        "title": "Approachable Coffee Education",
+        "body": "Explain coffee botany, species, post-harvest processing, brewing, and health science in clear, beginner-friendly language without sacrificing factual rigor."
+      },
+      {
+        "title": "Showcasing Indonesian Coffee Globally",
+        "body": "Highlight Indonesia's diverse regional origins—from Aceh to Highland Papua—through an interactive atlas and Geographical Indication profiles for domestic and international audiences."
+      },
+      {
+        "title": "Crafted Web Engineering Showcase",
+        "body": "Demonstrate modern data-driven static architecture featuring bilingual routing, accessibility, responsive editorial design, and a Rp0 hosting footprint."
+      }
+    ],
     "developerHeading": "Behind the Project",
+    "educationLabel": "Educational Background",
+    "principlesHeading": "Editorial Principles & Verification",
+    "principlesIntro": "To keep every page trustworthy and transparent, content published on Koffiea Origin follows four editorial commitments:",
+    "principlesItems": [
+      {
+        "title": "Official & Peer-Reviewed Sources First",
+        "body": "Origin profiles draw on DJKI and Indonesia's Ministry of Agriculture; botany relies on Royal Botanic Gardens Kew and WCR; health coverage cites peer-reviewed reviews (BMJ, Sleep Medicine Reviews, PubMed) alongside FDA and EFSA."
+      },
+      {
+        "title": "Honest About Missing Data",
+        "body": "Whenever a specific attribute (such as verified cultivar lists) lacks primary documentation, it is transparently marked unavailable rather than filled with guesses or arbitrary scores."
+      },
+      {
+        "title": "Balanced Health Communication",
+        "body": "Distinguishes observational association from causation, presents both potential benefits and sleep/side-effect risks, and never issues personal medical or dosage advice."
+      },
+      {
+        "title": "Open Corrections & Asset Licensing",
+        "body": "Every map dataset and photograph carries verified licensing and attribution on the References page, and factual corrections are actively welcomed."
+      }
+    ],
+    "principlesCta": "Read Methodology & Full References",
     "faqHeading": "Frequently Asked Questions",
-    "faqPlaceholder": "The keyboard-accessible FAQ accordion backed by local faq.json data will be populated in Phase 6.",
+    "faqSubtitle": "Concise answers covering Koffiea Origin's scope, interactive map usage, source standards, and how to contribute.",
+    "faqCategoryLabels": {
+      "platform": "Platform",
+      "origins": "Origins & Map",
+      "sources": "Sources & Science",
+      "contribution": "Contribution"
+    },
     "feedbackHeading": "Community Feedback & Corrections",
-    "feedbackDescription": "Spotted a factual error, want to suggest an Indonesian coffee origin, or have feedback to improve the platform? Reach out via the official channels below.",
-    "feedbackCta": "Send Feedback via Email",
-    "correctionCta": "Report a Source Correction",
-    "contactHeading": "Contact & Collaboration"
+    "feedbackDescription": "Spotted a factual discrepancy, outdated source link, want to suggest a new Indonesian coffee origin, or have ideas to improve the platform? Constructive feedback helps keep this encyclopedia accurate and useful.",
+    "feedbackNote": "Transparency note: The links below open your email client directly with structured subject lines. Koffiea Origin never uses fake submission forms or fabricated testimonials.",
+    "feedbackCta": "Send Feedback or Topic Ideas",
+    "correctionCta": "Report a Data / Source Correction",
+    "contactHeading": "Contact & Collaboration",
+    "contactDescription": "Open to web development collaborations, engineering discussions, and verified Indonesian coffee documentation contributions via the official channels below."
   },
   "references": {
     "eyebrow": "Transparency & Credibility",

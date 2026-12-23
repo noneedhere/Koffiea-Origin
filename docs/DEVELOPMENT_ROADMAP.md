@@ -29,7 +29,7 @@ Pengurutan tahapan disusun mengikuti prinsip **Data & Fondasi → Fitur Inti (Si
 | **Tahap 3** | Fitur Signature: Halaman `Origins` (Atlas Peta + Direktori + Detail) | P1 | `[x] Done` | Peta GeoJSON, filter sinkron, fallback daftar & 8 profil origin aktif |
 | **Tahap 4** | Pusat Pengetahuan: Halaman `Learn` (Artikel Umum & Kesehatan + Detail) | P1 | `[x] Done` | Search/filter aktif, minimal 6 artikel ID/EN terverifikasi + sitasi inline |
 | **Tahap 5** | Halaman `Home` (Editorial Landing) & `References` (Source Hub) | P1 | `[x] Done` | Seluruh preview Home dari data nyata, semua sitasi tertaut ke `/references` |
-| **Tahap 6** | Halaman `About` (Story, Portofolio Developer, FAQ, Feedback, Contact) | P2 | `[ ] Not Started` | FAQ keyboard-accessible, profil & jalur feedback valid terpasang |
+| **Tahap 6** | Halaman `About` (Story, Portofolio Developer, FAQ, Feedback, Contact) | P2 | `[x] Done` | FAQ keyboard-accessible, profil & jalur feedback valid terpasang |
 | **Tahap 7** | QA Menyeluruh, Aksesibilitas, SEO, Optimasi & Deployment Rp0 | P2 | `[ ] Not Started` | Lint/type-check/build bersih, audit responsif & SEO lolos, live URL aktif |
 | **Tahap 8** | Ekspansi Pasca-MVP (Comparison, Glossary, Quiz, Statistik, Origin+) | P3 | `[ ] Not Started` | Opsional bertahap setelah MVP live |
 
@@ -178,13 +178,13 @@ Halaman `Home` merangkum dan menautkan ke data nyata dari `Origins` dan `Learn` 
 Menyempurnakan narasi proyek, menampilkan profil pengembang sebagai karya portofolio, serta membuka jalur transparansi, koreksi publik, dan kolaborasi.
 
 **Ruang Lingkup Pekerjaan:**
-- [ ] **6.1 Implementasi 7 Section `/[locale]/about`:**
-  1. *About the Project*
-  2. *Mission & Vision*
-  3. *Behind the Project* (profil pengembang & tautan portofolio/GitHub resmi)
-  4. *Editorial Principles*
-  5. *FAQ (`#faq`)* menggunakan komponen `FAQAccordion` aksesibel keyboard (data dari `faq.json`, ID & EN)
-  6. *Community Feedback (`#feedback`)* dengan CTA ke formulir eksternal gratis yang valid
+- [x] **6.1 Implementasi 7 Section `/[locale]/about`:**
+  1. *About the Project* (latar belakang & identitas non-komersial)
+  2. *Mission & Vision* (3 pilar edukasi, promosi kopi Indonesia, portofolio web engineering)
+  3. *Behind the Project* (profil **Zidane Rosyidi**, foto teroptimasi `42,2 KB` di `public/images/about/zidane-rosyidi.jpg` dari `aset foto/Foto zidanerosyidi/`, bio ID/EN, pendidikan SMK Telkom Malang, & tautan GitHub/LinkedIn/Instagram valid)
+  4. *Editorial Principles* (4 komitmen verifikasi & CTA ke `/references`)
+  5. *FAQ (`#faq`)* menggunakan komponen `FAQAccordion` aksesibel keyboard (data dari `src/data/faq.json`, ID & EN)
+  6. *Community Feedback (`#feedback`)* menggunakan `FeedbackCTA` dengan jalur email terstruktur (tanpa form tiruan/testimoni fiktif)
   7. *Contact / Collaboration (`#contact`)*
 
 **Acceptance Check:** Anchor `#faq`, `#feedback`, dan `#contact` bekerja dari halaman lain (mis. footer & `/references`); seluruh tombol/link valid; tidak ada testimoni atau form palsu.
