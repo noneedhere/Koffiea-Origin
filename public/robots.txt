@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://koffiea-origin.pages.dev/sitemap.xml

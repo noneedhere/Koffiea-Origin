@@ -2,6 +2,9 @@ import type { Locale } from "@/lib/i18n/config";
 
 export const siteConfig = {
   brandName: "Koffiea Origin",
+  siteUrl: (
+    process.env.NEXT_PUBLIC_SITE_URL || "https://koffiea-origin.pages.dev"
+  ).replace(/\/+$/, ""),
   tagline: {
     id: "Ensiklopedia & Atlas Kopi Indonesia",
     en: "Indonesian Coffee Encyclopedia & Atlas",

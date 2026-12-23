@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { isValidLocale, localizePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { buildPageMetadata } from "@/lib/seo/metadata";
 import { getAssets, getReferences } from "@/lib/content/data";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -19,16 +20,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!isValidLocale(locale)) return {};
   const dict = getDictionary(locale);
 
-  return {
+  return buildPageMetadata({
+    locale,
+    path: "/references",
     title: dict.references.title,
     description: dict.references.subtitle,
-    alternates: {
-      languages: {
-        id: localizePath("id", "/references"),
-        en: localizePath("en", "/references"),
-      },
-    },
-  };
+  });
 }
 
 export default async function ReferencesPage({ params }: PageProps) {

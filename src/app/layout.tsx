@@ -20,11 +20,27 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.siteUrl),
   title: {
     default: `${siteConfig.brandName} — ${siteConfig.tagline.id}`,
     template: `%s | ${siteConfig.brandName}`,
   },
   description: siteConfig.description.id,
+  openGraph: {
+    type: "website",
+    siteName: siteConfig.brandName,
+    images: [
+      {
+        url: "/images/hero/indonesia-coffee-highland.jpg",
+        width: 1920,
+        height: 1280,
+        alt: "Koffiea Origin — Indonesian Coffee Encyclopedia & Atlas",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

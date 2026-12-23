@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { isValidLocale, locales, localizePath } from "@/lib/i18n/config";
+import { isValidLocale, locales } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { buildPageMetadata } from "@/lib/seo/metadata";
 import {
   getAllArticleSlugs,
   getArticleBySlug,
@@ -34,16 +35,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const article = getArticleBySlug(locale, slug);
   if (!article) return {};
 
-  return {
+  const coverAsset = getAssetById(article.coverAssetId);
+  return buildPageMetadata({
+    locale,
+    path: `/learn/${article.slug}`,
     title: article.title,
     description: article.excerpt,
-    alternates: {
-      languages: {
-        id: localizePath("id", `/learn/${article.slug}`),
-        en: localizePath("en", `/learn/${article.slug}`),
-      },
-    },
-  };
+    type: "article",
+    imageSrc: coverAsset?.src,
+    imageAlt: coverAsset?.alt[locale],
+  });
 }
 
 export default async function ArticleDetailPage({ params }: PageProps) {

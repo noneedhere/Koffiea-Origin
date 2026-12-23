@@ -4,6 +4,7 @@ import { ArrowRight, ExternalLink, GraduationCap, Mail, ShieldCheck } from "luci
 import { siteConfig, getLocalizedValue } from "@/config/site";
 import { isValidLocale, localizePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { buildPageMetadata } from "@/lib/seo/metadata";
 import { getAssetById, getFAQs } from "@/lib/content/data";
 import { Container } from "@/components/ui/Container";
 import { ButtonLink } from "@/components/ui/Button";
@@ -21,16 +22,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!isValidLocale(locale)) return {};
   const dict = getDictionary(locale);
 
-  return {
+  return buildPageMetadata({
+    locale,
+    path: "/about",
     title: dict.about.title,
     description: dict.about.subtitle,
-    alternates: {
-      languages: {
-        id: localizePath("id", "/about"),
-        en: localizePath("en", "/about"),
-      },
-    },
-  };
+  });
 }
 
 export default async function AboutPage({ params }: PageProps) {

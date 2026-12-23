@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isValidLocale, localizePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { buildPageMetadata } from "@/lib/seo/metadata";
 import { getArticlesByLocale } from "@/lib/content/articles";
 import { getAssets } from "@/lib/content/data";
 import { Container } from "@/components/ui/Container";
@@ -18,16 +19,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!isValidLocale(locale)) return {};
   const dict = getDictionary(locale);
 
-  return {
+  return buildPageMetadata({
+    locale,
+    path: "/learn",
     title: dict.learn.title,
     description: dict.learn.subtitle,
-    alternates: {
-      languages: {
-        id: localizePath("id", "/learn"),
-        en: localizePath("en", "/learn"),
-      },
-    },
-  };
+  });
 }
 
 export default async function LearnPage({ params }: PageProps) {

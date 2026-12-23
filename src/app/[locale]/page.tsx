@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, Compass, ShieldCheck } from "lucide-react";
 import { isValidLocale, localizePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { buildPageMetadata } from "@/lib/seo/metadata";
 import {
   getAssetById,
   getFeaturedOrigins,
@@ -30,16 +31,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!isValidLocale(locale)) return {};
   const dict = getDictionary(locale);
 
-  return {
+  return buildPageMetadata({
+    locale,
+    path: "/",
     title: dict.meta.siteTitle,
     description: dict.meta.siteDescription,
-    alternates: {
-      languages: {
-        id: localizePath("id", "/"),
-        en: localizePath("en", "/"),
-      },
-    },
-  };
+  });
 }
 
 export default async function HomePage({ params }: PageProps) {
