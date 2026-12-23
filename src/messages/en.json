@@ -42,90 +42,130 @@
     "copyright": "Koffiea Origin — Non-commercial educational project by Zidane Rosyidi."
   },
   "home": {
-    "eyebrow": "Indonesian Coffee Encyclopedia & Atlas",
-    "title": "Exploring Coffee from Botanical Roots to Indonesia's Diverse Origins",
-    "subtitle": "Discover coffee fundamentals, regional origins across the Indonesian archipelago, and balanced health insights grounded in official sources and scientific literature.",
+    "eyebrow": "A Visual Guide & Atlas to Indonesian Coffee",
+    "title": "Explore coffee. Understand every origin. Brew with clarity.",
+    "subtitle": "A bilingual coffee encyclopedia grounded in official records and peer-reviewed science—from botany and Indonesia's regional origins to balanced daily health.",
+    "heroSpecimenLabel": "From the Atlas",
+    "heroSpecimenBadge": "Aceh · GI 2010",
     "statsOrigins": "Documented GI Origins",
     "statsRegions": "Archipelago Regions",
-    "statsSources": "Verified Official Sources",
-    "introEyebrow": "01 · Introduction to Coffee",
-    "introTitle": "What Is Coffee? From Tropical Cherry to Four Core Species",
-    "introBody1": "Behind every brewed cup lies the seed of a flowering tropical plant in the genus Coffea (family Rubiaceae). Learning how botanical species, cultivars, geographic origins, processing methods, and drink styles differ brings clarity to every cup.",
-    "introBody2": "Modern botanical taxonomy recognizes four widely discussed species—Coffea arabica (Arabica), Coffea canephora (Robusta), Coffea liberica (Liberica), and Coffea dewevrei (Excelsa)—each playing a distinct role across coffee-growing regions.",
-    "introCta": "Explore Coffee Fundamentals",
-    "heritageEyebrow": "02 · Indonesian Coffee Heritage",
-    "heritageTitle": "Volcanic Landscapes & Living Coffee Cultures Across the Archipelago",
-    "heritageBody1": "From the Bukit Barisan highlands and West Java's Priangan mountains to Bali's traditional Subak Abian collectives, Toraja, Flores, and Papua's Baliem Valley, Indonesia's volcanic soils and microclimates shape extraordinary regional coffee diversity.",
-    "heritageBody2": "Since Kintamani Bali Arabica became Indonesia's very first registered Geographical Indication in 2008, official origin recognition has strengthened quality standards and visibility for Indonesian smallholder farmers at home and abroad.",
-    "heritagePrimaryCta": "Open Indonesian Coffee Atlas",
-    "heritageSecondaryCta": "Read Indonesian Coffee History",
-    "originsEyebrow": "03 · Explore Indonesian Coffee",
-    "originsTitle": "Featured Indonesian Coffee Origins",
-    "originsSubtitle": "Every regional profile connects directly to our interactive archipelago atlas, DJKI Geographical Indication records, and agricultural documentation.",
-    "originsBrowseAll": "Browse All Origins & Interactive Map",
-    "journeyEyebrow": "04 · From Seed to Cup",
-    "journeyTitle": "Six Key Stages Behind Every Cup of Coffee",
-    "journeySubtitle": "Flavor develops cumulatively across cultivation, selective harvesting, regional post-harvest processing, roasting, and brewing.",
-    "journeyCta": "Read the Full Seed-to-Cup Guide",
-    "journeySteps": [
+    "statsArticles": "Verified Guides",
+    "statsSources": "Official Sources",
+    "exploreEyebrow": "Taxonomy, Processing & Science",
+    "exploreTitle": "Three Gateways Into Coffee",
+    "exploreSubtitle": "All coffee begins with the Coffea plant—yet species, post-harvest processing, and human physiology shape every cup differently.",
+    "exploreCards": [
       {
-        "number": "01",
-        "title": "Cultivation & Shade",
-        "description": "Coffee plants thrive across tropical highlands and lowlands tailored to each species."
+        "title": "Four Coffee Species & Botany",
+        "descriptors": "Arabica · Robusta · Liberica · Excelsa",
+        "meta": "Coffee Fundamentals",
+        "cta": "Explore",
+        "href": "/learn/coffee-fundamentals-species",
+        "assetId": "ASSET-ARTICLE-FUNDAMENTALS"
       },
       {
-        "number": "02",
-        "title": "Selective Harvest",
-        "description": "Ripe coffee cherries are picked at peak maturity to preserve natural sweetness."
+        "title": "Processing & Wet-Hulling",
+        "descriptors": "Washed · Natural · Honey · Giling Basah",
+        "meta": "From Seed to Cup",
+        "cta": "Explore",
+        "href": "/learn/from-seed-to-cup-processing",
+        "assetId": "ASSET-ARTICLE-SEED-TO-CUP"
       },
       {
-        "number": "03",
-        "title": "Post-Harvest Process",
-        "description": "Fruit layers are managed via washed, natural, honey, or Indonesia's wet-hulled method."
-      },
-      {
-        "number": "04",
-        "title": "Drying & Sorting",
-        "description": "Seeds dry to stable moisture, are hulled from parchment, and sorted to remove defects."
-      },
-      {
-        "number": "05",
-        "title": "Roasting",
-        "description": "Controlled heat drives Maillard reactions and caramelization, unlocking aromatic compounds."
-      },
-      {
-        "number": "06",
-        "title": "Brewing & Extraction",
-        "description": "Ground coffee is extracted via tubruk, pour-over, immersion, or espresso methods."
+        "title": "Coffee & Daily Health",
+        "descriptors": "Focus · Exercise · Sleep · Safety Limits",
+        "meta": "Balanced Science",
+        "cta": "Explore",
+        "href": "/learn/coffee-and-daily-health-evidence",
+        "assetId": "ASSET-ARTICLE-HEALTH-DAILY"
       }
     ],
-    "scienceEyebrow": "05 · Coffee & Science",
-    "scienceTitle": "Understanding Coffee and Health with Scientific Balance",
-    "scienceSubtitle": "Peer-reviewed literature examines how coffee interacts with daily alertness, exercise, and long-term health—while clearly stating evidence limits and sleep risks.",
-    "scienceHighlights": [
+    "archiveEyebrow": "Curated Archive",
+    "archiveTitle": "Iconic Indonesian Origins",
+    "archiveSubtitle": "Six officially registered Geographical Indication coffees chosen to showcase Indonesia's highland diversity from Sumatra to Flores.",
+    "archiveBrowseAll": "Open Interactive Map & All Origins",
+    "atlasBannerEyebrow": "Interactive Indonesian Coffee Atlas",
+    "atlasBannerTitle": "Curious which coffees grow across Indonesia's islands?",
+    "atlasBannerBody": "Explore our interactive vector atlas to filter origins by island, province, elevation, and post-harvest method—paired with official DJKI Geographical Indication records.",
+    "atlasBannerCta": "Open Interactive Atlas",
+    "atlasBannerNote": "8 registered GI origins · Fast local map",
+    "compareEyebrow": "Comparative Analysis",
+    "compareTitle": "Compare Coffee Profiles Side by Side",
+    "compareSubtitle": "Seeing close counterparts side by side is the fastest way to grasp how terroir, botanical species, and timing shape your cup.",
+    "compareCards": [
       {
-        "title": "Daily Alertness & Physical Activity",
-        "body": "Controlled studies in healthy adults associate acute caffeine intake with sharper attention and measurable effects in selected exercise tasks."
+        "topic": "Origin Comparison",
+        "tag": "Wet-Hulled vs Washed",
+        "tagTone": "olive",
+        "title": "Gayo vs Kintamani Bali",
+        "leftLabel": "Gayo",
+        "rightLabel": "Kintamani",
+        "rows": [
+          { "left": "Aceh", "metric": "Province", "right": "Bali" },
+          { "left": "900–1,700 masl", "metric": "Elevation", "right": "900–1,550 masl" },
+          { "left": "Wet-Hulled", "metric": "Signature Process", "right": "Full Washed" }
+        ],
+        "cta": "Explore both origin profiles",
+        "href": "/origins"
       },
       {
-        "title": "Long-Term Evidence: Association ≠ Causation",
-        "body": "A landmark BMJ umbrella review (2017) found moderate intake more often linked to benefit than harm, while cautioning non-drinkers not to start for health reasons."
+        "topic": "Species Comparison",
+        "tag": "Botany & Caffeine",
+        "tagTone": "terracotta",
+        "title": "Arabica vs Robusta",
+        "leftLabel": "Arabica",
+        "rightLabel": "Robusta",
+        "rows": [
+          { "left": "C. arabica", "metric": "Scientific Name", "right": "C. canephora" },
+          { "left": "Highlands", "metric": "Growing Zone", "right": "Low–Mid Elev." },
+          { "left": "Lower", "metric": "Typical Caffeine", "right": "Higher" }
+        ],
+        "cta": "Read full botany guide",
+        "href": "/learn/coffee-fundamentals-species"
       },
       {
-        "title": "Sleep Timing & Safety Guidance",
-        "body": "Late-day caffeine can shorten and lighten sleep (Gardiner et al., 2023); FDA and EFSA provide population safety thresholds rather than personal dosage prescriptions."
+        "topic": "Science & Timing",
+        "tag": "Focus vs Sleep",
+        "tagTone": "olive",
+        "title": "Morning vs Late-Night Coffee",
+        "leftLabel": "Morning / Midday",
+        "rightLabel": "Near Bedtime",
+        "rows": [
+          { "left": "Alertness", "metric": "Primary Effect", "right": "Sleep Disruption" },
+          { "left": "PubMed 2025", "metric": "Evidence", "right": "Gardiner 2023" },
+          { "left": "≤ 400 mg/day*", "metric": "FDA/EFSA Guide", "right": "Leave Time Gap" }
+        ],
+        "cta": "Read caffeine & sleep guide",
+        "href": "/learn/caffeine-sleep-risks-and-myths"
       }
     ],
-    "sciencePrimaryCta": "Read Coffee & Daily Health",
-    "scienceSecondaryCta": "Caffeine, Sleep & Myths vs. Facts",
-    "knowledgeEyebrow": "06 · Featured Knowledge",
-    "knowledgeTitle": "Editorial Articles & Guides",
-    "knowledgeSubtitle": "Clear, structured reading grounded in primary documentation for curious newcomers and seasoned coffee enthusiasts alike.",
-    "knowledgeBrowseAll": "Browse All Articles",
-    "transparencyEyebrow": "07 · Source Transparency",
-    "transparencyTitle": "Every Fact and Visual Asset Is Openly Traceable",
-    "transparencyBody": "Koffiea Origin never publishes invented flavor scores, fabricated testimonials, or uncited health claims. Every origin profile, educational article, GeoJSON boundary layer, and photograph links back to its official record and license.",
-    "transparencyCta": "Explore Reference Directory"
+    "authorityBody": "Koffiea Origin is an independent, non-commercial coffee encyclopedia built on verifiable structured data. Regional profiles draw on DJKI Geographical Indications and Indonesia's Ministry of Agriculture, botany cites Royal Botanic Gardens Kew, and health guides summarize peer-reviewed reviews (The BMJ, Sleep Medicine Reviews, PubMed) alongside FDA and EFSA guidance.",
+    "authorityLinkLabel": "Review our methodology & 34 references",
+    "utilityCards": [
+      {
+        "title": "Origin Atlas & Directory",
+        "description": "Interactive map of 8 Indonesian origins with island, province, and GI registration details.",
+        "href": "/origins"
+      },
+      {
+        "title": "Coffee & Daily Health",
+        "description": "Evidence-led overview of alertness, exercise, long-term studies, and research limits.",
+        "href": "/learn/coffee-and-daily-health-evidence"
+      },
+      {
+        "title": "Beverage Types & Brewing",
+        "description": "Understand tubruk, pour-over, espresso, latte, and four simple home brewing variables.",
+        "href": "/learn/coffee-types-and-brewing-basics"
+      },
+      {
+        "title": "Indonesian Coffee Heritage",
+        "description": "From global coffee trade routes and 19th-century Priangan to modern GI protection.",
+        "href": "/learn/coffee-history-and-indonesian-heritage"
+      }
+    ],
+    "faqEyebrow": "Common Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqViewAll": "View all FAQs & about the project"
   },
   "learn": {
     "eyebrow": "Coffee Knowledge Hub",

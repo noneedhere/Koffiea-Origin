@@ -1,26 +1,25 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Compass, ShieldCheck } from "lucide-react";
+import { ArrowRight, Compass } from "lucide-react";
 import { isValidLocale, localizePath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import {
   getAssetById,
+  getFAQs,
   getFeaturedOrigins,
+  getOriginBySlug,
   getOrigins,
   getReferences,
   getRegions,
 } from "@/lib/content/data";
-import { getFeaturedArticles } from "@/lib/content/articles";
+import { getArticlesByLocale } from "@/lib/content/articles";
 import { Container } from "@/components/ui/Container";
-import { ButtonLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { JourneyTimeline } from "@/components/sections/JourneyTimeline";
-import { OriginCard } from "@/components/origins/OriginCard";
-import { ArticleCard } from "@/components/articles/ArticleCard";
-import { AssetCredit } from "@/components/references/AssetCredit";
+import { HomeComparisonCards } from "@/components/sections/HomeComparisonCards";
+import { FAQAccordion } from "@/components/ui/FAQAccordion";
 
 interface PageProps {
   params: Promise<{ locale: string }>;
@@ -44,367 +43,280 @@ export default async function HomePage({ params }: PageProps) {
   if (!isValidLocale(locale)) notFound();
 
   const dict = getDictionary(locale);
+  const h = dict.home;
+
   const allOrigins = getOrigins();
   const featuredOrigins = getFeaturedOrigins(6);
   const regions = getRegions();
-  const regionById = new Map(regions.map((r) => [r.id, r]));
-  const featuredArticles = getFeaturedArticles(locale, 3);
+  const articles = getArticlesByLocale(locale);
   const references = getReferences();
+  const faqs = getFAQs().slice(0, 4);
 
   const heroAsset = getAssetById("ASSET-HERO-INDONESIA-HIGHLAND");
-  const introAsset = getAssetById("ASSET-ARTICLE-FUNDAMENTALS");
-  const heritageAsset = getAssetById("ASSET-ARTICLE-HISTORY-INDONESIA");
+  const gayoOrigin = getOriginBySlug("gayo") ?? allOrigins[0]!;
 
   return (
     <div>
-      {/* 1. Editorial Hero */}
+      {/* 1. Asymmetric Editorial Hero + Floating Specimen Card + 4-Stat Strip */}
       <HeroSection
         locale={locale}
-        eyebrow={dict.home.eyebrow}
-        title={dict.home.title}
-        subtitle={dict.home.subtitle}
+        eyebrow={h.eyebrow}
+        title={h.title}
+        subtitle={h.subtitle}
         primaryCta={dict.common.exploreOrigins}
         secondaryCta={dict.common.startLearning}
         heroAsset={heroAsset}
+        specimen={{
+          eyebrow: h.heroSpecimenLabel,
+          name: gayoOrigin.name[locale],
+          badge: h.heroSpecimenBadge,
+          href: localizePath(locale, `/origins/${gayoOrigin.slug}`),
+        }}
         stats={[
-          { value: String(allOrigins.length), label: dict.home.statsOrigins },
-          { value: String(regions.length), label: dict.home.statsRegions },
-          { value: String(references.length), label: dict.home.statsSources },
+          { value: String(allOrigins.length), label: h.statsOrigins },
+          { value: String(regions.length), label: h.statsRegions },
+          { value: String(articles.length), label: h.statsArticles },
+          { value: String(references.length), label: h.statsSources },
         ]}
       />
 
-      {/* 2. Introduction to Coffee */}
-      <section className="py-16 sm:py-20" aria-labelledby="intro-coffee-heading">
+      {/* 2. Three Gateways Into Coffee (Taxonomy, Processing & Science) */}
+      <section className="py-16 sm:py-22" aria-labelledby="explore-gateways-heading">
         <Container>
-          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-6">
-              {introAsset?.src ? (
-                <figure>
-                  <div className="overflow-hidden rounded-sm border border-deep-coffee/15 bg-bg-subtle">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={introAsset.src}
-                      alt={introAsset.alt[locale]}
-                      loading="lazy"
-                      className="aspect-[16/11] w-full object-cover"
-                    />
-                  </div>
-                  <AssetCredit
-                    asset={introAsset}
-                    locale={locale}
-                    compact
-                    className="mt-2"
-                  />
-                </figure>
-              ) : null}
-            </div>
+          <SectionHeading
+            eyebrow={h.exploreEyebrow}
+            title={h.exploreTitle}
+            subtitle={h.exploreSubtitle}
+          />
 
-            <div className="lg:col-span-6">
-              <p className="text-xs font-semibold tracking-[0.14em] uppercase text-terracotta">
-                {dict.home.introEyebrow}
-              </p>
-              <h2
-                id="intro-coffee-heading"
-                className="mt-3 font-display text-2xl font-medium leading-snug text-espresso sm:text-3xl"
-              >
-                {dict.home.introTitle}
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-ink-secondary">
-                {dict.home.introBody1}
-              </p>
-              <p className="mt-3.5 text-base leading-relaxed text-ink-secondary">
-                {dict.home.introBody2}
-              </p>
-              <div className="mt-6">
-                <ButtonLink
-                  href={localizePath(locale, "/learn/coffee-fundamentals-species")}
-                  variant="secondary"
-                  size="md"
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            {h.exploreCards.map((card) => {
+              const asset = getAssetById(card.assetId);
+              return (
+                <Link
+                  key={card.title}
+                  href={localizePath(locale, card.href)}
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-deep-coffee/12 bg-soft-white shadow-[0_2px_12px_rgba(36,24,16,0.04)] transition-all duration-200 hover:-translate-y-0.5 hover:border-deep-coffee/30"
                 >
-                  <BookOpen className="h-4 w-4" aria-hidden="true" />
-                  {dict.home.introCta}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </ButtonLink>
-              </div>
-            </div>
+                  <div className="aspect-[16/10] w-full overflow-hidden bg-bg-subtle">
+                    {asset?.src ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={asset.src}
+                        alt={asset.alt[locale]}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                      />
+                    ) : null}
+                  </div>
+                  <div className="flex flex-1 flex-col justify-between p-6">
+                    <div>
+                      <h3 className="font-display text-xl font-medium text-espresso transition-colors group-hover:text-coffee-brown">
+                        {card.title}
+                      </h3>
+                      <p className="mt-2 text-sm text-ink-muted">
+                        {card.descriptors}
+                      </p>
+                    </div>
+                    <div className="mt-5 flex items-center justify-between border-t editorial-rule pt-4 text-xs">
+                      <span className="text-ink-muted">{card.meta}</span>
+                      <span className="inline-flex items-center gap-1 font-semibold text-coffee-brown transition-colors group-hover:text-espresso">
+                        {card.cta}
+                        <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </Container>
       </section>
 
-      {/* 3. Indonesian Coffee Heritage */}
+      {/* 3. Curated Archive — 3x2 Iconic Indonesian Origins (Clean Scannable Cards) */}
       <section
-        className="border-y editorial-rule bg-soft-white py-16 sm:py-20"
-        aria-labelledby="heritage-heading"
+        className="border-t editorial-rule bg-soft-white/60 py-16 sm:py-22"
+        aria-labelledby="curated-archive-heading"
       >
         <Container>
-          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
-            <div className="order-2 lg:order-1 lg:col-span-6">
-              <p className="text-xs font-semibold tracking-[0.14em] uppercase text-terracotta">
-                {dict.home.heritageEyebrow}
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+            <SectionHeading
+              eyebrow={h.archiveEyebrow}
+              title={h.archiveTitle}
+              subtitle={h.archiveSubtitle}
+            />
+            <Link
+              href={localizePath(locale, "/origins")}
+              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-coffee-brown transition-colors hover:text-espresso"
+            >
+              <span>{h.archiveBrowseAll}</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {featuredOrigins.map((origin) => {
+              const asset = getAssetById(origin.coverAssetId);
+              const elevation = origin.altitudeMeters
+                ? `${origin.altitudeMeters.min.toLocaleString()}–${origin.altitudeMeters.max.toLocaleString()} ${dict.origins.elevationUnit}`
+                : null;
+
+              return (
+                <Link
+                  key={origin.id}
+                  href={localizePath(locale, `/origins/${origin.slug}`)}
+                  className="group overflow-hidden rounded-2xl border border-deep-coffee/12 bg-soft-white shadow-[0_2px_12px_rgba(36,24,16,0.03)] transition-all duration-200 hover:-translate-y-0.5 hover:border-deep-coffee/30"
+                >
+                  <div className="aspect-[4/3] w-full overflow-hidden bg-bg-subtle">
+                    {asset?.src ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={asset.src}
+                        alt={asset.alt[locale]}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                      />
+                    ) : null}
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-display text-xl font-medium text-espresso transition-colors group-hover:text-coffee-brown">
+                      {origin.name[locale]}
+                    </h3>
+                    <p className="mt-1 text-[11px] font-semibold tracking-[0.12em] uppercase text-terracotta">
+                      {origin.province[locale]}
+                      {elevation ? ` · ${elevation}` : ""}
+                    </p>
+                    <p className="mt-2.5 text-xs text-ink-muted">
+                      {origin.processingMethods.slice(0, 2).join(" · ")}
+                      {origin.geographicalIndication
+                        ? ` · ${dict.origins.giBadge}`
+                        : ""}
+                    </p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      {/* 4. Contrasting Soft Botanical-Olive Interactive Atlas Hook Banner */}
+      <section className="py-12 sm:py-16" aria-labelledby="atlas-banner-heading">
+        <Container>
+          <div className="rounded-2xl border border-muted-olive/25 bg-gradient-to-br from-[#EAEFE5] via-[#EEF1E8] to-[#F3EEE3] px-7 py-10 sm:px-12 sm:py-14">
+            <div className="max-w-2xl">
+              <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.15em] uppercase text-espresso/80">
+                <Compass className="h-4 w-4 text-muted-olive" aria-hidden="true" />
+                <span>{h.atlasBannerEyebrow}</span>
               </p>
               <h2
-                id="heritage-heading"
-                className="mt-3 font-display text-2xl font-medium leading-snug text-espresso sm:text-3xl"
+                id="atlas-banner-heading"
+                className="mt-3 font-display text-3xl font-medium leading-tight text-espresso sm:text-4xl"
               >
-                {dict.home.heritageTitle}
+                {h.atlasBannerTitle}
               </h2>
-              <p className="mt-4 text-base leading-relaxed text-ink-secondary">
-                {dict.home.heritageBody1}
+              <p className="mt-4 text-sm leading-relaxed text-ink-secondary sm:text-base">
+                {h.atlasBannerBody}
               </p>
-              <p className="mt-3.5 text-base leading-relaxed text-ink-secondary">
-                {dict.home.heritageBody2}
-              </p>
-              <div className="mt-7 flex flex-wrap items-center gap-3">
-                <ButtonLink
-                  href={localizePath(locale, "/origins")}
-                  variant="primary"
-                  size="md"
-                >
-                  <Compass className="h-4 w-4" aria-hidden="true" />
-                  {dict.home.heritagePrimaryCta}
-                </ButtonLink>
-                <ButtonLink
-                  href={localizePath(
-                    locale,
-                    "/learn/coffee-history-and-indonesian-heritage"
-                  )}
-                  variant="ghost"
-                  size="md"
-                >
-                  {dict.home.heritageSecondaryCta}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </ButtonLink>
-              </div>
-            </div>
 
-            <div className="order-1 lg:order-2 lg:col-span-6">
-              {heritageAsset?.src ? (
-                <figure>
-                  <div className="overflow-hidden rounded-sm border border-deep-coffee/15 bg-bg-subtle">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={heritageAsset.src}
-                      alt={heritageAsset.alt[locale]}
-                      loading="lazy"
-                      className="aspect-[16/11] w-full object-cover"
-                    />
-                  </div>
-                  <AssetCredit
-                    asset={heritageAsset}
-                    locale={locale}
-                    compact
-                    className="mt-2"
-                  />
-                </figure>
-              ) : null}
+              <div className="mt-7 flex flex-wrap items-center gap-4">
+                <Link
+                  href={localizePath(locale, "/origins")}
+                  className="inline-flex items-center gap-2 rounded-full bg-espresso px-6 py-3 text-sm font-medium text-soft-white shadow-xs transition-colors hover:bg-deep-coffee"
+                >
+                  <span>{h.atlasBannerCta}</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+                <span className="text-xs font-medium text-ink-muted">
+                  {h.atlasBannerNote}
+                </span>
+              </div>
             </div>
           </div>
         </Container>
       </section>
 
-      {/* 4. Explore Indonesian Coffee (Featured Origins Grid + Regions Strip) */}
-      <section className="py-16 sm:py-20" aria-labelledby="featured-origins-heading">
+      {/* 5. Side-by-Side Comparative Analysis Cards (A vs B) */}
+      <section className="py-16 sm:py-22" aria-labelledby="compare-heading">
         <Container>
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <p className="text-xs font-semibold tracking-[0.14em] uppercase text-terracotta">
-                {dict.home.originsEyebrow}
-              </p>
-              <h2
-                id="featured-origins-heading"
-                className="mt-2.5 font-display text-2xl font-medium text-espresso sm:text-3xl"
+          <SectionHeading
+            eyebrow={h.compareEyebrow}
+            title={h.compareTitle}
+            subtitle={h.compareSubtitle}
+          />
+          <div className="mt-10">
+            <HomeComparisonCards cards={h.compareCards} locale={locale} />
+          </div>
+        </Container>
+      </section>
+
+      {/* 6. Editorial Authority Paragraph + 4-Card Typographic Resource Hub */}
+      <section
+        className="border-t editorial-rule bg-soft-white/60 py-16 sm:py-20"
+        aria-label={h.authorityLinkLabel}
+      >
+        <Container>
+          <div className="max-w-4xl">
+            <p className="text-base leading-[1.85] text-ink-secondary sm:text-lg">
+              {h.authorityBody}{" "}
+              <Link
+                href={localizePath(locale, "/references")}
+                className="font-medium text-coffee-brown underline decoration-coffee-brown/40 underline-offset-4 transition-colors hover:text-espresso"
               >
-                {dict.home.originsTitle}
-              </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
-                {dict.home.originsSubtitle}
-              </p>
-            </div>
-            <div className="shrink-0">
-              <ButtonLink
-                href={localizePath(locale, "/origins")}
-                variant="secondary"
-                size="md"
-              >
-                {dict.home.originsBrowseAll}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </ButtonLink>
-            </div>
+                {h.authorityLinkLabel} &rarr;
+              </Link>
+            </p>
           </div>
 
-          {/* Archipelago Regions Strip */}
-          <div className="mt-7 flex flex-wrap items-center gap-2 border-y editorial-rule py-3.5">
-            {regions.map((region) => (
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {h.utilityCards.map((card) => (
               <Link
-                key={region.id}
-                href={localizePath(locale, "/origins")}
-                className="rounded-sm border border-deep-coffee/20 bg-soft-white px-3 py-1 text-xs font-medium text-ink-secondary transition-colors hover:border-deep-coffee/45 hover:text-espresso"
+                key={card.title}
+                href={localizePath(locale, card.href)}
+                className="group rounded-xl border border-deep-coffee/12 bg-bg-subtle/75 p-5 transition-all hover:border-deep-coffee/30 hover:bg-bg-subtle"
               >
-                {region.name[locale]}
+                <h3 className="font-display text-lg font-medium text-espresso transition-colors group-hover:text-coffee-brown">
+                  {card.title}
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-ink-muted sm:text-sm">
+                  {card.description}
+                </p>
               </Link>
             ))}
           </div>
-
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {featuredOrigins.map((origin) => (
-              <OriginCard
-                key={origin.id}
-                origin={origin}
-                region={regionById.get(origin.regionId)}
-                coverAsset={getAssetById(origin.coverAssetId)}
-                locale={locale}
-                labels={{
-                  giBadge: dict.origins.giBadge,
-                  elevationUnit: dict.origins.elevationUnit,
-                  focusOnMap: dict.origins.focusOnMap,
-                  viewProfile: dict.origins.viewProfile,
-                  speciesLabels: dict.origins.speciesLabels,
-                }}
-              />
-            ))}
-          </div>
         </Container>
       </section>
 
-      {/* 5. From Seed to Cup */}
-      <section className="border-y editorial-rule bg-soft-white py-16 sm:py-20">
+      {/* 7. Compact FAQ Accordion Preview */}
+      <section className="py-16 sm:py-20" aria-labelledby="home-faq-heading">
         <Container>
-          <JourneyTimeline
-            eyebrow={dict.home.journeyEyebrow}
-            title={dict.home.journeyTitle}
-            subtitle={dict.home.journeySubtitle}
-            steps={dict.home.journeySteps}
-            ctaLabel={dict.home.journeyCta}
-            ctaHref={localizePath(locale, "/learn/from-seed-to-cup-processing")}
-          />
-        </Container>
-      </section>
-
-      {/* 6. Coffee & Science (Balanced Evidence Preview) */}
-      <section className="py-16 sm:py-20" aria-labelledby="coffee-science-heading">
-        <Container>
-          <SectionHeading
-            eyebrow={dict.home.scienceEyebrow}
-            title={dict.home.scienceTitle}
-            subtitle={dict.home.scienceSubtitle}
-          />
-
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
-            {dict.home.scienceHighlights.map((item) => (
-              <article
-                key={item.title}
-                className="editorial-card rounded-sm border-t-2 border-t-muted-olive p-6"
-              >
-                <h3 className="font-display text-lg font-medium text-espresso">
-                  {item.title}
-                </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-ink-muted">
-                  {item.body}
-                </p>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-7 flex flex-wrap items-center gap-3">
-            <ButtonLink
-              href={localizePath(locale, "/learn/coffee-and-daily-health-evidence")}
-              variant="primary"
-              size="md"
-            >
-              {dict.home.sciencePrimaryCta}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </ButtonLink>
-            <ButtonLink
-              href={localizePath(locale, "/learn/caffeine-sleep-risks-and-myths")}
-              variant="secondary"
-              size="md"
-            >
-              {dict.home.scienceSecondaryCta}
-            </ButtonLink>
-          </div>
-        </Container>
-      </section>
-
-      {/* 7. Featured Knowledge */}
-      <section
-        className="border-y editorial-rule bg-soft-white py-16 sm:py-20"
-        aria-labelledby="featured-knowledge-heading"
-      >
-        <Container>
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-xs font-semibold tracking-[0.14em] uppercase text-terracotta">
-                {dict.home.knowledgeEyebrow}
+                {h.faqEyebrow}
               </p>
               <h2
-                id="featured-knowledge-heading"
-                className="mt-2.5 font-display text-2xl font-medium text-espresso sm:text-3xl"
+                id="home-faq-heading"
+                className="mt-2 font-display text-2xl font-medium text-espresso sm:text-3xl"
               >
-                {dict.home.knowledgeTitle}
+                {h.faqTitle}
               </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
-                {dict.home.knowledgeSubtitle}
-              </p>
             </div>
-            <div className="shrink-0">
-              <ButtonLink
-                href={localizePath(locale, "/learn")}
-                variant="secondary"
-                size="md"
-              >
-                {dict.home.knowledgeBrowseAll}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </ButtonLink>
-            </div>
+            <Link
+              href={localizePath(locale, "/about#faq")}
+              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-coffee-brown transition-colors hover:text-espresso"
+            >
+              <span>{h.faqViewAll}</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
           </div>
 
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {featuredArticles.map((article) => (
-              <ArticleCard
-                key={article.id}
-                article={article}
-                coverAsset={getAssetById(article.coverAssetId)}
-                locale={locale}
-                categoryLabel={dict.learn.categoryLabels[article.category]}
-                readingTimeLabel={dict.learn.readingTime}
-                readArticleLabel={dict.learn.readArticle}
-              />
-            ))}
-          </div>
-        </Container>
-      </section>
-
-      {/* 8. Source Transparency Trust Strip */}
-      <section className="pt-16 sm:pt-20" aria-labelledby="transparency-heading">
-        <Container>
-          <div className="rounded-sm border border-deep-coffee/20 bg-soft-white p-7 sm:p-10">
-            <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-              <div className="max-w-2xl">
-                <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] uppercase text-muted-olive">
-                  <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-                  {dict.home.transparencyEyebrow}
-                </p>
-                <h2
-                  id="transparency-heading"
-                  className="mt-2.5 font-display text-2xl font-medium text-espresso sm:text-3xl"
-                >
-                  {dict.home.transparencyTitle}
-                </h2>
-                <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-                  {dict.home.transparencyBody}
-                </p>
-              </div>
-              <div className="shrink-0">
-                <ButtonLink
-                  href={localizePath(locale, "/references")}
-                  variant="primary"
-                  size="lg"
-                >
-                  {dict.home.transparencyCta}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </ButtonLink>
-              </div>
-            </div>
+          <div className="mt-8 overflow-hidden rounded-2xl border border-deep-coffee/14 shadow-[0_2px_12px_rgba(36,24,16,0.03)]">
+            <FAQAccordion
+              items={faqs}
+              locale={locale}
+              categoryLabels={dict.about.faqCategoryLabels}
+            />
           </div>
         </Container>
       </section>

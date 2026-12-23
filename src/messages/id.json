@@ -42,90 +42,130 @@
     "copyright": "Koffiea Origin — Proyek edukasi non-komersial oleh Zidane Rosyidi."
   },
   "home": {
-    "eyebrow": "Ensiklopedia & Atlas Kopi Indonesia",
-    "title": "Menjelajahi Kopi dari Akar Botani hingga Ragam Origin Nusantara",
-    "subtitle": "Pelajari dasar kopi, keragaman kopi dari berbagai wilayah Indonesia, serta wawasan kopi dan kesehatan berdasarkan sumber resmi dan literatur ilmiah.",
+    "eyebrow": "Panduan Visual & Atlas Kopi Indonesia",
+    "title": "Jelajahi kopi. Kenali origin Nusantara. Seduh dengan wawasan.",
+    "subtitle": "Ensiklopedia kopi dwibahasa berbasis dokumen resmi dan riset ilmiah—dari botani dan kekayaan daerah Indonesia hingga manfaat kopi untuk aktivitas sehari-hari.",
+    "heroSpecimenLabel": "Dari Atlas Kami",
+    "heroSpecimenBadge": "Aceh · IG 2010",
     "statsOrigins": "Origin IG Terdokumentasi",
     "statsRegions": "Wilayah Kepulauan",
+    "statsArticles": "Panduan Terverifikasi",
     "statsSources": "Sumber & Riset Resmi",
-    "introEyebrow": "01 · Pengantar Kopi",
-    "introTitle": "Apa Itu Kopi? Dari Buah Tropis hingga Empat Spesies Utama",
-    "introBody1": "Di balik secangkir kopi seduh terdapat biji buah tanaman genus Coffea (keluarga Rubiaceae) yang tumbuh subur di sabuk tropis dunia. Memahami perbedaan antara spesies, kultivar, wilayah asal, metode proses, dan jenis minuman membantu siapa pun menikmati kopi dengan wawasan lebih utuh.",
-    "introBody2": "Taksonomi botani modern mengenal empat spesies populer—Coffea arabica (Arabika), Coffea canephora (Robusta), Coffea liberica (Liberika), dan Coffea dewevrei (Excelsa)—yang masing-masing memiliki karakter tumbuh dan peran berbeda di perkebunan Indonesia.",
-    "introCta": "Pelajari Dasar & Spesies Kopi",
-    "heritageEyebrow": "02 · Warisan Kopi Nusantara",
-    "heritageTitle": "Kekayaan Geografis & Budaya Kopi dari Aceh hingga Papua Pegunungan",
-    "heritageBody1": "Dari lereng vulkanik Bukit Barisan dan dataran tinggi Priangan hingga sistem adat Subak Abian di Kintamani Bali, perbukitan Toraja, Flores, dan Lembah Baliem, keragaman tanah vulkanik dan iklim mikro melahirkan puluhan karakter kopi khas Indonesia.",
-    "heritageBody2": "Sejak Kopi Arabika Kintamani Bali tercatat sebagai produk Indikasi Geografis pertama di Indonesia (2008), pelindungan asal geografis terus memperkuat pengakuan mutu kopi petani rakyat Indonesia di pasar domestik maupun internasional.",
-    "heritagePrimaryCta": "Buka Atlas Kopi Indonesia",
-    "heritageSecondaryCta": "Baca Sejarah Kopi Nusantara",
-    "originsEyebrow": "03 · Eksplorasi Origin Indonesia",
-    "originsTitle": "Jelajahi Origin Kopi Pilihan Nusantara",
-    "originsSubtitle": "Setiap profil origin terhubung langsung dengan peta interaktif, data Indikasi Geografis DJKI, dan dokumen pertanian resmi.",
-    "originsBrowseAll": "Lihat Semua Origin & Peta Interaktif",
-    "journeyEyebrow": "04 · Dari Biji ke Cangkir",
-    "journeyTitle": "Enam Tahapan Panjang Sebelum Kopi Sampai ke Cangkir Anda",
-    "journeySubtitle": "Rasa akhir kopi dibentuk secara berantai dari budidaya, kematangan panen, pengolahan pascapanen khas daerah, hingga penyeduhan.",
-    "journeyCta": "Baca Panduan Lengkap Seed to Cup",
-    "journeySteps": [
+    "exploreEyebrow": "Taksonomi, Proses & Sains",
+    "exploreTitle": "Mulai dari Tiga Pintu Pengetahuan",
+    "exploreSubtitle": "Semua kopi berawal dari tanaman Coffea—namun spesies, cara pengolahan, dan respons tubuh kita membentuk pengalaman yang sangat berbeda.",
+    "exploreCards": [
       {
-        "number": "01",
-        "title": "Budidaya & Naungan",
-        "description": "Tanaman kopi tumbuh di dataran tinggi vulkanik atau dataran rendah tropis sesuai spesiesnya."
+        "title": "4 Spesies & Botani Kopi",
+        "descriptors": "Arabika · Robusta · Liberika · Excelsa",
+        "meta": "Dasar-Dasar Kopi",
+        "cta": "Pelajari",
+        "href": "/learn/coffee-fundamentals-species",
+        "assetId": "ASSET-ARTICLE-FUNDAMENTALS"
       },
       {
-        "number": "02",
-        "title": "Panen Selektif",
-        "description": "Buah ceri kopi dipetik saat matang penuh (merah/kuning) untuk menjaga kemanisan alami biji."
+        "title": "Proses & Giling Basah",
+        "descriptors": "Washed · Natural · Honey · Wet-Hulled",
+        "meta": "Dari Biji ke Cangkir",
+        "cta": "Pelajari",
+        "href": "/learn/from-seed-to-cup-processing",
+        "assetId": "ASSET-ARTICLE-SEED-TO-CUP"
       },
       {
-        "number": "03",
-        "title": "Pengolahan Pascapanen",
-        "description": "Daging buah dipisahkan melalui metode washed, natural, honey, atau giling basah khas Indonesia."
-      },
-      {
-        "number": "04",
-        "title": "Pengeringan & Sortasi",
-        "description": "Biji dikeringkan hingga kadar air stabil, dikupas kulit tanduknya, dan disortir dari cacat fisik."
-      },
-      {
-        "number": "05",
-        "title": "Pemanggangan (Roasting)",
-        "description": "Panas terkontrol memicu reaksi Maillard & karamelisasi yang membangkitkan ratusan senyawa aroma."
-      },
-      {
-        "number": "06",
-        "title": "Penyeduhan & Ekstraksi",
-        "description": "Gilingan biji diekstraksi dengan air melalui metode tubruk, pour-over, imersi, maupun espresso."
+        "title": "Kopi & Kesehatan Harian",
+        "descriptors": "Fokus · Aktivitas · Tidur · Batas Aman",
+        "meta": "Sains Berimbang",
+        "cta": "Pelajari",
+        "href": "/learn/coffee-and-daily-health-evidence",
+        "assetId": "ASSET-ARTICLE-HEALTH-DAILY"
       }
     ],
-    "scienceEyebrow": "05 · Kopi & Sains Kesehatan",
-    "scienceTitle": "Memahami Manfaat dan Risiko Kopi Secara Berimbang",
-    "scienceSubtitle": "Literatur ilmiah peer-reviewed meneliti peran kopi dalam aktivitas harian—sekaligus menegaskan batas bukti, sensitivitas individu, dan pentingnya kualitas tidur.",
-    "scienceHighlights": [
+    "archiveEyebrow": "Arsip Origin Pilihan",
+    "archiveTitle": "Origin Ikonik Nusantara",
+    "archiveSubtitle": "Enam kopi daerah Indonesia bersertifikat Indikasi Geografis DJKI, dipilih untuk memperlihatkan kekayaan iklim mikro dari barat hingga timur.",
+    "archiveBrowseAll": "Lihat Peta & Semua Origin",
+    "atlasBannerEyebrow": "Atlas Interaktif Kepulauan Indonesia",
+    "atlasBannerTitle": "Penasaran kopi apa yang tumbuh di setiap pulau Indonesia?",
+    "atlasBannerBody": "Buka peta vektor interaktif kami untuk menyaring origin berdasarkan pulau, provinsi, ketinggian, hingga metode pascapanen—lengkap dengan data Indikasi Geografis resmi.",
+    "atlasBannerCta": "Buka Peta Interaktif",
+    "atlasBannerNote": "8 origin IG resmi · Peta lokal cepat",
+    "compareEyebrow": "Analisis Perbandingan",
+    "compareTitle": "Bandingkan Karakter & Fakta Kopi",
+    "compareSubtitle": "Melihat perbedaan berdampingan adalah cara tercepat memahami bagaimana wilayah, spesies, dan waktu minum memengaruhi pengalaman kopi Anda.",
+    "compareCards": [
       {
-        "title": "Kewaspadaan & Aktivitas Harian",
-        "body": "Meta-analisis studi terkontrol pada dewasa sehat mengaitkan asupan kafein akut dengan peningkatan perhatian dan performa aktivitas fisik tertentu."
+        "topic": "Perbandingan Origin",
+        "tag": "Giling Basah vs Washed",
+        "tagTone": "olive",
+        "title": "Gayo vs Kintamani Bali",
+        "leftLabel": "Gayo",
+        "rightLabel": "Kintamani",
+        "rows": [
+          { "left": "Aceh", "metric": "Provinsi", "right": "Bali" },
+          { "left": "900–1.700 mdpl", "metric": "Ketinggian", "right": "900–1.550 mdpl" },
+          { "left": "Giling Basah", "metric": "Proses Khas", "right": "Full Washed" }
+        ],
+        "cta": "Jelajahi profil kedua origin",
+        "href": "/origins"
       },
       {
-        "title": "Bukti Jangka Panjang: Asosiasi ≠ Kausalitas",
-        "body": "Umbrella review The BMJ (2017) mencatat konsumsi kopi moderat lebih sering berasosiasi dengan manfaat daripada bahaya, namun tidak menjadi alasan menyarankan non-peminum mulai minum kopi."
+        "topic": "Perbandingan Spesies",
+        "tag": "Botani & Kafein",
+        "tagTone": "terracotta",
+        "title": "Arabika vs Robusta",
+        "leftLabel": "Arabika",
+        "rightLabel": "Robusta",
+        "rows": [
+          { "left": "C. arabica", "metric": "Nama Ilmiah", "right": "C. canephora" },
+          { "left": "Dataran Tinggi", "metric": "Zona Tumbuh", "right": "Rendah–Menengah" },
+          { "left": "Lebih Rendah", "metric": "Kafein Umum", "right": "Lebih Tinggi" }
+        ],
+        "cta": "Baca panduan taksonomi lengkap",
+        "href": "/learn/coffee-fundamentals-species"
       },
       {
-        "title": "Kualitas Tidur & Acuan Keamanan",
-        "body": "Waktu minum kopi memengaruhi durasi dan kedalaman tidur (Gardiner et al., 2023); FDA dan EFSA menyediakan acuan batas aman populasi, bukan target dosis personal."
+        "topic": "Sains & Aktivitas",
+        "tag": "Fokus vs Tidur",
+        "tagTone": "olive",
+        "title": "Kopi Pagi vs Larut Malam",
+        "leftLabel": "Pagi / Siang",
+        "rightLabel": "Dekat Jam Tidur",
+        "rows": [
+          { "left": "Kewaspadaan", "metric": "Efek Utama", "right": "Gangguan Tidur" },
+          { "left": "PubMed 2025", "metric": "Rujukan", "right": "Gardiner 2023" },
+          { "left": "≤ 400 mg/hari*", "metric": "Acuan FDA/EFSA", "right": "Beri Jarak Waktu" }
+        ],
+        "cta": "Baca artikel kafein & tidur",
+        "href": "/learn/caffeine-sleep-risks-and-myths"
       }
     ],
-    "sciencePrimaryCta": "Baca Bukti Kopi & Kesehatan",
-    "scienceSecondaryCta": "Kafein, Tidur & Mitos vs Fakta",
-    "knowledgeEyebrow": "06 · Pengetahuan Pilihan",
-    "knowledgeTitle": "Artikel Edukasi Terbaru",
-    "knowledgeSubtitle": "Tulisan ringkas, terstruktur, dan tertaut ke rujukan primer untuk masyarakat awam maupun pecinta kopi.",
-    "knowledgeBrowseAll": "Jelajahi Semua Artikel",
-    "transparencyEyebrow": "07 · Transparansi Sumber",
-    "transparencyTitle": "Setiap Fakta dan Kredit Aset Dapat Ditelusuri",
-    "transparencyBody": "Koffiea Origin tidak menampilkan skor rasa fiktif, testimoni buatan, maupun klaim kesehatan tanpa rujukan. Seluruh profil origin, artikel edukasi, peta GeoJSON, dan foto dokumenter dicatat sumber serta lisensinya secara terbuka.",
-    "transparencyCta": "Buka Direktori Referensi"
+    "authorityBody": "Koffiea Origin dibangun sebagai ensiklopedia publik non-komersial dengan data terstruktur yang dapat ditelusuri. Profil daerah mengacu pada Indikasi Geografis DJKI dan Kementerian Pertanian RI, botani mengacu pada Royal Botanic Gardens Kew, dan pembahasan kesehatan merujuk pada tinjauan ilmiah peer-reviewed (The BMJ, Sleep Medicine Reviews, PubMed) serta FDA dan EFSA.",
+    "authorityLinkLabel": "Lihat metodologi & 34 referensi kami",
+    "utilityCards": [
+      {
+        "title": "Atlas & Direktori Origin",
+        "description": "Peta interaktif 8 origin kopi Indonesia lengkap dengan filter pulau, provinsi, dan status IG.",
+        "href": "/origins"
+      },
+      {
+        "title": "Kopi & Kesehatan Harian",
+        "description": "Ringkasan bukti ilmiah tentang fokus, olahraga, kesehatan jangka panjang, dan batasannya.",
+        "href": "/learn/coffee-and-daily-health-evidence"
+      },
+      {
+        "title": "Jenis Minuman & Seduh",
+        "description": "Membedakan tubruk, pour-over, espresso, latte, serta empat variabel dasar penyeduhan.",
+        "href": "/learn/coffee-types-and-brewing-basics"
+      },
+      {
+        "title": "Sejarah Kopi Nusantara",
+        "description": "Dari jalur perdagangan global dan sejarah Priangan hingga era Indikasi Geografis modern.",
+        "href": "/learn/coffee-history-and-indonesian-heritage"
+      }
+    ],
+    "faqEyebrow": "Pertanyaan Umum",
+    "faqTitle": "Pertanyaan yang Sering Diajukan",
+    "faqViewAll": "Lihat semua FAQ & tentang proyek"
   },
   "learn": {
     "eyebrow": "Pusat Pengetahuan Kopi",
